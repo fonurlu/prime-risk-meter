@@ -15,20 +15,10 @@
    "issue": 9,
    "since": "2026-11-18 07:10 ET"
   },
-  "ind:i25": {
-   "msg": "CNN Fear & Greed (0-100) = 23.0 (score 74/100). Below 25 = extreme fear.",
-   "issue": 14,
-   "since": "2026-11-19 10:54 ET"
-  },
   "line:i15": {
    "msg": "S&P 500 below its 200-day: now -2.34.",
    "issue": 16,
    "since": "2026-11-20 07:09 ET"
-  },
-  "line:i23": {
-   "msg": "VIX above 3-month VIX (panic): now 1.005.",
-   "issue": 33,
-   "since": "2026-11-30 07:22 ET"
   }
  },
  "sent_today": {
