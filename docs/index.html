@@ -78,6 +78,9 @@ details summary { cursor: pointer; font-weight: 500; }
 .tabs { display: flex; gap: 6px; }
 .tabs .btn[aria-pressed="true"] { border-color: var(--accent); background: var(--accent); color: var(--panel); }
 .day { font: 600 12px var(--sans); color: var(--muted); text-transform: uppercase; letter-spacing: .06em; margin-top: 6px; }
+.tv-box { min-height: 60px; }
+.tv-note { margin-top: 8px; }
+details.card > summary { cursor: pointer; font: 600 13px var(--sans); text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
 </style>
 </head>
 <body>
@@ -92,6 +95,10 @@ details summary { cursor: pointer; font-weight: 500; }
       <a class="btn" id="runnow" href="#" target="_blank" rel="noopener">Run a fresh check</a>
     </div>
   </header>
+
+  <section class="card" aria-label="Live market ticker">
+    <div class="tv-box" id="tvTape"></div>
+  </section>
 
   <section class="top">
     <div class="card">
@@ -130,6 +137,22 @@ details summary { cursor: pointer; font-weight: 500; }
     <h2>Gauge over time</h2>
     <div id="hist" style="position:relative"></div>
   </section>
+
+  <section class="card">
+    <h2>Live markets (TradingView)</h2>
+    <div class="tv-box" id="tvOverview"></div>
+    <div class="muted tv-note">Delayed or streaming quotes supplied by TradingView. Market symbols only; nothing here is about any private account.</div>
+  </section>
+
+  <details class="card" id="tvHeatDetails">
+    <summary>Market heatmap: S&amp;P 500 / Nasdaq 100 / TSX (tap to load)</summary>
+    <div class="tabs" style="margin-top:12px" role="group" aria-label="Heatmap market">
+      <button class="btn" type="button" data-hm="spx" aria-pressed="true">S&amp;P 500</button>
+      <button class="btn" type="button" data-hm="ndx" aria-pressed="false">Nasdaq 100</button>
+      <button class="btn" type="button" data-hm="tsx" aria-pressed="false">TSX (Canada)</button>
+    </div>
+    <div class="tv-box" id="tvHeat" style="margin-top:12px"></div>
+  </details>
 
   <section class="card">
     <h2>All indicators</h2>
@@ -313,6 +336,82 @@ async function load() {
 $('reload').addEventListener('click', load);
 let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(load, 250); });
 load(); setInterval(load, 5 * 60 * 1000); setInterval(() => { if (AG) renderAgenda(); }, 60 * 1000);
+</script>
+<script>
+/* TradingView widgets: market symbols only (public page - never add holdings) */
+(function () {
+  var BASE = 'https://s3.tradingview.com/external-embedding/embed-widget-';
+  var mq = window.matchMedia('(prefers-color-scheme: dark)');
+  var theme = function () { return mq.matches ? 'dark' : 'light'; };
+  function mount(id, name, cfg) {
+    var host = document.getElementById(id);
+    if (!host) return;
+    host.textContent = '';
+    var box = document.createElement('div');
+    box.className = 'tradingview-widget-container';
+    var inner = document.createElement('div');
+    inner.className = 'tradingview-widget-container__widget';
+    box.appendChild(inner);
+    var sc = document.createElement('script');
+    sc.src = BASE + name + '.js';
+    sc.async = true;
+    sc.text = JSON.stringify(cfg);
+    box.appendChild(sc);
+    host.appendChild(box);
+  }
+  function tape() {
+    mount('tvTape', 'ticker-tape', {
+      symbols: [
+        { proName: 'AMEX:SPY', title: 'S&P 500 (SPY)' },
+        { proName: 'NASDAQ:QQQ', title: 'Nasdaq 100 (QQQ)' },
+        { proName: 'CBOE:VIX', title: 'VIX' },
+        { proName: 'TVC:US10Y', title: 'US 10-yr yield' },
+        { proName: 'TVC:DXY', title: 'US dollar index' },
+        { proName: 'TVC:GOLD', title: 'Gold' },
+        { proName: 'TVC:SILVER', title: 'Silver' },
+        { proName: 'BITSTAMP:BTCUSD', title: 'Bitcoin' }
+      ],
+      showSymbolLogo: false, colorTheme: theme(), isTransparent: true, displayMode: 'adaptive', locale: 'en'
+    });
+  }
+  function overview() {
+    mount('tvOverview', 'market-overview', {
+      colorTheme: theme(), dateRange: '12M', showChart: true, locale: 'en', isTransparent: true,
+      showSymbolLogo: false, showFloatingTooltip: false, width: '100%', height: '520',
+      tabs: [
+        { title: 'Stocks & fear', originalTitle: 'Indices', symbols: [
+          { s: 'AMEX:SPY', d: 'S&P 500 (SPY)' }, { s: 'NASDAQ:QQQ', d: 'Nasdaq 100 (QQQ)' },
+          { s: 'AMEX:DIA', d: 'Dow (DIA)' }, { s: 'AMEX:IWM', d: 'Small caps (IWM)' }, { s: 'CBOE:VIX', d: 'VIX' } ] },
+        { title: 'Rates & dollar', originalTitle: 'Bonds', symbols: [
+          { s: 'TVC:US10Y', d: 'US 10-yr yield' }, { s: 'TVC:US02Y', d: 'US 2-yr yield' }, { s: 'TVC:DXY', d: 'US dollar index' } ] },
+        { title: 'Metals & crypto', originalTitle: 'Metals', symbols: [
+          { s: 'TVC:GOLD', d: 'Gold' }, { s: 'TVC:SILVER', d: 'Silver' }, { s: 'BITSTAMP:BTCUSD', d: 'Bitcoin' },
+          { s: 'AMEX:DBA', d: 'Agriculture (DBA)' } ] }
+      ]
+    });
+  }
+  var HM = { spx: 'SPX500', ndx: 'NASDAQ100', tsx: 'AllCAN' }, hmKey = 'spx';
+  function heat() {
+    mount('tvHeat', 'stock-heatmap', {
+      exchanges: [], dataSource: HM[hmKey], grouping: 'sector', blockSize: 'market_cap_basic', blockColor: 'change',
+      locale: 'en', symbolUrl: '', colorTheme: theme(), hasTopBar: false, isDatasetEnabled: false,
+      isZoomEnabled: true, hasSymbolTooltip: true, isMonoSize: false, width: '100%', height: '520'
+    });
+  }
+  var heatLoaded = false;
+  function all() { tape(); overview(); if (heatLoaded) heat(); }
+  all();
+  var d = document.getElementById('tvHeatDetails');
+  if (d) d.addEventListener('toggle', function () { if (d.open && !heatLoaded) { heatLoaded = true; heat(); } });
+  document.querySelectorAll('[data-hm]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      hmKey = b.getAttribute('data-hm');
+      document.querySelectorAll('[data-hm]').forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+      heatLoaded = true; heat();
+    });
+  });
+  if (mq.addEventListener) mq.addEventListener('change', all);
+})();
 </script>
 </body>
 </html>
