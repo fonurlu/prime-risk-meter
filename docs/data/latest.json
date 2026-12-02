@@ -1,7 +1,7 @@
 {
  "fetch_errors": {},
- "updated": "2026-12-02 09:02 ET",
- "updated_iso": "2026-12-02T09:02:49.367580-05:00",
+ "updated": "2026-12-02 09:17 ET",
+ "updated_iso": "2026-12-02T09:17:50.236587-05:00",
  "gauge": 31,
  "zone": "Yellow",
  "contrarian": false,
@@ -28,13 +28,13 @@
    "key": "sent",
    "name": "Volatility & sentiment",
    "weight": 20,
-   "score": 45.0
+   "score": 45.4
   }
  ],
  "horizon": [
   {
    "name": "Correction (-10%) within 3 months",
-   "score": 36
+   "score": 37
   },
   {
    "name": "Bear market (-20%) within 6 months",
@@ -194,11 +194,11 @@
    "id": "i13",
    "pillar": "credit",
    "name": "MOVE bond volatility",
-   "value": 90.55,
+   "value": 90.7,
    "benign": 80,
    "danger": 140,
-   "score": 17.6,
-   "source": "Yahoo ^MOVE 01 Dec 16:17 ET",
+   "score": 17.8,
+   "source": "Yahoo ^MOVE 02 Dec 09:02 ET",
    "stale": false,
    "why": "Bond-market fear"
   },
@@ -278,11 +278,11 @@
    "id": "i20",
    "pillar": "trend",
    "name": "Copper/gold ratio, 6-month change (%)",
-   "value": 5.94,
+   "value": 5.85,
    "benign": 5,
    "danger": -15,
    "score": 0.0,
-   "source": "Yahoo HG=F/GC=F 02 Dec 08:52 ET",
+   "source": "Yahoo HG=F/GC=F 02 Dec 09:07 ET",
    "stale": false,
    "why": "Falling = growth scare"
   },
@@ -302,11 +302,11 @@
    "id": "i22",
    "pillar": "sent",
    "name": "VIX",
-   "value": 19.11,
+   "value": 19.17,
    "benign": 14,
    "danger": 35,
-   "score": 24.3,
-   "source": "Yahoo ^VIX 02 Dec 08:47 ET",
+   "score": 24.6,
+   "source": "Yahoo ^VIX 02 Dec 09:02 ET",
    "stale": false,
    "why": "Wall Street fear gauge"
   },
@@ -314,11 +314,11 @@
    "id": "i23",
    "pillar": "sent",
    "name": "VIX / 3-month VIX",
-   "value": 0.92,
+   "value": 0.923,
    "benign": 0.85,
    "danger": 1.1,
-   "score": 28.0,
-   "source": "Yahoo ^VIX/^VIX3M 02 Dec 08:47 ET",
+   "score": 29.2,
+   "source": "Yahoo ^VIX/^VIX3M 02 Dec 09:02 ET",
    "stale": false,
    "why": "Above 1 = panic right now"
   },
@@ -338,10 +338,10 @@
    "id": "i25",
    "pillar": "sent",
    "name": "CNN Fear & Greed (0-100)",
-   "value": 34.6,
+   "value": 34.3,
    "benign": 75,
    "danger": 5,
-   "score": 57.7,
+   "score": 58.1,
    "source": "CNN 02 Dec",
    "stale": false,
    "why": "Below 25 = extreme fear"
