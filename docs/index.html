@@ -370,9 +370,9 @@ load(); setInterval(load, 5 * 60 * 1000); setInterval(() => { if (AG) renderAgen
       symbols: [
         { proName: 'AMEX:SPY', title: 'S&P 500 (SPY)' },
         { proName: 'NASDAQ:QQQ', title: 'Nasdaq 100 (QQQ)' },
-        { proName: 'CBOE:VIX', title: 'VIX' },
-        { proName: 'TVC:US10Y', title: 'US 10-yr yield' },
-        { proName: 'TVC:DXY', title: 'US dollar index' },
+        { proName: 'CBOE:VX1!', title: 'VIX (front future)' },
+        { proName: 'FRED:DGS10', title: 'US 10-yr yield' },
+        { proName: 'CAPITALCOM:DXY', title: 'US dollar index' },
         { proName: 'TVC:GOLD', title: 'Gold' },
         { proName: 'TVC:SILVER', title: 'Silver' },
         { proName: 'BITSTAMP:BTCUSD', title: 'Bitcoin' }
@@ -387,16 +387,16 @@ load(); setInterval(load, 5 * 60 * 1000); setInterval(() => { if (AG) renderAgen
       tabs: [
         { title: 'Stocks & fear', originalTitle: 'Indices', symbols: [
           { s: 'AMEX:SPY', d: 'S&P 500 (SPY)' }, { s: 'NASDAQ:QQQ', d: 'Nasdaq 100 (QQQ)' },
-          { s: 'AMEX:DIA', d: 'Dow (DIA)' }, { s: 'AMEX:IWM', d: 'Small caps (IWM)' }, { s: 'CBOE:VIX', d: 'VIX' } ] },
+          { s: 'AMEX:DIA', d: 'Dow (DIA)' }, { s: 'AMEX:IWM', d: 'Small caps (IWM)' }, { s: 'CBOE:VX1!', d: 'VIX (front future)' } ] },
         { title: 'Rates & dollar', originalTitle: 'Bonds', symbols: [
-          { s: 'TVC:US10Y', d: 'US 10-yr yield' }, { s: 'TVC:US02Y', d: 'US 2-yr yield' }, { s: 'TVC:DXY', d: 'US dollar index' } ] },
+          { s: 'FRED:DGS10', d: 'US 10-yr yield' }, { s: 'FRED:DGS2', d: 'US 2-yr yield' }, { s: 'CAPITALCOM:DXY', d: 'US dollar index' } ] },
         { title: 'Metals & crypto', originalTitle: 'Metals', symbols: [
           { s: 'TVC:GOLD', d: 'Gold' }, { s: 'TVC:SILVER', d: 'Silver' }, { s: 'BITSTAMP:BTCUSD', d: 'Bitcoin' },
           { s: 'AMEX:DBA', d: 'Agriculture (DBA)' } ] }
       ]
     });
   }
-  var HM = { spx: 'SPX500', ndx: 'NASDAQ100', tsx: 'AllCAN' }, hmKey = 'spx';
+  var HM = { spx: 'SPX500', ndx: 'NASDAQ100', tsx: 'TSX' }, hmKey = 'spx';
   function heat() {
     mount('tvHeat', 'stock-heatmap', {
       exchanges: [], dataSource: HM[hmKey], grouping: 'sector', blockSize: 'market_cap_basic', blockColor: 'change',
