@@ -15,11 +15,6 @@
    "issue": 9,
    "since": "2026-11-18 07:10 ET"
   },
-  "ind:i23": {
-   "msg": "VIX / 3-month VIX = 1.065 (score 86/100). Above 1 = panic right now.",
-   "issue": 36,
-   "since": "2026-12-03 08:17 ET"
-  },
   "line:i23": {
    "msg": "VIX above 3-month VIX (panic): now 1.065.",
    "issue": 36,
