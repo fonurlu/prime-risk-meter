@@ -14,10 +14,16 @@
    "msg": "PRIME Risk Gauge is in the Yellow zone (31).",
    "issue": 38,
    "since": "2026-12-04 07:14 ET"
+  },
+  "line:i15": {
+   "msg": "S&P 500 below its 200-day: now -0.03.",
+   "issue": 39,
+   "since": "2026-12-04 09:36 ET"
   }
  },
  "sent_today": {
-  "zone:Yellow": "2026-12-04 07:14 ET"
+  "zone:Yellow": "2026-12-04 07:14 ET",
+  "line:i15": "2026-12-04 09:36 ET"
  },
  "day": "2026-12-04"
 }
