@@ -1,7 +1,7 @@
 {
  "fetch_errors": {},
- "updated": "2026-12-04 04:33 ET",
- "updated_iso": "2026-12-04T04:33:58.893621-05:00",
+ "updated": "2026-12-04 04:48 ET",
+ "updated_iso": "2026-12-04T04:48:59.202612-05:00",
  "gauge": 32,
  "zone": "Yellow",
  "contrarian": true,
@@ -28,13 +28,13 @@
    "key": "sent",
    "name": "Volatility & sentiment",
    "weight": 20,
-   "score": 53.6
+   "score": 52.4
   }
  ],
  "horizon": [
   {
    "name": "Correction (-10%) within 3 months",
-   "score": 40
+   "score": 39
   },
   {
    "name": "Bear market (-20%) within 6 months",
@@ -278,11 +278,11 @@
    "id": "i20",
    "pillar": "trend",
    "name": "Copper/gold ratio, 6-month change (%)",
-   "value": 6.07,
+   "value": 5.96,
    "benign": 5,
    "danger": -15,
    "score": 0.0,
-   "source": "Yahoo HG=F/GC=F 04 Dec 04:23 ET",
+   "source": "Yahoo HG=F/GC=F 04 Dec 04:38 ET",
    "stale": false,
    "why": "Falling = growth scare"
   },
@@ -302,11 +302,11 @@
    "id": "i22",
    "pillar": "sent",
    "name": "VIX",
-   "value": 21.25,
+   "value": 21.0,
    "benign": 14,
    "danger": 35,
-   "score": 34.5,
-   "source": "Yahoo ^VIX 04 Dec 04:18 ET",
+   "score": 33.3,
+   "source": "Yahoo ^VIX 04 Dec 04:33 ET",
    "stale": false,
    "why": "Wall Street fear gauge"
   },
@@ -314,11 +314,11 @@
    "id": "i23",
    "pillar": "sent",
    "name": "VIX / 3-month VIX",
-   "value": 1.046,
+   "value": 1.034,
    "benign": 0.85,
    "danger": 1.1,
-   "score": 78.4,
-   "source": "Yahoo ^VIX/^VIX3M 04 Dec 04:18 ET",
+   "score": 73.6,
+   "source": "Yahoo ^VIX/^VIX3M 04 Dec 04:33 ET",
    "stale": false,
    "why": "Above 1 = panic right now"
   },
