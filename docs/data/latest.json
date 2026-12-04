@@ -1,7 +1,7 @@
 {
  "fetch_errors": {},
- "updated": "2026-12-04 16:48 ET",
- "updated_iso": "2026-12-04T16:48:55.786797-05:00",
+ "updated": "2026-12-04 17:03 ET",
+ "updated_iso": "2026-12-04T17:03:55.476440-05:00",
  "gauge": 32,
  "zone": "Yellow",
  "contrarian": false,
@@ -246,7 +246,7 @@
    "benign": 0,
    "danger": -20,
    "score": 61.8,
-   "source": "Yahoo ^IXIC 04 Dec 16:48 ET",
+   "source": "Yahoo ^IXIC 04 Dec 17:03 ET",
    "stale": false,
    "why": "Health of the AI/tech leaders"
   },
@@ -278,11 +278,11 @@
    "id": "i20",
    "pillar": "trend",
    "name": "Copper/gold ratio, 6-month change (%)",
-   "value": 3.41,
+   "value": 3.5,
    "benign": 5,
    "danger": -15,
-   "score": 7.9,
-   "source": "Yahoo HG=F/GC=F 04 Dec 16:38 ET",
+   "score": 7.5,
+   "source": "Yahoo HG=F/GC=F 04 Dec 16:53 ET",
    "stale": false,
    "why": "Falling = growth scare"
   },
