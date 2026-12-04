@@ -9,8 +9,15 @@
    "msg": "AAII bulls minus bears (pts) = -21 (score 78/100). Retail investor mood (weekly).",
    "issue": 5,
    "since": "2026-11-17 07:20 ET"
+  },
+  "zone:Yellow": {
+   "msg": "PRIME Risk Gauge is in the Yellow zone (31).",
+   "issue": 38,
+   "since": "2026-12-04 07:14 ET"
   }
  },
- "sent_today": {},
+ "sent_today": {
+  "zone:Yellow": "2026-12-04 07:14 ET"
+ },
  "day": "2026-12-04"
 }
