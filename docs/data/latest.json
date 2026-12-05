@@ -1,7 +1,7 @@
 {
  "fetch_errors": {},
- "updated": "2026-12-05 15:46 ET",
- "updated_iso": "2026-12-05T15:46:15.694832-05:00",
+ "updated": "2026-12-05 16:01 ET",
+ "updated_iso": "2026-12-05T16:01:16.124385-05:00",
  "gauge": 32,
  "zone": "Yellow",
  "contrarian": false,
@@ -338,10 +338,10 @@
    "id": "i25",
    "pillar": "sent",
    "name": "CNN Fear & Greed (0-100)",
-   "value": 39.8,
+   "value": 39.9,
    "benign": 75,
    "danger": 5,
-   "score": 50.3,
+   "score": 50.1,
    "source": "CNN 04 Dec",
    "stale": false,
    "why": "Below 25 = extreme fear"
