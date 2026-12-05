@@ -1,7 +1,7 @@
 {
  "fetch_errors": {},
- "updated": "2026-12-04 23:12 ET",
- "updated_iso": "2026-12-04T23:12:20.224867-05:00",
+ "updated": "2026-12-04 23:27 ET",
+ "updated_iso": "2026-12-04T23:27:19.480867-05:00",
  "gauge": 32,
  "zone": "Yellow",
  "contrarian": false,
@@ -198,7 +198,7 @@
    "benign": 80,
    "danger": 140,
    "score": 17.4,
-   "source": "Yahoo ^MOVE 04 Dec 16:00 ET",
+   "source": "Yahoo ^MOVE 04 Dec 16:17 ET",
    "stale": false,
    "why": "Bond-market fear"
   },
