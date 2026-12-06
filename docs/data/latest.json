@@ -1,7 +1,7 @@
 {
  "fetch_errors": {},
- "updated": "2026-12-06 12:57 ET",
- "updated_iso": "2026-12-06T12:57:32.274080-05:00",
+ "updated": "2026-12-06 13:12 ET",
+ "updated_iso": "2026-12-06T13:12:32.559428-05:00",
  "gauge": 32,
  "zone": "Yellow",
  "contrarian": false,
@@ -246,7 +246,7 @@
    "benign": 0,
    "danger": -20,
    "score": 61.8,
-   "source": "Yahoo ^IXIC 04 Dec 17:15 ET",
+   "source": "Yahoo ^IXIC 04 Dec 17:16 ET",
    "stale": false,
    "why": "Health of the AI/tech leaders"
   },
