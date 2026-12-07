@@ -1,9 +1,22 @@
 {
  "_note": "Agenda for the risk meter page. One row per event. 'expected' = consensus; fill 'actual' when it is released and the page marks which scenario happened. tol = how far from expected still counts as 'in line'. 'tickers' = the names most affected. Page marks an event 'Released - data pending' once its time has passed with no actual, and shows a red STALE banner if this file is older than 36 hours. Refreshed by the scheduled Claude task (weekdays ~07:00, 12:00, 17:00 ET).",
- "updated": "2026-12-07 08:50 ET",
- "auto_checked": "2026-12-07 11:32 ET",
+ "updated": "2026-12-07 11:35 ET",
+ "auto_checked": "2026-12-07 11:35 ET",
  "auto_errors": [],
  "events": [
+  {
+   "date": "2026-12-07",
+   "time": "All day",
+   "event": "Fed blackout: FOMC meets Tue-Wed; positioning ahead of CPI + decision",
+   "tier": 1,
+   "unit": "",
+   "prev": null,
+   "expected": null,
+   "actual": null,
+   "if_higher": null,
+   "if_lower": null,
+   "in_line": "No Fed speakers. Thin pre-FOMC trade; headline risk comes from the US government funding deadline (Fri)."
+  },
   {
    "date": "2026-12-07",
    "time": "22:30",
@@ -27,17 +40,17 @@
    "in_line": "Hold at 4.85% is 99% priced; vote split (last 6-3) and Bullock presser are the focus"
   },
   {
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "time": "All day",
-   "event": "Fed blackout: FOMC meets Tue-Wed; positioning ahead of CPI + decision",
-   "tier": 1,
+   "event": "FOMC meeting day 1; US Treasury 20Y-30Y buyback operation",
+   "tier": 2,
    "unit": "",
    "prev": null,
    "expected": null,
    "actual": null,
    "if_higher": null,
    "if_lower": null,
-   "in_line": "No Fed speakers. Thin pre-FOMC trade; headline risk comes from the US government funding deadline (Fri)."
+   "in_line": "No decision today. Watch long-end yields into the buyback; a weak bid steepens the curve."
   },
   {
    "date": "2026-12-08",
@@ -83,16 +96,25 @@
   },
   {
    "date": "2026-12-08",
-   "time": "All day",
-   "event": "FOMC meeting day 1; US Treasury 20Y-30Y buyback operation",
+   "time": "20:00",
+   "event": "RBNZ policy decision (Wed morning Wellington)",
    "tier": 2,
-   "unit": "",
-   "prev": null,
-   "expected": null,
+   "unit": "%",
+   "prev": 2.75,
+   "expected": 3.0,
    "actual": null,
-   "if_higher": null,
-   "if_lower": null,
-   "in_line": "No decision today. Watch long-end yields into the buyback; a weak bid steepens the curve."
+   "tol": 0.0,
+   "if_higher": {
+    "market": "50bp or hawkish guide: NZD up, global yields firmer",
+    "meter": "+0 to +1",
+    "tickers": "NZD up; GLD slightly down"
+   },
+   "if_lower": {
+    "market": "Hold or dovish vote split: NZD down",
+    "meter": "0",
+    "tickers": "NZD down"
+   },
+   "in_line": "+25bp to 3.0% widely expected; some risk of a split vote"
   },
   {
    "date": "2026-12-08",
@@ -206,9 +228,9 @@
    "time": "After close",
    "event": "Broadcom (AVGO) Q4 FY26 results",
    "tier": 3,
-   "unit": "",
-   "prev": null,
-   "expected": null,
+   "unit": "AI rev $B",
+   "prev": 16.7,
+   "expected": 21.7,
    "actual": null,
    "if_higher": {
     "market": "Beat + strong AI guide: AI-semis relief rally",
@@ -220,7 +242,7 @@
     "meter": "+1 to +3",
     "tickers": "AVGO, NVDA, SMH, TSM down"
    },
-   "in_line": "Biggest earnings of the week (about 63% of the week's reporting market cap). Lands right after the Fed."
+   "in_line": "Company guided AI chip revenue $21.7B (+236% y/y) and total revenue ~$34.8B; margins (Q3 gross 75% vs 77.1%) and FY27 AI guide matter more than the headline beat"
   },
   {
    "date": "2026-12-09",
@@ -285,7 +307,7 @@
     "meter": "-2 (sentiment eases)",
     "tickers": "QQQ, IBB, IWM, GLD up"
    },
-   "in_line": "Consensus unchanged m/m on lower gasoline; y/y expected 3.7%. Lands the day after the Fed, so it sets the January hike odds."
+   "in_line": "Consensus unchanged m/m on lower gasoline; y/y expected 3.7%. Lands the day after the Fed, so it sets the January hike odds. Headline y/y consensus 3.7% (prior 3.7%); core y/y 2.9% (prior 2.6%)"
   },
   {
    "date": "2026-12-10",
@@ -396,7 +418,7 @@
   {
    "date": "2026-12-14",
    "time": "All day",
-   "event": "Week ahead: Canada CPI (Tue 15 Dec), US PPI and retail sales, flash PMIs (week of 14 Dec); Macklem speaks 15 Dec",
+   "event": "Week ahead: Oracle (ORCL) FQ2 results expected Mon 14 Dec (date unconfirmed), Canada CPI (Tue 15 Dec), US PPI and retail sales, flash PMIs, BoJ 18 Dec; Macklem speaks 15 Dec",
    "tier": 1,
    "unit": "",
    "prev": null,
@@ -405,6 +427,28 @@
    "if_higher": null,
    "if_lower": null,
    "in_line": "Nothing scheduled with a fixed time for Monday; this row is a heads-up for the following week."
+  },
+  {
+   "date": "2026-12-14",
+   "time": "After close",
+   "event": "Oracle (ORCL) fiscal Q2 FY27 results (date expected, not yet confirmed)",
+   "tier": 1,
+   "unit": "rev growth %",
+   "prev": 30,
+   "expected": 32,
+   "actual": null,
+   "tol": 2,
+   "if_higher": {
+    "market": "Cloud/RPO beat and capex funded: AI infrastructure relief",
+    "meter": "-1 to -2 (sentiment)",
+    "tickers": "ORCL, NVDA, AVGO, SMH up"
+   },
+   "if_lower": {
+    "market": "Miss or financing worries on AI build-out: AI complex sells off",
+    "meter": "+1 to +2",
+    "tickers": "ORCL, NVDA, AVGO, SMH down"
+   },
+   "in_line": "Guide: revenue +30-34%, cloud +65-71%, non-GAAP EPS $1.85-1.93; RPO was $664B at Aug 31"
   }
  ]
 }
