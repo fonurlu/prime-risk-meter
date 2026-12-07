@@ -1,7 +1,7 @@
 {
  "_note": "Agenda for the risk meter page. One row per event. 'expected' = consensus; fill 'actual' when it is released and the page marks which scenario happened. tol = how far from expected still counts as 'in line'. 'tickers' = the names most affected. Page marks an event 'Released - data pending' once its time has passed with no actual, and shows a red STALE banner if this file is older than 36 hours. Refreshed by the scheduled Claude task (weekdays ~07:00, 12:00, 17:00 ET).",
  "updated": "2026-12-07 11:35 ET",
- "auto_checked": "2026-12-07 14:18 ET",
+ "auto_checked": "2026-12-07 14:33 ET",
  "auto_errors": [],
  "events": [
   {
