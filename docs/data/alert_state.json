@@ -19,8 +19,15 @@
    "msg": "S&P 500 below its 200-day: now -0.03.",
    "issue": 39,
    "since": "2026-12-04 09:36 ET"
+  },
+  "line:i23": {
+   "msg": "VIX above 3-month VIX (panic): now 1.003.",
+   "issue": 40,
+   "since": "2026-12-07 07:46 ET"
   }
  },
- "sent_today": {},
+ "sent_today": {
+  "line:i23": "2026-12-07 07:46 ET"
+ },
  "day": "2026-12-07"
 }
