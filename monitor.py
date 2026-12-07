@@ -131,7 +131,8 @@ FRED_RULES = [  # (words in the event title, FRED series, mode, scale, decimals)
     ('housing starts', 'HOUST', 'level', 1, 0), ('jobless claims', 'ICSA', 'level', 0.001, 0),
     ('michigan', 'UMCSENT', 'level', 1, 1)]
 TICKERS = {'home depot': 'HD', 'disney': 'DIS', 'target': 'TGT', 'lowe': 'LOW', 'tjx': 'TJX', 'walmart': 'WMT', 'ross': 'ROST',
-           'nvidia': 'NVDA', 'intuit': 'INTU', 'palo alto': 'PANW', 'coreweave': 'CRWV', 'salesforce': 'CRM', 'zoom': 'ZM'}
+           'nvidia': 'NVDA', 'intuit': 'INTU', 'palo alto': 'PANW', 'coreweave': 'CRWV', 'salesforce': 'CRM', 'zoom': 'ZM',
+           'broadcom': 'AVGO', 'adobe': 'ADBE', 'costco': 'COST', 'lululemon': 'LULU'}
 
 
 def fred_obs(series, n=8):
