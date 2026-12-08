@@ -1,7 +1,7 @@
 {
  "fetch_errors": {},
- "updated": "2026-12-08 18:10 ET",
- "updated_iso": "2026-12-08T18:10:32.311658-05:00",
+ "updated": "2026-12-08 18:25 ET",
+ "updated_iso": "2026-12-08T18:25:32.208346-05:00",
  "gauge": 36,
  "zone": "Yellow",
  "contrarian": false,
@@ -54,7 +54,7 @@
    "benign": 1.5,
    "danger": -0.5,
    "score": 43.0,
-   "source": "FRED T10Y3M 2026-12-07",
+   "source": "FRED T10Y3M 2026-12-08",
    "stale": false,
    "why": "Inversion = recession in 6-18 months; un-inverting after an inversion is the late warning"
   },
@@ -278,11 +278,11 @@
    "id": "i20",
    "pillar": "trend",
    "name": "Copper/gold ratio, 6-month change (%)",
-   "value": 0.28,
+   "value": 0.33,
    "benign": 5,
    "danger": -15,
-   "score": 23.6,
-   "source": "Yahoo HG=F/GC=F 08 Dec 18:00 ET",
+   "score": 23.3,
+   "source": "Yahoo HG=F/GC=F 08 Dec 18:15 ET",
    "stale": false,
    "why": "Falling = growth scare"
   },
