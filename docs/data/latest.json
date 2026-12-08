@@ -1,7 +1,7 @@
 {
  "fetch_errors": {},
- "updated": "2026-12-07 22:24 ET",
- "updated_iso": "2026-12-07T22:24:16.209873-05:00",
+ "updated": "2026-12-07 22:39 ET",
+ "updated_iso": "2026-12-07T22:39:15.423270-05:00",
  "gauge": 36,
  "zone": "Yellow",
  "contrarian": true,
@@ -22,7 +22,7 @@
    "key": "trend",
    "name": "Market trend & breadth",
    "weight": 25,
-   "score": 37.1
+   "score": 37.2
   },
   {
    "key": "sent",
@@ -278,11 +278,11 @@
    "id": "i20",
    "pillar": "trend",
    "name": "Copper/gold ratio, 6-month change (%)",
-   "value": 0.71,
+   "value": 0.48,
    "benign": 5,
    "danger": -15,
-   "score": 21.4,
-   "source": "Yahoo HG=F/GC=F 07 Dec 22:14 ET",
+   "score": 22.6,
+   "source": "Yahoo HG=F/GC=F 07 Dec 22:29 ET",
    "stale": false,
    "why": "Falling = growth scare"
   },
