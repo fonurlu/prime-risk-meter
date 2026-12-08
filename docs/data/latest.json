@@ -1,7 +1,7 @@
 {
  "fetch_errors": {},
- "updated": "2026-12-08 16:22 ET",
- "updated_iso": "2026-12-08T16:22:48.154805-05:00",
+ "updated": "2026-12-08 16:37 ET",
+ "updated_iso": "2026-12-08T16:37:47.913695-05:00",
  "gauge": 36,
  "zone": "Yellow",
  "contrarian": false,
@@ -28,7 +28,7 @@
    "key": "sent",
    "name": "Volatility & sentiment",
    "weight": 20,
-   "score": 51.2
+   "score": 51.7
   }
  ],
  "horizon": [
@@ -194,11 +194,11 @@
    "id": "i13",
    "pillar": "credit",
    "name": "MOVE bond volatility",
-   "value": 93.54,
+   "value": 93.51,
    "benign": 80,
    "danger": 140,
-   "score": 22.6,
-   "source": "Yahoo ^MOVE 08 Dec 16:02 ET",
+   "score": 22.5,
+   "source": "Yahoo ^MOVE 08 Dec 16:17 ET",
    "stale": false,
    "why": "Bond-market fear"
   },
@@ -222,7 +222,7 @@
    "benign": 8,
    "danger": -8,
    "score": 59.6,
-   "source": "Yahoo ^GSPC 08 Dec 16:20 ET",
+   "source": "Yahoo ^GSPC 08 Dec 16:27 ET",
    "stale": false,
    "why": "Below the 200-day = bear trend"
   },
@@ -234,7 +234,7 @@
    "benign": 0,
    "danger": -20,
    "score": 36.0,
-   "source": "Yahoo ^GSPC 08 Dec 16:20 ET",
+   "source": "Yahoo ^GSPC 08 Dec 16:27 ET",
    "stale": false,
    "why": "-10 = correction, -20 = bear market"
   },
@@ -246,7 +246,7 @@
    "benign": 0,
    "danger": -20,
    "score": 64.8,
-   "source": "Yahoo ^IXIC 08 Dec 16:22 ET",
+   "source": "Yahoo ^IXIC 08 Dec 16:37 ET",
    "stale": false,
    "why": "Health of the AI/tech leaders"
   },
@@ -278,11 +278,11 @@
    "id": "i20",
    "pillar": "trend",
    "name": "Copper/gold ratio, 6-month change (%)",
-   "value": 0.41,
+   "value": 0.44,
    "benign": 5,
    "danger": -15,
-   "score": 22.9,
-   "source": "Yahoo HG=F/GC=F 08 Dec 16:11 ET",
+   "score": 22.8,
+   "source": "Yahoo HG=F/GC=F 08 Dec 16:27 ET",
    "stale": false,
    "why": "Falling = growth scare"
   },
@@ -302,11 +302,11 @@
    "id": "i22",
    "pillar": "sent",
    "name": "VIX",
-   "value": 21.69,
+   "value": 21.83,
    "benign": 14,
    "danger": 35,
-   "score": 36.6,
-   "source": "Yahoo ^VIX 08 Dec 16:07 ET",
+   "score": 37.3,
+   "source": "Yahoo ^VIX 08 Dec 16:15 ET",
    "stale": false,
    "why": "Wall Street fear gauge"
   },
@@ -314,11 +314,11 @@
    "id": "i23",
    "pillar": "sent",
    "name": "VIX / 3-month VIX",
-   "value": 0.953,
+   "value": 0.957,
    "benign": 0.85,
    "danger": 1.1,
-   "score": 41.2,
-   "source": "Yahoo ^VIX/^VIX3M 08 Dec 16:07 ET",
+   "score": 42.8,
+   "source": "Yahoo ^VIX/^VIX3M 08 Dec 16:15 ET",
    "stale": false,
    "why": "Above 1 = panic right now"
   },
