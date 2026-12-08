@@ -1,7 +1,7 @@
 {
  "_note": "Agenda for the risk meter page. One row per event. 'expected' = consensus; fill 'actual' when it is released and the page marks which scenario happened. tol = how far from expected still counts as 'in line'. 'tickers' = the names most affected. Page marks an event 'Released - data pending' once its time has passed with no actual, and shows a red STALE banner if this file is older than 36 hours. Refreshed by the scheduled Claude task (weekdays ~07:00, 12:00, 17:00 ET).",
- "updated": "2026-12-08 06:36 ET",
- "auto_checked": "2026-12-08 11:28 ET",
+ "updated": "2026-12-08 11:35 ET",
+ "auto_checked": "2026-12-08 11:35 ET",
  "auto_errors": [],
  "events": [
   {
@@ -25,7 +25,7 @@
    "unit": "%",
    "prev": 4.85,
    "expected": 4.85,
-   "actual": null,
+   "actual": 4.85,
    "tol": 0.0,
    "if_higher": {
     "market": "Surprise hike: AUD up, global yields up a touch",
@@ -37,7 +37,8 @@
     "meter": "0",
     "tickers": "AUD down"
    },
-   "in_line": "Hold at 4.85% is 99% priced; vote split (last 6-3) and Bullock presser are the focus"
+   "in_line": "Hold at 4.85% is 99% priced; vote split (last 6-3) and Bullock presser are the focus",
+   "actual_src": "Trading Economics calendar feed"
   },
   {
    "date": "2026-12-08",
@@ -64,7 +65,8 @@
    "tol": null,
    "if_higher": null,
    "if_lower": null,
-   "in_line": "No consensus published; low-impact context ahead of FOMC."
+   "in_line": "RELEASED: China Nov exports +30.2% y/y (cons 30.5, prior 35.2), imports +41.8% (cons 40.0), surplus $117.5B (cons 122); Canada Oct trade surplus C$4.55B (cons 4.95, prior 5.72). Slightly soft China exports, strong imports; low impact ahead of FOMC.",
+   "actual_src": "Trading Economics calendar feed"
   },
   {
    "date": "2026-12-08",
@@ -94,9 +96,9 @@
    "event": "US trade balance, October",
    "tier": 1,
    "unit": "$B",
-   "prev": -105,
-   "expected": -118.9,
-   "actual": null,
+   "prev": -104.5,
+   "expected": -119.4,
+   "actual": -120.3,
    "if_higher": {
     "market": "Wider deficit: drag on Q4 GDP tracking, tariff-front-running unwind",
     "meter": "0 to +1",
@@ -107,8 +109,31 @@
     "meter": "0 to -1",
     "tickers": "USD, industrials up"
    },
-   "in_line": "Second-tier; GDP-tracking input only",
-   "tol": 3
+   "in_line": "Deficit $120.3B vs -119.4 consensus (exports $331.4B; goods gap -149.7B on AI-related imports): in line; GDP-tracking input only",
+   "tol": 3,
+   "actual_src": "Trading Economics calendar feed"
+  },
+  {
+   "date": "2026-12-08",
+   "time": "13:00",
+   "event": "US 10-year note auction",
+   "tier": 2,
+   "unit": "",
+   "prev": null,
+   "expected": null,
+   "actual": null,
+   "tol": null,
+   "if_higher": {
+    "market": "Weak bid / tail: long yields up into FOMC",
+    "meter": "+1",
+    "tickers": "TLT, QQQ down"
+   },
+   "if_lower": {
+    "market": "Strong demand: yields ease",
+    "meter": "0 to -1",
+    "tickers": "TLT up"
+   },
+   "in_line": "Read with the 20Y-30Y buyback today; watch tail and indirect bid"
   },
   {
    "date": "2026-12-08",
@@ -204,7 +229,7 @@
    "tier": 1,
    "unit": "M",
    "prev": 3.75,
-   "expected": 3.68,
+   "expected": 3.65,
    "actual": null,
    "if_higher": {
     "market": "Stronger: housing stabilising despite 4%+ policy rate",
@@ -320,6 +345,28 @@
   },
   {
    "date": "2026-12-10",
+   "time": "03:00",
+   "event": "China new yuan loans and total social financing (Nov)",
+   "tier": 1,
+   "unit": "CNY B",
+   "prev": -100,
+   "expected": 136,
+   "actual": null,
+   "tol": null,
+   "if_higher": {
+    "market": "Stronger credit: China demand support for metals",
+    "meter": "0 to -1",
+    "tickers": "COPX up"
+   },
+   "if_lower": {
+    "market": "Weak credit impulse",
+    "meter": "0 to +1",
+    "tickers": "COPX down"
+   },
+   "in_line": "Consensus new loans CNY 136B, TSF CNY 1,900B (prior 1,150B)"
+  },
+  {
+   "date": "2026-12-10",
    "time": "03:30",
    "event": "Swiss National Bank rate decision",
    "tier": 1,
@@ -390,8 +437,8 @@
    "event": "US initial jobless claims",
    "tier": 1,
    "unit": "k",
-   "prev": null,
-   "expected": null,
+   "prev": 181,
+   "expected": 191,
    "actual": null,
    "if_higher": {
     "market": "Higher claims: labour cracks add to the -6k payroll shock; growth fear",
@@ -403,7 +450,30 @@
     "meter": "0",
     "tickers": "UUP up"
    },
-   "in_line": "Read together with the -6k November payrolls (unemployment 4.0% only because the labour force shrank)"
+   "in_line": "Read together with the -6k November payrolls (unemployment 4.0% only because the labour force shrank)",
+   "tol": 10
+  },
+  {
+   "date": "2026-12-10",
+   "time": "13:00",
+   "event": "US 30-year bond auction",
+   "tier": 2,
+   "unit": "",
+   "prev": null,
+   "expected": null,
+   "actual": null,
+   "tol": null,
+   "if_higher": {
+    "market": "Weak demand / tail: term premium up, long end sells off",
+    "meter": "+1 to +2",
+    "tickers": "TLT, QQQ, IWM down"
+   },
+   "if_lower": {
+    "market": "Solid demand: relief at the long end",
+    "meter": "0 to -1",
+    "tickers": "TLT up"
+   },
+   "in_line": "Lands the day after the FOMC and CPI; long-end demand test"
   },
   {
    "date": "2026-12-10",
@@ -509,13 +579,13 @@
    "time": "All day",
    "event": "Week ahead: Oracle (ORCL) FQ2 results expected around 14 Dec (date unconfirmed); Canada CPI Mon 14 Dec; US PPI + Empire State Tue 15 Dec; Macklem speaks 15 Dec; US retail sales 16 Dec; BoE and ECB 17 Dec; BoJ 18 Dec",
    "tier": 1,
-   "unit": "",
-   "prev": null,
+   "unit": "% y/y",
+   "prev": 3.1,
    "expected": null,
    "actual": null,
    "if_higher": null,
    "if_lower": null,
-   "in_line": "Nothing scheduled with a fixed time for Monday; this row is a heads-up for the following week."
+   "in_line": "Prior 3.1% y/y (core 2.0%); consensus not yet published; date per Scotiabank calendar"
   },
   {
    "date": "2026-12-14",
@@ -537,6 +607,28 @@
     "tickers": "CAD down"
    },
    "in_line": "Consensus not yet published; date per Scotiabank calendar"
+  },
+  {
+   "date": "2026-12-14",
+   "time": "21:00",
+   "event": "China Nov activity data: industrial production, retail sales, fixed-asset investment",
+   "tier": 1,
+   "unit": "% y/y",
+   "prev": 4.8,
+   "expected": 5.0,
+   "actual": null,
+   "tol": 0.3,
+   "if_higher": {
+    "market": "Firmer China activity: metals and copper bid",
+    "meter": "0 to -1",
+    "tickers": "COPX, GLD up"
+   },
+   "if_lower": {
+    "market": "Weaker activity: industrial-metal demand worry",
+    "meter": "0 to +1",
+    "tickers": "COPX down"
+   },
+   "in_line": "Consensus IP +5.0% (prior 4.8), retail sales +0.7% (prior 0.4), FAI YTD -8.3% (prior -8.1)"
   },
   {
    "date": "2026-12-14",
@@ -565,9 +657,9 @@
    "time": "08:30",
    "event": "US PPI, November",
    "tier": 1,
-   "unit": "",
-   "prev": null,
-   "expected": null,
+   "unit": "% m/m",
+   "prev": 0.3,
+   "expected": -0.1,
    "actual": null,
    "if_higher": {
     "market": "Hotter producer prices: reinforces sticky-inflation read after CPI",
@@ -579,15 +671,16 @@
     "meter": "0 to -1",
     "tickers": "TLT up"
    },
-   "in_line": "Secondary to CPI; consensus not yet published"
+   "in_line": "Consensus -0.1% headline, core +0.2% (prior 0.3 / 0.3); secondary to CPI",
+   "tol": 0.1
   },
   {
    "date": "2026-12-15",
    "time": "08:30",
    "event": "Empire State manufacturing survey, December",
    "tier": 1,
-   "unit": "",
-   "prev": null,
+   "unit": "index",
+   "prev": 7.8,
    "expected": null,
    "actual": null,
    "if_higher": {
