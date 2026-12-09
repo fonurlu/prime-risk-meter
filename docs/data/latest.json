@@ -1,7 +1,7 @@
 {
  "fetch_errors": {},
- "updated": "2026-12-09 07:50 ET",
- "updated_iso": "2026-12-09T07:50:51.899528-05:00",
+ "updated": "2026-12-09 08:35 ET",
+ "updated_iso": "2026-12-09T08:35:46.907799-05:00",
  "gauge": 37,
  "zone": "Yellow",
  "contrarian": false,
@@ -22,19 +22,19 @@
    "key": "trend",
    "name": "Market trend & breadth",
    "weight": 25,
-   "score": 37.6
+   "score": 37.5
   },
   {
    "key": "sent",
    "name": "Volatility & sentiment",
    "weight": 20,
-   "score": 55.5
+   "score": 52.5
   }
  ],
  "horizon": [
   {
    "name": "Correction (-10%) within 3 months",
-   "score": 47
+   "score": 45
   },
   {
    "name": "Bear market (-20%) within 6 months",
@@ -278,11 +278,11 @@
    "id": "i20",
    "pillar": "trend",
    "name": "Copper/gold ratio, 6-month change (%)",
-   "value": -2.12,
+   "value": -1.88,
    "benign": 5,
    "danger": -15,
-   "score": 35.6,
-   "source": "Yahoo HG=F/GC=F 09 Dec 07:40 ET",
+   "score": 34.4,
+   "source": "Yahoo HG=F/GC=F 09 Dec 08:25 ET",
    "stale": false,
    "why": "Falling = growth scare"
   },
@@ -302,11 +302,11 @@
    "id": "i22",
    "pillar": "sent",
    "name": "VIX",
-   "value": 22.61,
+   "value": 21.99,
    "benign": 14,
    "danger": 35,
-   "score": 41.0,
-   "source": "Yahoo ^VIX 09 Dec 07:35 ET",
+   "score": 38.0,
+   "source": "Yahoo ^VIX 09 Dec 08:20 ET",
    "stale": false,
    "why": "Wall Street fear gauge"
   },
@@ -314,11 +314,11 @@
    "id": "i23",
    "pillar": "sent",
    "name": "VIX / 3-month VIX",
-   "value": 0.991,
+   "value": 0.964,
    "benign": 0.85,
    "danger": 1.1,
-   "score": 56.4,
-   "source": "Yahoo ^VIX/^VIX3M 09 Dec 07:35 ET",
+   "score": 45.6,
+   "source": "Yahoo ^VIX/^VIX3M 09 Dec 08:20 ET",
    "stale": false,
    "why": "Above 1 = panic right now"
   },
@@ -338,10 +338,10 @@
    "id": "i25",
    "pillar": "sent",
    "name": "CNN Fear & Greed (0-100)",
-   "value": 29.4,
+   "value": 30.3,
    "benign": 75,
    "danger": 5,
-   "score": 65.1,
+   "score": 63.9,
    "source": "CNN 09 Dec",
    "stale": false,
    "why": "Below 25 = extreme fear"
