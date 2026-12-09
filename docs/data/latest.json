@@ -1,7 +1,7 @@
 {
  "fetch_errors": {},
- "updated": "2026-12-08 23:55 ET",
- "updated_iso": "2026-12-08T23:55:13.018705-05:00",
+ "updated": "2026-12-09 00:10 ET",
+ "updated_iso": "2026-12-09T00:10:12.475681-05:00",
  "gauge": 37,
  "zone": "Yellow",
  "contrarian": false,
@@ -282,7 +282,7 @@
    "benign": 5,
    "danger": -15,
    "score": 37.9,
-   "source": "Yahoo HG=F/GC=F 08 Dec 23:45 ET",
+   "source": "Yahoo HG=F/GC=F 09 Dec 00:00 ET",
    "stale": false,
    "why": "Falling = growth scare"
   },
@@ -338,10 +338,10 @@
    "id": "i25",
    "pillar": "sent",
    "name": "CNN Fear & Greed (0-100)",
-   "value": 30.7,
+   "value": 30.6,
    "benign": 75,
    "danger": 5,
-   "score": 63.3,
+   "score": 63.4,
    "source": "CNN 08 Dec",
    "stale": false,
    "why": "Below 25 = extreme fear"
