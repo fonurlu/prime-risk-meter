@@ -1,7 +1,7 @@
 {
  "_note": "Agenda for the risk meter page. One row per event. 'expected' = consensus; fill 'actual' when it is released and the page marks which scenario happened. tol = how far from expected still counts as 'in line'. 'tickers' = the names most affected. Page marks an event 'Released - data pending' once its time has passed with no actual, and shows a red STALE banner if this file is older than 36 hours. Refreshed by the scheduled Claude task (weekdays ~07:00, 12:00, 17:00 ET).",
- "updated": "2026-12-09 10:09 ET",
- "auto_checked": "2026-12-09 10:09 ET",
+ "updated": "2026-12-09 10:20 ET",
+ "auto_checked": "2026-12-09 10:20 ET",
  "auto_errors": [],
  "events": [
   {
@@ -174,7 +174,7 @@
    "unit": "bp",
    "prev": 25,
    "expected": 25,
-   "actual": null,
+   "actual": 25,
    "tol": 0,
    "if_higher": {
     "market": "50bp hike or hawkish guide (more hikes): CAD up, TSX financials up, rate-sensitive TSX names down",
@@ -186,7 +186,8 @@
     "meter": "-1",
     "tickers": "CAD down; XRE, XUT up"
    },
-   "in_line": "25bp to 2.75% is about 92% priced (Reuters poll 24 of 30); guidance wording is what moves it"
+   "in_line": "25bp to 2.75% is about 92% priced (Reuters poll 24 of 30); guidance wording is what moves it",
+   "actual_src": "BoC hiked 25bp to 2.75% (TradingView calendar, 9 Dec 10:15 ET)"
   },
   {
    "date": "2026-12-09",
@@ -196,7 +197,7 @@
    "unit": "M",
    "prev": 3.75,
    "expected": 3.68,
-   "actual": null,
+   "actual": 3.49,
    "if_higher": {
     "market": "Stronger: housing stabilising despite 4%+ policy rate",
     "meter": "0",
@@ -208,7 +209,8 @@
     "tickers": "XHB, ITB down"
    },
    "in_line": "Low market impact on Fed day",
-   "tol": 0.1
+   "tol": 0.1,
+   "actual_src": "NAR via TradingView calendar, 9 Dec 10:15 ET (consensus 3.65-3.68)"
   },
   {
    "date": "2026-12-09",
