@@ -1,10 +1,5 @@
 {
  "active": {
-  "ind:i07": {
-   "msg": "Consumer sentiment (U. Michigan) = 48.1 (score 100/100). Low = consumers pulling back.",
-   "issue": 1,
-   "since": "2026-11-09 13:17 ET"
-  },
   "ind:i24": {
    "msg": "AAII bulls minus bears (pts) = -21 (score 78/100). Retail investor mood (weekly).",
    "issue": 5,
@@ -19,8 +14,45 @@
    "msg": "S&P 500 below its 200-day: now -0.03.",
    "issue": 39,
    "since": "2026-12-04 09:36 ET"
+  },
+  "ind:i10": {
+   "msg": "Junk vs Treasuries, 3-month change (%) = -3.91 (score 82/100). Junk bonds lagging Treasuries = risk-off.",
+   "issue": 42,
+   "since": "2026-12-10 17:00 ET"
+  },
+  "ind:i15": {
+   "msg": "S&P 500 vs 200-day average (%) = -4.43 (score 78/100). Below the 200-day = bear trend.",
+   "issue": 42,
+   "since": "2026-12-10 17:00 ET"
+  },
+  "ind:i17": {
+   "msg": "Nasdaq drawdown from 1-yr high (%) = -15.45 (score 77/100). Health of the AI/tech leaders.",
+   "issue": 42,
+   "since": "2026-12-10 17:00 ET"
+  },
+  "ind:i25": {
+   "msg": "CNN Fear & Greed (0-100) = 24.1 (score 73/100). Below 25 = extreme fear.",
+   "issue": 42,
+   "since": "2026-12-10 17:00 ET"
+  },
+  "line:i23": {
+   "msg": "VIX above 3-month VIX (panic): now 1.015.",
+   "issue": 42,
+   "since": "2026-12-10 17:00 ET"
+  },
+  "line:i17": {
+   "msg": "Nasdaq 15% below its high: now -15.45.",
+   "issue": 42,
+   "since": "2026-12-10 17:00 ET"
   }
  },
- "sent_today": {},
+ "sent_today": {
+  "ind:i10": "2026-12-10 17:00 ET",
+  "ind:i15": "2026-12-10 17:00 ET",
+  "ind:i17": "2026-12-10 17:00 ET",
+  "ind:i25": "2026-12-10 17:00 ET",
+  "line:i23": "2026-12-10 17:00 ET",
+  "line:i17": "2026-12-10 17:00 ET"
+ },
  "day": "2026-12-10"
 }
