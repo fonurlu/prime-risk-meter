@@ -1,7 +1,7 @@
 {
   "_note": "Agenda for the risk meter page. One row per event. 'expected' = consensus; fill 'actual' when it is released and the page marks which scenario happened. tol = how far from expected still counts as 'in line'. 'tickers' = the names most affected. Page marks an event 'Released - data pending' once its time has passed with no actual, and shows a red STALE banner if this file is older than 36 hours. Refreshed by the scheduled Claude task (weekdays ~07:00, 12:00, 17:00 ET).",
-  "updated": "2026-12-10 11:40 ET",
-  "auto_checked": "2026-12-10 11:40 ET",
+  "updated": "2026-12-10 16:36 ET",
+  "auto_checked": "2026-12-10 16:36 ET",
   "auto_errors": [],
   "events": [
     {
@@ -377,7 +377,7 @@
         "meter": "-1",
         "tickers": "QQQ, IWM up"
       },
-      "in_line": "Funding deadlines have added tail risk unrelated to policy before. No US economic data scheduled today."
+      "in_line": "Funding deadlines have added tail risk unrelated to policy before. No US economic data scheduled today. Latest reporting found (1 Dec): no agreement; another stopgap CR under discussion, Iran-war funding limits disputed."
     },
     {
       "date": "2026-12-11",
@@ -625,6 +625,36 @@
     },
     {
       "date": "2026-12-16",
+      "time": "Pre-open",
+      "event": "Jabil (JBL) FQ1 FY27 results (before open)",
+      "tier": 1,
+      "unit": "",
+      "prev": null,
+      "expected": null,
+      "actual": null,
+      "if_higher": {
+        "market": "Beat / raise: AI data-centre hardware demand confirmed",
+        "meter": "-1 to -2",
+        "tickers": [
+          "JBL",
+          "SMCI",
+          "VRT"
+        ]
+      },
+      "if_lower": {
+        "market": "Miss / guide-down: AI supply-chain worry",
+        "meter": "+1 to +2",
+        "tickers": [
+          "JBL",
+          "SMCI",
+          "VRT"
+        ]
+      },
+      "in_line": "Date/timing per stockti calendar; confirm with company release.",
+      "tol": null
+    },
+    {
+      "date": "2026-12-16",
       "time": "08:30",
       "event": "US retail sales, November (m/m)",
       "tier": 2,
@@ -688,6 +718,36 @@
         "tickers": "IWM down"
       },
       "in_line": "Consensus not yet published"
+    },
+    {
+      "date": "2026-12-17",
+      "time": "Pre-open",
+      "event": "Accenture (ACN) FQ1 FY27 results",
+      "tier": 2,
+      "unit": "",
+      "prev": null,
+      "expected": null,
+      "actual": null,
+      "if_higher": {
+        "market": "Strong bookings / AI services: IT-services relief",
+        "meter": "-1 to -2",
+        "tickers": [
+          "ACN",
+          "IT",
+          "EPAM"
+        ]
+      },
+      "if_lower": {
+        "market": "Weak bookings: AI-disruption fear for services names",
+        "meter": "+1 to +2",
+        "tickers": [
+          "ACN",
+          "IT",
+          "EPAM"
+        ]
+      },
+      "in_line": "Date per stockti calendar; confirm timing.",
+      "tol": null
     },
     {
       "date": "2026-12-17",
@@ -800,6 +860,66 @@
       "in_line": "Warsh said he leans on the four-week average of claims"
     },
     {
+      "date": "2026-12-17",
+      "time": "After close",
+      "event": "Micron (MU) FQ1 FY27 results (after close; call 4:30 pm ET)",
+      "tier": 3,
+      "unit": "",
+      "prev": null,
+      "expected": null,
+      "actual": null,
+      "if_higher": {
+        "market": "Beat and strong HBM/DRAM guide: AI-memory trade supported",
+        "meter": "-1 to -2",
+        "tickers": [
+          "MU",
+          "NVDA",
+          "SOXX",
+          "AMD"
+        ]
+      },
+      "if_lower": {
+        "market": "Miss or soft guide: AI-capex doubts, semis sell off",
+        "meter": "+1 to +2",
+        "tickers": [
+          "MU",
+          "NVDA",
+          "SOXX",
+          "AMD"
+        ]
+      },
+      "in_line": "Date Thu 17 Dec per two calendars; release time not company-confirmed. Consensus not verified.",
+      "tol": null
+    },
+    {
+      "date": "2026-12-17",
+      "time": "After close",
+      "event": "Nike (NKE) FQ2 FY27 results (date disputed: 16 or 17 Dec)",
+      "tier": 1,
+      "unit": "",
+      "prev": null,
+      "expected": null,
+      "actual": null,
+      "if_higher": {
+        "market": "Beat: consumer discretionary relief",
+        "meter": "-1 to -2",
+        "tickers": [
+          "NKE",
+          "XLY"
+        ]
+      },
+      "if_lower": {
+        "market": "Miss: consumer weakness",
+        "meter": "+1 to +2",
+        "tickers": [
+          "NKE",
+          "XLY"
+        ]
+      },
+      "in_line": "Calendars conflict (Wed 16 vs Thu 17 Dec after close); confirm with company.",
+      "tol": null
+    },
+    {
       "date": "2026-12-18",
       "time": "All day",
       "event": "Bank of Japan policy decision (date unconfirmed)",
@@ -845,6 +965,34 @@
     },
     {
       "date": "2026-12-18",
+      "time": "Pre-open",
+      "event": "Darden (DRI) FQ2 FY27 results (before open)",
+      "tier": 1,
+      "unit": "",
+      "prev": null,
+      "expected": null,
+      "actual": null,
+      "if_higher": {
+        "market": "Beat: casual-dining spend resilient",
+        "meter": "-1 to -2",
+        "tickers": [
+          "DRI",
+          "XLY"
+        ]
+      },
+      "if_lower": {
+        "market": "Miss: consumer pullback",
+        "meter": "+1 to +2",
+        "tickers": [
+          "DRI",
+          "XLY"
+        ]
+      },
+      "in_line": "Per calendar listings; confirm timing.",
+      "tol": null
+    },
+    {
+      "date": "2026-12-18",
       "time": "08:30",
       "event": "Canada retail sales, October (m/m)",
       "tier": 1,
@@ -864,6 +1012,36 @@
         "tickers": "CAD down"
       },
       "in_line": "Prior +0.8%; ex-autos +1.0%"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "After close",
+      "event": "Carnival (CCL) Q4 FY26 results",
+      "tier": 1,
+      "unit": "",
+      "prev": null,
+      "expected": null,
+      "actual": null,
+      "if_higher": {
+        "market": "Beat: travel demand strong",
+        "meter": "-1 to -2",
+        "tickers": [
+          "CCL",
+          "RCL",
+          "NCLH"
+        ]
+      },
+      "if_lower": {
+        "market": "Miss: fuel / demand worry",
+        "meter": "+1 to +2",
+        "tickers": [
+          "CCL",
+          "RCL",
+          "NCLH"
+        ]
+      },
+      "in_line": "Per stockti calendar; confirm timing.",
+      "tol": null
     }
   ]
 }
