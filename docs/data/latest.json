@@ -1,9 +1,7 @@
 {
- "fetch_errors": {
-  "fred:UMCSENT": "500 Server Error: Internal Server Error for url: https://api.stlouisfed.org/fred/series/observations?series_id=UMCSENT&a"
- },
- "updated": "2026-12-10 17:00 ET",
- "updated_iso": "2026-12-10T17:00:53.188301-05:00",
+ "fetch_errors": {},
+ "updated": "2026-12-10 17:15 ET",
+ "updated_iso": "2026-12-10T17:15:52.380990-05:00",
  "gauge": 42,
  "zone": "Yellow",
  "contrarian": false,
@@ -24,7 +22,7 @@
    "key": "trend",
    "name": "Market trend & breadth",
    "weight": 25,
-   "score": 47.9
+   "score": 48.0
   },
   {
    "key": "sent",
@@ -128,8 +126,8 @@
    "benign": 85,
    "danger": 55,
    "score": 100.0,
-   "source": "FRED UMCSENT 2026-10-01 (stale)",
-   "stale": true,
+   "source": "FRED UMCSENT 2026-10-01",
+   "stale": false,
    "why": "Low = consumers pulling back"
   },
   {
@@ -248,7 +246,7 @@
    "benign": 0,
    "danger": -20,
    "score": 77.2,
-   "source": "Yahoo ^IXIC 10 Dec 17:00 ET",
+   "source": "Yahoo ^IXIC 10 Dec 17:15 ET",
    "stale": false,
    "why": "Health of the AI/tech leaders"
   },
@@ -280,11 +278,11 @@
    "id": "i20",
    "pillar": "trend",
    "name": "Copper/gold ratio, 6-month change (%)",
-   "value": -2.28,
+   "value": -2.36,
    "benign": 5,
    "danger": -15,
-   "score": 36.4,
-   "source": "Yahoo HG=F/GC=F 10 Dec 16:50 ET",
+   "score": 36.8,
+   "source": "Yahoo HG=F/GC=F 10 Dec 16:59 ET",
    "stale": false,
    "why": "Falling = growth scare"
   },
