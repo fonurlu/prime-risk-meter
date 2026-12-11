@@ -1,7 +1,7 @@
 {
   "_note": "Agenda for the risk meter page. One row per event. 'expected' = consensus; fill 'actual' when it is released and the page marks which scenario happened. tol = how far from expected still counts as 'in line'. 'tickers' = the names most affected. Page marks an event 'Released - data pending' once its time has passed with no actual, and shows a red STALE banner if this file is older than 36 hours. Refreshed by the scheduled Claude task (weekdays ~07:00, 12:00, 17:00 ET).",
-  "updated": "2026-12-11 06:50 ET",
-  "auto_checked": "2026-12-11 06:50 ET",
+  "updated": "2026-12-11 11:35 ET",
+  "auto_checked": "2026-12-11 11:35 ET",
   "auto_errors": [],
   "events": [
     {
@@ -172,7 +172,7 @@
         "meter": "+1",
         "tickers": "COST, WMT down"
       },
-      "in_line": "Largest retail reporter of the week"
+      "in_line": "Largest retail reporter of the week | Result not verified by the 11 Dec 12:00 run (searches returned only the 2025 print)."
     },
     {
       "date": "2026-12-11",
@@ -229,7 +229,7 @@
         "meter": "0 to +1",
         "tickers": "GBP down"
       },
-      "in_line": "Consensus about +0.1% m/m."
+      "in_line": "Consensus about +0.1% m/m. ONS release confirmed 11 Dec 07:00 UK (02:00 ET); actual not yet verified."
     },
     {
       "date": "2026-12-11",
@@ -586,7 +586,7 @@
         "meter": "-1",
         "tickers": "GBP down"
       },
-      "in_line": "Consensus not yet confirmed; vote split and guidance move gilts and global long ends"
+      "in_line": "Consensus not yet confirmed; vote split and guidance move gilts and global long ends Time confirmed 12:00 UTC (07:00 ET) per ThriveInMarkets."
     },
     {
       "date": "2026-12-17",
