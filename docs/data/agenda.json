@@ -1,7 +1,7 @@
 {
  "_note": "Agenda for the risk meter page. One row per event. 'expected' = consensus; fill 'actual' when it is released and the page marks which scenario happened. tol = how far from expected still counts as 'in line'. 'tickers' = the names most affected. Page marks an event 'Released - data pending' once its time has passed with no actual, and shows a red STALE banner if this file is older than 36 hours. Refreshed by the scheduled Claude task (weekdays ~07:00, 12:00, 17:00 ET).",
- "updated": "2026-12-11 12:53 ET",
- "auto_checked": "2026-12-11 13:38 ET",
+ "updated": "2026-12-11 16:40 ET",
+ "auto_checked": "2026-12-11 16:40 ET",
  "auto_errors": [],
  "events": [
   {
@@ -195,7 +195,7 @@
     "meter": "+2 to +4",
     "tickers": "SPY down, GLD up"
    },
-   "in_line": "Senate failed 45-50 on its own stopgap Dec 9; Thune set up a vote on the House bill, likely today. Passage by midnight = no shutdown. Sources: GovExec, States Newsroom."
+   "in_line": "Senate failed 45-50 on its own stopgap Dec 9; Thune set up a vote on the House bill, likely today. Passage by midnight = no shutdown. Sources: GovExec, States Newsroom. | 16:45 ET run could not confirm the Senate outcome from a dated source."
   },
   {
    "date": "2026-12-11",
@@ -231,7 +231,7 @@
     "meter": "0 to +1",
     "tickers": "GBP down"
    },
-   "in_line": "Consensus about +0.1% m/m. ONS release confirmed 11 Dec 07:00 UK (02:00 ET); actual not yet verified."
+   "in_line": "Consensus about +0.1% m/m. ONS release confirmed 11 Dec 07:00 UK (02:00 ET); actual not yet verified. ONS page confirms 07:00 UK release; actual still unverified."
   },
   {
    "date": "2026-12-11",
