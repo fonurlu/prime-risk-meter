@@ -35,30 +35,12 @@
    "issue": 42,
    "since": "2026-12-10 17:00 ET"
   },
-  "line:i23": {
-   "msg": "VIX above 3-month VIX (panic): now 1.015.",
-   "issue": 42,
-   "since": "2026-12-10 17:00 ET"
-  },
-  "line:i17": {
-   "msg": "Nasdaq 15% below its high: now -15.45.",
-   "issue": 42,
-   "since": "2026-12-10 17:00 ET"
-  },
   "ind:i07": {
    "msg": "Consumer sentiment (U. Michigan) = 48.0 (score 100/100). Low = consumers pulling back.",
    "issue": 43,
    "since": "2026-12-10 17:15 ET"
   }
  },
- "sent_today": {
-  "ind:i10": "2026-12-10 17:00 ET",
-  "ind:i15": "2026-12-10 17:00 ET",
-  "ind:i17": "2026-12-10 17:00 ET",
-  "ind:i25": "2026-12-10 17:00 ET",
-  "line:i23": "2026-12-10 17:00 ET",
-  "line:i17": "2026-12-10 17:00 ET",
-  "ind:i07": "2026-12-10 17:15 ET"
- },
- "day": "2026-12-10"
+ "sent_today": {},
+ "day": "2026-12-11"
 }
