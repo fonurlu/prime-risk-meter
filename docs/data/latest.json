@@ -1,7 +1,7 @@
 {
  "fetch_errors": {},
- "updated": "2026-12-14 08:38 ET",
- "updated_iso": "2026-12-14T08:38:27.688696-05:00",
+ "updated": "2026-12-14 08:53 ET",
+ "updated_iso": "2026-12-14T08:53:27.993531-05:00",
  "gauge": 41,
  "zone": "Yellow",
  "contrarian": false,
@@ -28,7 +28,7 @@
    "key": "sent",
    "name": "Volatility & sentiment",
    "weight": 20,
-   "score": 55.9
+   "score": 55.5
   }
  ],
  "horizon": [
@@ -278,11 +278,11 @@
    "id": "i20",
    "pillar": "trend",
    "name": "Copper/gold ratio, 6-month change (%)",
-   "value": -3.13,
+   "value": -3.09,
    "benign": 5,
    "danger": -15,
-   "score": 40.6,
-   "source": "Yahoo HG=F/GC=F 14 Dec 08:28 ET",
+   "score": 40.4,
+   "source": "Yahoo HG=F/GC=F 14 Dec 08:43 ET",
    "stale": false,
    "why": "Falling = growth scare"
   },
@@ -302,11 +302,11 @@
    "id": "i22",
    "pillar": "sent",
    "name": "VIX",
-   "value": 23.72,
+   "value": 23.6,
    "benign": 14,
    "danger": 35,
-   "score": 46.3,
-   "source": "Yahoo ^VIX 14 Dec 08:23 ET",
+   "score": 45.7,
+   "source": "Yahoo ^VIX 14 Dec 08:38 ET",
    "stale": false,
    "why": "Wall Street fear gauge"
   },
@@ -314,11 +314,11 @@
    "id": "i23",
    "pillar": "sent",
    "name": "VIX / 3-month VIX",
-   "value": 0.979,
+   "value": 0.974,
    "benign": 0.85,
    "danger": 1.1,
-   "score": 51.6,
-   "source": "Yahoo ^VIX/^VIX3M 14 Dec 08:23 ET",
+   "score": 49.6,
+   "source": "Yahoo ^VIX/^VIX3M 14 Dec 08:38 ET",
    "stale": false,
    "why": "Above 1 = panic right now"
   },
@@ -338,10 +338,10 @@
    "id": "i25",
    "pillar": "sent",
    "name": "CNN Fear & Greed (0-100)",
-   "value": 28.4,
+   "value": 28.1,
    "benign": 75,
    "danger": 5,
-   "score": 66.6,
+   "score": 67.0,
    "source": "CNN 14 Dec",
    "stale": false,
    "why": "Below 25 = extreme fear"
