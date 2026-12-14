@@ -1,7 +1,7 @@
 {
  "fetch_errors": {},
- "updated": "2026-12-14 16:35 ET",
- "updated_iso": "2026-12-14T16:35:56.101468-05:00",
+ "updated": "2026-12-14 16:50 ET",
+ "updated_iso": "2026-12-14T16:50:56.138614-05:00",
  "gauge": 43,
  "zone": "Yellow",
  "contrarian": false,
@@ -246,7 +246,7 @@
    "benign": 0,
    "danger": -20,
    "score": 77.8,
-   "source": "Yahoo ^IXIC 14 Dec 16:35 ET",
+   "source": "Yahoo ^IXIC 14 Dec 16:50 ET",
    "stale": false,
    "why": "Health of the AI/tech leaders"
   },
@@ -282,7 +282,7 @@
    "benign": 5,
    "danger": -15,
    "score": 41.6,
-   "source": "Yahoo HG=F/GC=F 14 Dec 16:25 ET",
+   "source": "Yahoo HG=F/GC=F 14 Dec 16:40 ET",
    "stale": false,
    "why": "Falling = growth scare"
   },
