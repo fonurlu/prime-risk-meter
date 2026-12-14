@@ -29,8 +29,15 @@
    "msg": "Consumer sentiment (U. Michigan) = 48.0 (score 100/100). Low = consumers pulling back.",
    "issue": 43,
    "since": "2026-12-10 17:15 ET"
+  },
+  "ind:i17": {
+   "msg": "Nasdaq drawdown from 1-yr high (%) = -14.27 (score 71/100). Health of the AI/tech leaders.",
+   "issue": 44,
+   "since": "2026-12-14 11:36 ET"
   }
  },
- "sent_today": {},
+ "sent_today": {
+  "ind:i17": "2026-12-14 11:36 ET"
+ },
  "day": "2026-12-14"
 }
