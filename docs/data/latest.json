@@ -1,8 +1,8 @@
 {
  "fetch_errors": {},
- "updated": "2026-12-14 16:50 ET",
- "updated_iso": "2026-12-14T16:50:56.138614-05:00",
- "gauge": 43,
+ "updated": "2026-12-14 17:07 ET",
+ "updated_iso": "2026-12-14T17:07:10.441096-05:00",
+ "gauge": 44,
  "zone": "Yellow",
  "contrarian": false,
  "pillars": [
@@ -10,7 +10,7 @@
    "key": "macro",
    "name": "Macro / recession",
    "weight": 30,
-   "score": 35.6
+   "score": 35.8
   },
   {
    "key": "credit",
@@ -22,7 +22,7 @@
    "key": "trend",
    "name": "Market trend & breadth",
    "weight": 25,
-   "score": 52.1
+   "score": 52.3
   },
   {
    "key": "sent",
@@ -50,11 +50,11 @@
    "id": "i01",
    "pillar": "macro",
    "name": "Yield curve 10y-3m (%)",
-   "value": 0.51,
+   "value": 0.47,
    "benign": 1.5,
    "danger": -0.5,
-   "score": 49.5,
-   "source": "FRED T10Y3M 2026-12-11",
+   "score": 51.5,
+   "source": "FRED T10Y3M 2026-12-14",
    "stale": false,
    "why": "Inversion = recession in 6-18 months; un-inverting after an inversion is the late warning"
   },
@@ -222,7 +222,7 @@
    "benign": 8,
    "danger": -8,
    "score": 83.1,
-   "source": "Yahoo ^GSPC 14 Dec 16:20 ET",
+   "source": "Yahoo ^GSPC 14 Dec 16:53 ET",
    "stale": false,
    "why": "Below the 200-day = bear trend"
   },
@@ -234,7 +234,7 @@
    "benign": 0,
    "danger": -20,
    "score": 53.3,
-   "source": "Yahoo ^GSPC 14 Dec 16:20 ET",
+   "source": "Yahoo ^GSPC 14 Dec 16:53 ET",
    "stale": false,
    "why": "-10 = correction, -20 = bear market"
   },
@@ -246,7 +246,7 @@
    "benign": 0,
    "danger": -20,
    "score": 77.8,
-   "source": "Yahoo ^IXIC 14 Dec 16:50 ET",
+   "source": "Yahoo ^IXIC 14 Dec 17:07 ET",
    "stale": false,
    "why": "Health of the AI/tech leaders"
   },
@@ -278,11 +278,11 @@
    "id": "i20",
    "pillar": "trend",
    "name": "Copper/gold ratio, 6-month change (%)",
-   "value": -3.33,
+   "value": -3.55,
    "benign": 5,
    "danger": -15,
-   "score": 41.6,
-   "source": "Yahoo HG=F/GC=F 14 Dec 16:40 ET",
+   "score": 42.8,
+   "source": "Yahoo HG=F/GC=F 14 Dec 16:56 ET",
    "stale": false,
    "why": "Falling = growth scare"
   },
