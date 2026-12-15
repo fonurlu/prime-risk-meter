@@ -1,7 +1,7 @@
 {
  "_note": "Agenda for the risk meter page. One row per event. 'expected' = consensus; fill 'actual' when it is released and the page marks which scenario happened. tol = how far from expected still counts as 'in line'. 'tickers' = the names most affected. Page marks an event 'Released - data pending' once its time has passed with no actual, and shows a red STALE banner if this file is older than 36 hours. Refreshed by the scheduled Claude task (weekdays ~07:00, 12:00, 17:00 ET).",
- "updated": "2026-12-15 06:50 ET",
- "auto_checked": "2026-12-15 11:20 ET",
+ "updated": "2026-12-15 11:45 ET",
+ "auto_checked": "2026-12-15 11:45 ET",
  "auto_errors": [],
  "events": [
   {
@@ -136,7 +136,7 @@
     "meter": "0 to -1",
     "tickers": "QQQ up"
    },
-   "in_line": "First Fed/BoC commentary after Fed hike and BoC hike to 2.75%; times not published, no FOMC blackout this week."
+   "in_line": "First Fed/BoC commentary after Fed hike and BoC hike to 2.75%; times not published, no FOMC blackout this week. | Newsquawk also lists Bowman pre-recorded FSB remarks, then Senate Banking testimony later Tue (no times)."
   },
   {
    "date": "2026-12-15",
@@ -202,9 +202,9 @@
    "event": "US PPI, November",
    "tier": 1,
    "unit": "% m/m",
-   "prev": 0.3,
+   "prev": 0.1,
    "expected": -0.2,
-   "actual": null,
+   "actual": -0.1,
    "if_higher": {
     "market": "Hotter producer prices: reinforces sticky-inflation read after CPI",
     "meter": "0 to +1",
@@ -215,7 +215,7 @@
     "meter": "0 to -1",
     "tickers": "TLT up"
    },
-   "in_line": "Headline PPI seen -0.2% m/m (energy drag); prior +0.3%. Core PPI seen +0.2%.",
+   "in_line": "Headline PPI seen -0.2% m/m (energy drag); prior +0.3%. Core PPI seen +0.2%. | Released: -0.1% m/m vs -0.2% exp (prior revised +0.1%): slightly hotter than expected but still negative on energy.",
    "tol": 0.1
   },
   {
@@ -226,7 +226,7 @@
    "unit": "index",
    "prev": 7.8,
    "expected": 9.5,
-   "actual": null,
+   "actual": 15.9,
    "if_higher": {
     "market": "Stronger factory activity",
     "meter": "0",
@@ -237,7 +237,7 @@
     "meter": "0 to +1",
     "tickers": "XLI"
    },
-   "in_line": "Low impact"
+   "in_line": "Low impact | Released: 15.9 vs 9.5 exp (prior 7.8): strong beat, factory activity firmer."
   },
   {
    "date": "2026-12-15",
@@ -245,9 +245,9 @@
    "event": "US core PPI, November (m/m)",
    "tier": 2,
    "unit": "%",
-   "prev": 0.3,
+   "prev": 0.0,
    "expected": 0.2,
-   "actual": null,
+   "actual": 0.4,
    "tol": 0.1,
    "if_higher": {
     "market": "Hotter pipeline inflation: more hike risk",
@@ -259,7 +259,7 @@
     "meter": "-1",
     "tickers": "TLT, QQQ up"
    },
-   "in_line": "Consensus 0.2% (TradingView); headline PPI consensus -0.1%"
+   "in_line": "Consensus 0.2% (TradingView); headline PPI consensus -0.1% | Released: +0.4% m/m vs +0.2% exp (prior 0.0%): hot miss, hawkish for Jan hike odds."
   },
   {
    "unit": "",
@@ -268,7 +268,7 @@
    "actual": null,
    "if_higher": null,
    "if_lower": null,
-   "in_line": "Scheduled; watch for surprise vs consensus. Meter: context only until released.",
+   "in_line": "Scheduled; decision time ~09:45 ET, result not captured. Context only.",
    "date": "2026-12-15",
    "time": "09:45",
    "event": "Hungary NBH policy announcement (December)",
@@ -412,7 +412,7 @@
    "tier": 1,
    "unit": "",
    "prev": null,
-   "expected": null,
+   "expected": 54.0,
    "actual": null,
    "tol": null,
    "if_higher": {
@@ -425,20 +425,29 @@
     "meter": "+1",
     "tickers": "IWM down"
    },
-   "in_line": "Consensus not yet published"
+   "in_line": "Consensus not yet published | Consensus (TradingView): manufacturing 54.0, services 54.5."
   },
   {
-   "unit": "",
-   "prev": null,
-   "expected": null,
+   "unit": "index",
+   "prev": 25,
+   "expected": 26,
    "actual": null,
-   "if_higher": null,
-   "if_lower": null,
-   "in_line": "Scheduled; watch for surprise vs consensus. Meter: context only until released.",
+   "if_higher": {
+    "market": "Firmer builder sentiment",
+    "meter": "0",
+    "tickers": "ITB, XHB up"
+   },
+   "if_lower": {
+    "market": "Weaker builder sentiment with high mortgage rates",
+    "meter": "0 to +1",
+    "tickers": "ITB, XHB down"
+   },
+   "in_line": "Prior 25; low impact.",
    "date": "2026-12-16",
    "time": "10:00",
    "event": "US NAHB housing market index, December",
-   "tier": 2
+   "tier": 2,
+   "tol": 2
   },
   {
    "date": "2026-12-16",
@@ -679,7 +688,7 @@
    "tier": 1,
    "unit": "%",
    "prev": 9.9,
-   "expected": null,
+   "expected": -4.3,
    "actual": null,
    "tol": 5,
    "if_higher": {
@@ -692,7 +701,7 @@
     "meter": "0 to +1",
     "tickers": "XHB, ITB down"
    },
-   "in_line": "Prior 1.309M annualized, +9.9% m/m; building permits 1.295M"
+   "in_line": "Consensus 1.253M annualized (prior 1.309M, +9.9% m/m); permits seen 1.315M."
   },
   {
    "date": "2026-12-17",
@@ -721,9 +730,9 @@
    "time": "08:30",
    "event": "US import prices and building permits, November",
    "tier": 1,
-   "unit": "",
-   "prev": null,
-   "expected": null,
+   "unit": "% m/m",
+   "prev": 1.1,
+   "expected": -0.4,
    "actual": null,
    "if_higher": {
     "market": "Hotter import prices: sticky inflation",
@@ -735,8 +744,8 @@
     "meter": "0 to -1",
     "tickers": "TLT, XHB"
    },
-   "in_line": "Low impact vs central banks.",
-   "tol": null
+   "in_line": "Import prices consensus -0.4% m/m (prior +1.1%); permits consensus 1.315M (prior 1.295M). Low impact vs central banks.",
+   "tol": 0.3
   },
   {
    "date": "2026-12-17",
@@ -797,6 +806,28 @@
    },
    "in_line": "Consensus: EPS ~$0.39, revenue ~$11.15bn | Calendars conflict (Wed 16 vs Thu 17 Dec after close); confirm with company.",
    "tol": null
+  },
+  {
+   "date": "2026-12-17",
+   "time": "10:00",
+   "event": "US pending home sales, November (m/m)",
+   "tier": 3,
+   "unit": "% m/m",
+   "prev": -4.7,
+   "expected": 0.3,
+   "actual": null,
+   "tol": 1.5,
+   "if_higher": {
+    "market": "Housing demand stabilises",
+    "meter": "0",
+    "tickers": "ITB, XHB up"
+   },
+   "if_lower": {
+    "market": "Another drop: housing strained by rates",
+    "meter": "0 to +1",
+    "tickers": "ITB, XHB down"
+   },
+   "in_line": "Consensus +0.3% after -4.7%. Low impact."
   },
   {
    "date": "2026-12-18",
@@ -925,7 +956,7 @@
     "meter": "-1",
     "tickers": "CAD down"
    },
-   "in_line": "Prior +0.8%; ex-autos +1.0%"
+   "in_line": "Prior +0.8%; ex-autos +1.0% | Ex-autos consensus -0.9%."
   },
   {
    "date": "2026-12-18",
@@ -993,6 +1024,28 @@
    "tol": null
   },
   {
+   "date": "2026-12-18",
+   "time": "10:00",
+   "event": "BoJ Governor Ueda press conference (after policy decision)",
+   "tier": 2,
+   "unit": "",
+   "prev": null,
+   "expected": null,
+   "actual": null,
+   "tol": null,
+   "if_higher": {
+    "market": "Hawkish guidance on further hikes: JPY up, JGB yields up",
+    "meter": "+1",
+    "tickers": "JPY up; high-beta tech down"
+   },
+   "if_lower": {
+    "market": "Dovish: carry trades extend",
+    "meter": "0 to -1",
+    "tickers": "JPY down"
+   },
+   "in_line": "Time approximate (Tokyo afternoon); guidance on 2027 path matters more than the hike itself."
+  },
+  {
    "date": "2026-12-21",
    "time": "All day",
    "event": "No major scheduled US data; positioning after quad witching, Fed Jan hike pricing, year-end liquidity",
@@ -1035,6 +1088,28 @@
     "tickers": "XLY, IWM down"
    },
    "in_line": "Prior 103.3. Also 20-yr bond and 5-yr TIPS auctions at 14:00 ET (tails push yields up)."
+  },
+  {
+   "date": "2026-12-22",
+   "time": "08:30",
+   "event": "No major data; ADP weekly pulse, Chicago Fed activity index (Dec 21), T-bill auctions",
+   "tier": 3,
+   "unit": "",
+   "prev": null,
+   "expected": null,
+   "actual": null,
+   "tol": null,
+   "if_higher": {
+    "market": "",
+    "meter": "0",
+    "tickers": ""
+   },
+   "if_lower": {
+    "market": "",
+    "meter": "0",
+    "tickers": ""
+   },
+   "in_line": "Light calendar; Q3 GDP final, Nov core PCE (cons +0.2% m/m, prior +0.3%) and durable goods follow Wed Dec 23."
   }
  ]
 }
