@@ -1,7 +1,7 @@
 {
  "fetch_errors": {},
  "updated": "2026-12-14 19:36 ET",
- "updated_iso": "2026-12-14T19:36:06.269568-05:00",
+ "updated_iso": "2026-12-14T19:36:17.017217-05:00",
  "gauge": 44,
  "zone": "Yellow",
  "contrarian": false,
@@ -278,7 +278,7 @@
    "id": "i20",
    "pillar": "trend",
    "name": "Copper/gold ratio, 6-month change (%)",
-   "value": -3.47,
+   "value": -3.48,
    "benign": 5,
    "danger": -15,
    "score": 42.4,
