@@ -1,7 +1,7 @@
 {
  "_note": "Agenda for the risk meter page. One row per event. 'expected' = consensus; fill 'actual' when it is released and the page marks which scenario happened. tol = how far from expected still counts as 'in line'. 'tickers' = the names most affected. Page marks an event 'Released - data pending' once its time has passed with no actual, and shows a red STALE banner if this file is older than 36 hours. Refreshed by the scheduled Claude task (weekdays ~07:00, 12:00, 17:00 ET).",
- "updated": "2026-12-15 11:45 ET",
- "auto_checked": "2026-12-15 16:21 ET",
+ "updated": "2026-12-15 16:45 ET",
+ "auto_checked": "2026-12-15 16:45 ET",
  "auto_errors": [],
  "events": [
   {
@@ -474,7 +474,7 @@
   {
    "date": "2026-12-16",
    "time": "After close",
-   "event": "Lennar (LEN) FQ4 FY26 results (after close; time unconfirmed)",
+   "event": "Lennar (LEN) FQ4 FY26 results (after close ~4:30 pm ET; EPS est 1.42, rev 8.71bln)",
    "tier": 1,
    "unit": "",
    "prev": null,
@@ -575,7 +575,7 @@
   {
    "date": "2026-12-17",
    "time": "Pre-open",
-   "event": "Accenture (ACN) FQ1 FY27 results",
+   "event": "Accenture (ACN) FQ1 FY27 results (before open ~6:40 ET; EPS est 3.94, rev 19.35bln)",
    "tier": 2,
    "unit": "",
    "prev": null,
@@ -750,7 +750,7 @@
   {
    "date": "2026-12-17",
    "time": "After close",
-   "event": "Micron (MU) FQ1 FY27 results (after close; call 4:30 pm ET)",
+   "event": "Micron (MU) FQ1 FY27 results (after close ~4:00 pm ET; EPS est ~38.28, rev ~61.8bln; call 4:30 pm ET)",
    "tier": 3,
    "unit": "",
    "prev": null,
@@ -876,7 +876,7 @@
   {
    "date": "2026-12-18",
    "time": "Pre-open",
-   "event": "Darden (DRI) FQ2 FY27 results (before open)",
+   "event": "Darden (DRI) FQ2 FY27 results (before open ~7:00 ET; EPS est 2.26, rev 3.27bln)",
    "tier": 1,
    "unit": "",
    "prev": null,
@@ -995,8 +995,8 @@
   },
   {
    "date": "2026-12-18",
-   "time": "After close",
-   "event": "Carnival (CCL) Q4 FY26 results",
+   "time": "Pre-open",
+   "event": "Carnival (CCL) Q4 FY26 results (before open ~9:15 ET; EPS est 0.22, rev 6.47bln)",
    "tier": 1,
    "unit": "",
    "prev": null,
