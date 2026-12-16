@@ -39,8 +39,15 @@
    "msg": "CNN Fear & Greed (0-100) = 25.3 (score 71/100). Below 25 = extreme fear.",
    "issue": 48,
    "since": "2026-12-15 08:36 ET"
+  },
+  "line:i17": {
+   "msg": "Nasdaq 15% below its high: now -16.28.",
+   "issue": 49,
+   "since": "2026-12-16 07:05 ET"
   }
  },
- "sent_today": {},
+ "sent_today": {
+  "line:i17": "2026-12-16 07:05 ET"
+ },
  "day": "2026-12-16"
 }
