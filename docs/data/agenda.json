@@ -1,7 +1,7 @@
 {
  "_note": "Agenda for the risk meter page. One row per event. 'expected' = consensus; fill 'actual' when it is released and the page marks which scenario happened. tol = how far from expected still counts as 'in line'. 'tickers' = the names most affected. Page marks an event 'Released - data pending' once its time has passed with no actual, and shows a red STALE banner if this file is older than 36 hours. Refreshed by the scheduled Claude task (weekdays ~07:00, 12:00, 17:00 ET).",
- "updated": "2026-12-16 09:36 ET",
- "auto_checked": "2026-12-16 11:21 ET",
+ "updated": "2026-12-16 11:35 ET",
+ "auto_checked": "2026-12-16 11:35 ET",
  "auto_errors": [],
  "events": [
   {
@@ -185,13 +185,13 @@
    "tol": null
   },
   {
-   "unit": "",
-   "prev": null,
+   "unit": "%",
+   "prev": 2.0,
    "expected": null,
-   "actual": null,
+   "actual": 2.0,
    "if_higher": null,
    "if_lower": null,
-   "in_line": "Scheduled; watch for surprise vs consensus. Meter: context only until released.",
+   "in_line": "Released: Riksbank policy rate held at 2.00% (per TradingView). Context only for the meter.",
    "date": "2026-12-16",
    "time": "All day",
    "event": "Riksbank policy announcement and press conference (Wed)",
@@ -269,7 +269,7 @@
     "meter": "+1 (sentiment)",
     "tickers": "XLY, WMT, AMZN down"
    },
-   "in_line": "Consensus 0.0% m/m (prior +0.2%); control group matters for Q4 GDP tracking. Data due 08:30 ET; no actual yet at time of refresh.",
+   "in_line": "Consensus 0.0% m/m (prior +0.2%); released 0.0% m/m, ex-autos 0.0% vs -0.1% exp: in line.",
    "actual_src": "FRED RSAFS 2026-11, auto 16 Dec 08:51 ET"
   },
   {
@@ -321,7 +321,7 @@
    "unit": "index",
    "prev": 25,
    "expected": 26,
-   "actual": null,
+   "actual": 24,
    "if_higher": {
     "market": "Firmer builder sentiment",
     "meter": "0",
@@ -332,7 +332,7 @@
     "meter": "0 to +1",
     "tickers": "ITB, XHB down"
    },
-   "in_line": "Prior 25; low impact.",
+   "in_line": "Prior 25; low impact. | Released: 24 vs 25 exp: marginally weaker builder sentiment.",
    "date": "2026-12-16",
    "time": "10:00",
    "event": "US NAHB housing market index, December",
