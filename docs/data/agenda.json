@@ -1,7 +1,7 @@
 {
  "_note": "Agenda for the risk meter page. One row per event. 'expected' = consensus; fill 'actual' when it is released and the page marks which scenario happened. tol = how far from expected still counts as 'in line'. 'tickers' = the names most affected. Page marks an event 'Released - data pending' once its time has passed with no actual, and shows a red STALE banner if this file is older than 36 hours. Refreshed by the scheduled Claude task (weekdays ~07:00, 12:00, 17:00 ET).",
- "updated": "2026-12-16 06:36 ET",
- "auto_checked": "2026-12-16 08:36 ET",
+ "updated": "2026-12-16 08:51 ET",
+ "auto_checked": "2026-12-16 08:51 ET",
  "auto_errors": [],
  "events": [
   {
@@ -257,7 +257,7 @@
    "unit": "%",
    "prev": 0.2,
    "expected": 0.0,
-   "actual": null,
+   "actual": 0.0,
    "tol": 0.2,
    "if_higher": {
     "market": "Strong consumer: supports more Fed hikes, yields up",
@@ -269,7 +269,8 @@
     "meter": "+1 (sentiment)",
     "tickers": "XLY, WMT, AMZN down"
    },
-   "in_line": "Consensus 0.0% m/m (prior +0.2%); control group matters for Q4 GDP tracking. Data due 08:30 ET; no actual yet at time of refresh."
+   "in_line": "Consensus 0.0% m/m (prior +0.2%); control group matters for Q4 GDP tracking. Data due 08:30 ET; no actual yet at time of refresh.",
+   "actual_src": "FRED RSAFS 2026-11, auto 16 Dec 08:51 ET"
   },
   {
    "date": "2026-12-16",
