@@ -1,7 +1,7 @@
 {
  "fetch_errors": {},
- "updated": "2026-12-16 16:35 ET",
- "updated_iso": "2026-12-16T16:35:53.692914-05:00",
+ "updated": "2026-12-16 16:50 ET",
+ "updated_iso": "2026-12-16T16:50:53.573666-05:00",
  "gauge": 43,
  "zone": "Yellow",
  "contrarian": false,
@@ -222,7 +222,7 @@
    "benign": 8,
    "danger": -8,
    "score": 84.0,
-   "source": "Yahoo ^GSPC 16 Dec 16:20 ET",
+   "source": "Yahoo ^GSPC 16 Dec 16:36 ET",
    "stale": false,
    "why": "Below the 200-day = bear trend"
   },
@@ -234,7 +234,7 @@
    "benign": 0,
    "danger": -20,
    "score": 54.0,
-   "source": "Yahoo ^GSPC 16 Dec 16:20 ET",
+   "source": "Yahoo ^GSPC 16 Dec 16:36 ET",
    "stale": false,
    "why": "-10 = correction, -20 = bear market"
   },
@@ -246,7 +246,7 @@
    "benign": 0,
    "danger": -20,
    "score": 75.2,
-   "source": "Yahoo ^IXIC 16 Dec 16:35 ET",
+   "source": "Yahoo ^IXIC 16 Dec 16:50 ET",
    "stale": false,
    "why": "Health of the AI/tech leaders"
   },
@@ -282,7 +282,7 @@
    "benign": 5,
    "danger": -15,
    "score": 34.6,
-   "source": "Yahoo HG=F/GC=F 16 Dec 16:25 ET",
+   "source": "Yahoo HG=F/GC=F 16 Dec 16:40 ET",
    "stale": false,
    "why": "Falling = growth scare"
   },
