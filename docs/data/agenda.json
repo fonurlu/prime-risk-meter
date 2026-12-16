@@ -1,7 +1,7 @@
 {
  "_note": "Agenda for the risk meter page. One row per event. 'expected' = consensus; fill 'actual' when it is released and the page marks which scenario happened. tol = how far from expected still counts as 'in line'. 'tickers' = the names most affected. Page marks an event 'Released - data pending' once its time has passed with no actual, and shows a red STALE banner if this file is older than 36 hours. Refreshed by the scheduled Claude task (weekdays ~07:00, 12:00, 17:00 ET).",
- "updated": "2026-12-16 08:51 ET",
- "auto_checked": "2026-12-16 09:21 ET",
+ "updated": "2026-12-16 09:36 ET",
+ "auto_checked": "2026-12-16 09:36 ET",
  "auto_errors": [],
  "events": [
   {
@@ -280,7 +280,7 @@
    "unit": "%",
    "prev": -0.4,
    "expected": 0.1,
-   "actual": null,
+   "actual": -0.1,
    "tol": 0.2,
    "if_higher": {
     "market": "Rebound: growth firmer",
@@ -292,7 +292,8 @@
     "meter": "0 to +1",
     "tickers": "XLI down"
    },
-   "in_line": "Prior -0.4%"
+   "in_line": "Prior -0.4%",
+   "actual_src": "FRED INDPRO 2026-11, auto 16 Dec 09:36 ET"
   },
   {
    "date": "2026-12-16",
