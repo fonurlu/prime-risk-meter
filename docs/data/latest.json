@@ -1,7 +1,7 @@
 {
  "fetch_errors": {},
- "updated": "2026-12-15 19:50 ET",
- "updated_iso": "2026-12-15T19:50:55.216908-05:00",
+ "updated": "2026-12-15 20:05 ET",
+ "updated_iso": "2026-12-15T20:05:50.424020-05:00",
  "gauge": 45,
  "zone": "Yellow",
  "contrarian": false,
@@ -16,13 +16,13 @@
    "key": "credit",
    "name": "Credit & liquidity",
    "weight": 25,
-   "score": 33.6
+   "score": 33.2
   },
   {
    "key": "trend",
    "name": "Market trend & breadth",
    "weight": 25,
-   "score": 56.9
+   "score": 56.8
   },
   {
    "key": "sent",
@@ -158,10 +158,10 @@
    "id": "i10",
    "pillar": "credit",
    "name": "Junk vs Treasuries, 3-month change (%)",
-   "value": -4.51,
+   "value": -4.37,
    "benign": 1.0,
    "danger": -5.0,
-   "score": 91.8,
+   "score": 89.5,
    "source": "Yahoo HYG/IEF 15 Dec 16:00 ET",
    "stale": false,
    "why": "Junk bonds lagging Treasuries = risk-off"
@@ -254,7 +254,7 @@
    "id": "i18",
    "pillar": "trend",
    "name": "Equal-weight vs cap-weight S&P, 3m (%)",
-   "value": 7.01,
+   "value": 6.64,
    "benign": 2,
    "danger": -5,
    "score": 0.0,
@@ -266,10 +266,10 @@
    "id": "i19",
    "pillar": "trend",
    "name": "Equal-weight S&P vs 200-day (%)",
-   "value": -1.33,
+   "value": -1.32,
    "benign": 8,
    "danger": -8,
-   "score": 58.3,
+   "score": 58.2,
    "source": "Yahoo RSP 15 Dec 16:00 ET",
    "stale": false,
    "why": "Breadth of the market"
@@ -278,11 +278,11 @@
    "id": "i20",
    "pillar": "trend",
    "name": "Copper/gold ratio, 6-month change (%)",
-   "value": -4.19,
+   "value": -4.15,
    "benign": 5,
    "danger": -15,
-   "score": 46.0,
-   "source": "Yahoo HG=F/GC=F 15 Dec 19:40 ET",
+   "score": 45.8,
+   "source": "Yahoo HG=F/GC=F 15 Dec 19:55 ET",
    "stale": false,
    "why": "Falling = growth scare"
   },
