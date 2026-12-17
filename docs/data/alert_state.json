@@ -20,11 +20,6 @@
    "issue": 42,
    "since": "2026-12-10 17:00 ET"
   },
-  "ind:i15": {
-   "msg": "S&P 500 vs 200-day average (%) = -4.43 (score 78/100). Below the 200-day = bear trend.",
-   "issue": 42,
-   "since": "2026-12-10 17:00 ET"
-  },
   "ind:i07": {
    "msg": "Consumer sentiment (U. Michigan) = 48.0 (score 100/100). Low = consumers pulling back.",
    "issue": 43,
