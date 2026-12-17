@@ -1,7 +1,7 @@
 {
  "fetch_errors": {},
- "updated": "2026-12-16 22:50 ET",
- "updated_iso": "2026-12-16T22:50:59.955285-05:00",
+ "updated": "2026-12-16 23:05 ET",
+ "updated_iso": "2026-12-16T23:05:47.586365-05:00",
  "gauge": 43,
  "zone": "Yellow",
  "contrarian": false,
@@ -282,7 +282,7 @@
    "benign": 5,
    "danger": -15,
    "score": 37.1,
-   "source": "Yahoo HG=F/GC=F 16 Dec 22:40 ET",
+   "source": "Yahoo HG=F/GC=F 16 Dec 22:54 ET",
    "stale": false,
    "why": "Falling = growth scare"
   },
