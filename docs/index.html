@@ -263,7 +263,7 @@ function scen(title, s, cls) {
   return el('div', { className: 'sx ' + (cls || '') }, [h, dl]);
 }
 function evCard(e) {
-  const o = outcome(e), [rl, rc] = RES[o];
+  const o = outcome(e), [rl, rc] = RES[o] || [String(o), 'var(--accent)']; // unknown/free-text result: show it as-is instead of crashing
   const head = el('div', { className: 'ev-h' }, [el('span', { className: 'ev-t', textContent: e.time }), el('span', { className: 'ev-n', textContent: e.event }),
     el('span', { className: 'dots', title: 'Importance', textContent: '\u25CF'.repeat(e.tier) + '\u25CB'.repeat(3 - e.tier) }),
     Object.assign(el('span', { className: 'res', textContent: rl }), { style: `background:${rc}` })]);
@@ -310,7 +310,7 @@ async function load() {
     const local = (f) => fetch(`data/${f}?t=${Date.now()}`, { cache: 'no-store' }).then((r) => r.json());
     const get = (f) => (window.EMBED && window.EMBED[f]) ? Promise.resolve(window.EMBED[f]) : api(f).catch(() => local(f));
     const [d, h, ag] = await Promise.all([get('latest.json'), get('history.json').catch(() => []), get('agenda.json').catch(() => null)]);
-    AG = ag; renderAgenda();
+    AG = ag; try { renderAgenda(); } catch (e) { console.error('agenda failed', e); $('agsum').textContent = 'Agenda could not be drawn (the gauge below is unaffected).'; }
     const top = d.pillars.slice().sort((a, b) => b.score - a.score)[0];
     const next = d.gauge < 30 ? 30 : d.gauge < 50 ? 50 : d.gauge < 70 ? 70 : null;
     const ageMin = Math.round((Date.now() - new Date(d.updated_iso)) / 60000);
