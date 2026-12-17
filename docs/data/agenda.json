@@ -1,7 +1,7 @@
 {
  "_note": "Agenda for the risk meter page. One row per event. 'expected' = consensus; fill 'actual' when it is released and the page marks which scenario happened. tol = how far from expected still counts as 'in line'. 'tickers' = the names most affected. Page marks an event 'Released - data pending' once its time has passed with no actual, and shows a red STALE banner if this file is older than 36 hours. Refreshed by the scheduled Claude task (weekdays ~07:00, 12:00, 17:00 ET).",
- "updated": "2026-12-17 06:50 ET",
- "auto_checked": "2026-12-17 08:35 ET",
+ "updated": "2026-12-17 08:50 ET",
+ "auto_checked": "2026-12-17 08:50 ET",
  "auto_errors": [],
  "events": [
   {
@@ -434,7 +434,7 @@
    "unit": "%",
    "prev": 9.9,
    "expected": -4.3,
-   "actual": null,
+   "actual": 1191.0,
    "tol": 5,
    "if_higher": {
     "market": "Further rebound despite 4%+ policy rate",
@@ -446,7 +446,8 @@
     "meter": "0 to +1",
     "tickers": "XHB, ITB down"
    },
-   "in_line": "Consensus 1.253M annualized (prior 1.309M, +9.9% m/m); permits seen 1.315M."
+   "in_line": "Consensus 1.253M annualized (prior 1.309M, +9.9% m/m); permits seen 1.315M.",
+   "actual_src": "FRED HOUST 2026-11, auto 17 Dec 08:50 ET"
   },
   {
    "date": "2026-12-17",
@@ -456,7 +457,7 @@
    "unit": "k",
    "prev": 193,
    "expected": 195,
-   "actual": null,
+   "actual": 181.0,
    "tol": 10,
    "if_higher": {
     "market": "Higher claims: labour cracks",
@@ -468,7 +469,8 @@
     "meter": "0",
     "tickers": "UUP up"
    },
-   "in_line": "Warsh said he leans on the four-week average of claims"
+   "in_line": "Warsh said he leans on the four-week average of claims",
+   "actual_src": "FRED ICSA 2026-12, auto 17 Dec 08:50 ET"
   },
   {
    "date": "2026-12-17",
