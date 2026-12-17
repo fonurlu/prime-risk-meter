@@ -24,11 +24,17 @@
    "msg": "Consumer sentiment (U. Michigan) = 48.0 (score 100/100). Low = consumers pulling back.",
    "issue": 43,
    "since": "2026-12-10 17:15 ET"
+  },
+  "ind:i05": {
+   "msg": "Building permits (k, annual rate) = 1191.0 (score 100/100). Housing leads the cycle.",
+   "issue": 52,
+   "since": "2026-12-17 11:35 ET"
   }
  },
  "sent_today": {
   "line:i17": "2026-12-17 07:05 ET",
-  "ind:i25": "2026-12-17 08:20 ET"
+  "ind:i25": "2026-12-17 08:20 ET",
+  "ind:i05": "2026-12-17 11:35 ET"
  },
  "day": "2026-12-17"
 }

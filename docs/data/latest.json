@@ -1,8 +1,8 @@
 {
  "fetch_errors": {},
- "updated": "2026-12-17 11:20 ET",
- "updated_iso": "2026-12-17T11:20:51.449126-05:00",
- "gauge": 39,
+ "updated": "2026-12-17 11:35 ET",
+ "updated_iso": "2026-12-17T11:35:51.433848-05:00",
+ "gauge": 40,
  "zone": "Yellow",
  "contrarian": false,
  "pillars": [
@@ -10,25 +10,25 @@
    "key": "macro",
    "name": "Macro / recession",
    "weight": 30,
-   "score": 34.8
+   "score": 39.8
   },
   {
    "key": "credit",
    "name": "Credit & liquidity",
    "weight": 25,
-   "score": 29.6
+   "score": 29.4
   },
   {
    "key": "trend",
    "name": "Market trend & breadth",
    "weight": 25,
-   "score": 44.0
+   "score": 43.6
   },
   {
    "key": "sent",
    "name": "Volatility & sentiment",
    "weight": 20,
-   "score": 49.0
+   "score": 48.3
   }
  ],
  "horizon": [
@@ -38,11 +38,11 @@
   },
   {
    "name": "Bear market (-20%) within 6 months",
-   "score": 37
+   "score": 36
   },
   {
    "name": "Recession within 12 months",
-   "score": 33
+   "score": 36
   }
  ],
  "indicators": [
@@ -74,11 +74,11 @@
    "id": "i03",
    "pillar": "macro",
    "name": "Initial jobless claims",
-   "value": 193000.0,
+   "value": 181000.0,
    "benign": 200000,
    "danger": 300000,
    "score": 0.0,
-   "source": "FRED ICSA 2026-12-05",
+   "source": "FRED ICSA 2026-12-12",
    "stale": false,
    "why": "Layoffs rising = economy cracking"
   },
@@ -98,11 +98,11 @@
    "id": "i05",
    "pillar": "macro",
    "name": "Building permits (k, annual rate)",
-   "value": 1297.0,
+   "value": 1191.0,
    "benign": 1500,
    "danger": 1200,
-   "score": 67.7,
-   "source": "FRED PERMIT 2026-10-01",
+   "score": 100.0,
+   "source": "FRED PERMIT 2026-11-01",
    "stale": false,
    "why": "Housing leads the cycle"
   },
@@ -134,10 +134,10 @@
    "id": "i08",
    "pillar": "macro",
    "name": "GDPNow, current quarter (%)",
-   "value": 1.6601,
+   "value": 1.4654,
    "benign": 2.5,
    "danger": 0.0,
-   "score": 33.6,
+   "score": 41.4,
    "source": "FRED GDPNOW 2026-10-01",
    "stale": false,
    "why": "Atlanta Fed real-time GDP estimate"
@@ -146,11 +146,11 @@
    "id": "i09",
    "pillar": "credit",
    "name": "High-yield credit spread (%)",
-   "value": 3.91,
+   "value": 3.89,
    "benign": 3.0,
    "danger": 6.0,
-   "score": 30.3,
-   "source": "FRED BAMLH0A0HYM2 2026-12-15",
+   "score": 29.7,
+   "source": "FRED BAMLH0A0HYM2 2026-12-16",
    "stale": false,
    "why": "Credit stress usually leads equity bear markets"
   },
@@ -158,11 +158,11 @@
    "id": "i10",
    "pillar": "credit",
    "name": "Junk vs Treasuries, 3-month change (%)",
-   "value": -3.52,
+   "value": -3.45,
    "benign": 1.0,
    "danger": -5.0,
-   "score": 75.3,
-   "source": "Yahoo HYG/IEF 17 Dec 11:20 ET",
+   "score": 74.2,
+   "source": "Yahoo HYG/IEF 17 Dec 11:35 ET",
    "stale": false,
    "why": "Junk bonds lagging Treasuries = risk-off"
   },
@@ -174,7 +174,7 @@
    "benign": 0.8,
    "danger": 2.0,
    "score": 19.2,
-   "source": "FRED BAMLC0A0CM 2026-12-15",
+   "source": "FRED BAMLC0A0CM 2026-12-16",
    "stale": false,
    "why": "Corporate funding stress"
   },
@@ -194,11 +194,11 @@
    "id": "i13",
    "pillar": "credit",
    "name": "MOVE bond volatility",
-   "value": 86.59,
+   "value": 86.72,
    "benign": 80,
    "danger": 140,
-   "score": 11.0,
-   "source": "Yahoo ^MOVE 17 Dec 11:02 ET",
+   "score": 11.2,
+   "source": "Yahoo ^MOVE 17 Dec 11:17 ET",
    "stale": false,
    "why": "Bond-market fear"
   },
@@ -218,11 +218,11 @@
    "id": "i15",
    "pillar": "trend",
    "name": "S&P 500 vs 200-day average (%)",
-   "value": -3.09,
+   "value": -2.98,
    "benign": 8,
    "danger": -8,
-   "score": 69.3,
-   "source": "Yahoo ^GSPC 17 Dec 11:20 ET",
+   "score": 68.6,
+   "source": "Yahoo ^GSPC 17 Dec 11:35 ET",
    "stale": false,
    "why": "Below the 200-day = bear trend"
   },
@@ -230,11 +230,11 @@
    "id": "i16",
    "pillar": "trend",
    "name": "S&P 500 drawdown from 1-yr high (%)",
-   "value": -8.57,
+   "value": -8.46,
    "benign": 0,
    "danger": -20,
-   "score": 42.9,
-   "source": "Yahoo ^GSPC 17 Dec 11:20 ET",
+   "score": 42.3,
+   "source": "Yahoo ^GSPC 17 Dec 11:35 ET",
    "stale": false,
    "why": "-10 = correction, -20 = bear market"
   },
@@ -242,11 +242,11 @@
    "id": "i17",
    "pillar": "trend",
    "name": "Nasdaq drawdown from 1-yr high (%)",
-   "value": -12.22,
+   "value": -12.09,
    "benign": 0,
    "danger": -20,
-   "score": 61.1,
-   "source": "Yahoo ^IXIC 17 Dec 11:20 ET",
+   "score": 60.5,
+   "source": "Yahoo ^IXIC 17 Dec 11:35 ET",
    "stale": false,
    "why": "Health of the AI/tech leaders"
   },
@@ -254,11 +254,11 @@
    "id": "i18",
    "pillar": "trend",
    "name": "Equal-weight vs cap-weight S&P, 3m (%)",
-   "value": 6.4,
+   "value": 6.43,
    "benign": 2,
    "danger": -5,
    "score": 0.0,
-   "source": "Yahoo RSP/SPY 17 Dec 11:20 ET",
+   "source": "Yahoo RSP/SPY 17 Dec 11:35 ET",
    "stale": false,
    "why": "A narrow market is fragile"
   },
@@ -266,11 +266,11 @@
    "id": "i19",
    "pillar": "trend",
    "name": "Equal-weight S&P vs 200-day (%)",
-   "value": 0.68,
+   "value": 0.82,
    "benign": 8,
    "danger": -8,
-   "score": 45.8,
-   "source": "Yahoo RSP 17 Dec 11:20 ET",
+   "score": 44.9,
+   "source": "Yahoo RSP 17 Dec 11:35 ET",
    "stale": false,
    "why": "Breadth of the market"
   },
@@ -282,7 +282,7 @@
    "benign": 5,
    "danger": -15,
    "score": 31.8,
-   "source": "Yahoo HG=F/GC=F 17 Dec 11:10 ET",
+   "source": "Yahoo HG=F/GC=F 17 Dec 11:25 ET",
    "stale": false,
    "why": "Falling = growth scare"
   },
@@ -290,11 +290,11 @@
    "id": "i21",
    "pillar": "trend",
    "name": "TSX vs 200-day average (%)",
-   "value": -1.09,
+   "value": -1.13,
    "benign": 8,
    "danger": -8,
-   "score": 56.8,
-   "source": "Yahoo ^GSPTSE 17 Dec 11:20 ET",
+   "score": 57.1,
+   "source": "Yahoo ^GSPTSE 17 Dec 11:35 ET",
    "stale": false,
    "why": "Canadian market trend"
   },
@@ -302,11 +302,11 @@
    "id": "i22",
    "pillar": "sent",
    "name": "VIX",
-   "value": 21.13,
+   "value": 20.94,
    "benign": 14,
    "danger": 35,
-   "score": 34.0,
-   "source": "Yahoo ^VIX 17 Dec 11:05 ET",
+   "score": 33.0,
+   "source": "Yahoo ^VIX 17 Dec 11:20 ET",
    "stale": false,
    "why": "Wall Street fear gauge"
   },
@@ -314,11 +314,11 @@
    "id": "i23",
    "pillar": "sent",
    "name": "VIX / 3-month VIX",
-   "value": 0.932,
+   "value": 0.927,
    "benign": 0.85,
    "danger": 1.1,
-   "score": 32.8,
-   "source": "Yahoo ^VIX/^VIX3M 17 Dec 11:05 ET",
+   "score": 30.8,
+   "source": "Yahoo ^VIX/^VIX3M 17 Dec 11:20 ET",
    "stale": false,
    "why": "Above 1 = panic right now"
   },
@@ -338,10 +338,10 @@
    "id": "i25",
    "pillar": "sent",
    "name": "CNN Fear & Greed (0-100)",
-   "value": 30.8,
+   "value": 31.2,
    "benign": 75,
    "danger": 5,
-   "score": 63.1,
+   "score": 62.6,
    "source": "CNN 17 Dec",
    "stale": false,
    "why": "Below 25 = extreme fear"
