@@ -1,7 +1,7 @@
 {
  "fetch_errors": {},
- "updated": "2026-12-16 19:05 ET",
- "updated_iso": "2026-12-16T19:05:45.212515-05:00",
+ "updated": "2026-12-16 19:20 ET",
+ "updated_iso": "2026-12-16T19:20:44.778275-05:00",
  "gauge": 43,
  "zone": "Yellow",
  "contrarian": false,
@@ -10,7 +10,7 @@
    "key": "macro",
    "name": "Macro / recession",
    "weight": 30,
-   "score": 35.2
+   "score": 34.8
   },
   {
    "key": "credit",
@@ -22,7 +22,7 @@
    "key": "trend",
    "name": "Market trend & breadth",
    "weight": 25,
-   "score": 51.8
+   "score": 53.5
   },
   {
    "key": "sent",
@@ -34,11 +34,11 @@
  "horizon": [
   {
    "name": "Correction (-10%) within 3 months",
-   "score": 54
+   "score": 55
   },
   {
    "name": "Bear market (-20%) within 6 months",
-   "score": 41
+   "score": 42
   },
   {
    "name": "Recession within 12 months",
@@ -50,11 +50,11 @@
    "id": "i01",
    "pillar": "macro",
    "name": "Yield curve 10y-3m (%)",
-   "value": 0.45,
+   "value": 0.51,
    "benign": 1.5,
    "danger": -0.5,
-   "score": 52.5,
-   "source": "FRED T10Y3M 2026-12-15",
+   "score": 49.5,
+   "source": "FRED T10Y3M 2026-12-16",
    "stale": false,
    "why": "Inversion = recession in 6-18 months; un-inverting after an inversion is the late warning"
   },
@@ -218,11 +218,11 @@
    "id": "i15",
    "pillar": "trend",
    "name": "S&P 500 vs 200-day average (%)",
-   "value": -5.44,
+   "value": -6.52,
    "benign": 8,
    "danger": -8,
-   "score": 84.0,
-   "source": "Yahoo ^GSPC 16 Dec 16:36 ET",
+   "score": 90.8,
+   "source": "Yahoo ^GSPC 15 Dec 16:00 ET",
    "stale": false,
    "why": "Below the 200-day = bear trend"
   },
@@ -230,11 +230,11 @@
    "id": "i16",
    "pillar": "trend",
    "name": "S&P 500 drawdown from 1-yr high (%)",
-   "value": -10.81,
+   "value": -11.84,
    "benign": 0,
    "danger": -20,
-   "score": 54.0,
-   "source": "Yahoo ^GSPC 16 Dec 16:36 ET",
+   "score": 59.2,
+   "source": "Yahoo ^GSPC 15 Dec 16:00 ET",
    "stale": false,
    "why": "-10 = correction, -20 = bear market"
   },
@@ -278,11 +278,11 @@
    "id": "i20",
    "pillar": "trend",
    "name": "Copper/gold ratio, 6-month change (%)",
-   "value": -1.73,
+   "value": -1.68,
    "benign": 5,
    "danger": -15,
-   "score": 33.7,
-   "source": "Yahoo HG=F/GC=F 16 Dec 18:55 ET",
+   "score": 33.4,
+   "source": "Yahoo HG=F/GC=F 16 Dec 19:09 ET",
    "stale": false,
    "why": "Falling = growth scare"
   },
