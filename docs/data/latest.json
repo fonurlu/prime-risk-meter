@@ -1,7 +1,7 @@
 {
  "fetch_errors": {},
- "updated": "2026-12-18 00:06 ET",
- "updated_iso": "2026-12-18T00:06:14.751076-05:00",
+ "updated": "2026-12-18 00:21 ET",
+ "updated_iso": "2026-12-18T00:21:15.002341-05:00",
  "gauge": 39,
  "zone": "Yellow",
  "contrarian": false,
@@ -22,7 +22,7 @@
    "key": "trend",
    "name": "Market trend & breadth",
    "weight": 25,
-   "score": 42.2
+   "score": 42.8
   },
   {
    "key": "sent",
@@ -222,7 +222,7 @@
    "benign": 8,
    "danger": -8,
    "score": 65.3,
-   "source": "Yahoo ^GSPC 17 Dec 16:00 ET",
+   "source": "Yahoo ^GSPC 17 Dec 17:04 ET",
    "stale": false,
    "why": "Below the 200-day = bear trend"
   },
@@ -234,7 +234,7 @@
    "benign": 0,
    "danger": -20,
    "score": 39.8,
-   "source": "Yahoo ^GSPC 17 Dec 16:00 ET",
+   "source": "Yahoo ^GSPC 17 Dec 17:04 ET",
    "stale": false,
    "why": "-10 = correction, -20 = bear market"
   },
@@ -278,11 +278,11 @@
    "id": "i20",
    "pillar": "trend",
    "name": "Copper/gold ratio, 6-month change (%)",
-   "value": -1.58,
+   "value": -2.36,
    "benign": 5,
    "danger": -15,
-   "score": 32.9,
-   "source": "Yahoo HG=F/GC=F 17 Dec 23:56 ET",
+   "score": 36.8,
+   "source": "Yahoo HG=F/GC=F 18 Dec 00:09 ET",
    "stale": false,
    "why": "Falling = growth scare"
   },
