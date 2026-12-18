@@ -1,7 +1,7 @@
 {
  "fetch_errors": {},
  "updated": "2026-12-18 15:36 ET",
- "updated_iso": "2026-12-18T15:36:32.516544-05:00",
+ "updated_iso": "2026-12-18T15:36:51.069853-05:00",
  "gauge": 35,
  "zone": "Yellow",
  "contrarian": false,
@@ -22,13 +22,13 @@
    "key": "trend",
    "name": "Market trend & breadth",
    "weight": 25,
-   "score": 36.7
+   "score": 36.8
   },
   {
    "key": "sent",
    "name": "Volatility & sentiment",
    "weight": 20,
-   "score": 36.9
+   "score": 37.0
   }
  ],
  "horizon": [
@@ -218,10 +218,10 @@
    "id": "i15",
    "pillar": "trend",
    "name": "S&P 500 vs 200-day average (%)",
-   "value": -1.06,
+   "value": -1.04,
    "benign": 8,
    "danger": -8,
-   "score": 56.6,
+   "score": 56.5,
    "source": "Yahoo ^GSPC 18 Dec 15:36 ET",
    "stale": false,
    "why": "Below the 200-day = bear trend"
@@ -230,7 +230,7 @@
    "id": "i16",
    "pillar": "trend",
    "name": "S&P 500 drawdown from 1-yr high (%)",
-   "value": -6.62,
+   "value": -6.61,
    "benign": 0,
    "danger": -20,
    "score": 33.1,
@@ -242,7 +242,7 @@
    "id": "i17",
    "pillar": "trend",
    "name": "Nasdaq drawdown from 1-yr high (%)",
-   "value": -10.03,
+   "value": -10.02,
    "benign": 0,
    "danger": -20,
    "score": 50.1,
@@ -254,7 +254,7 @@
    "id": "i18",
    "pillar": "trend",
    "name": "Equal-weight vs cap-weight S&P, 3m (%)",
-   "value": 7.86,
+   "value": 7.85,
    "benign": 2,
    "danger": -5,
    "score": 0.0,
@@ -278,10 +278,10 @@
    "id": "i20",
    "pillar": "trend",
    "name": "Copper/gold ratio, 6-month change (%)",
-   "value": -1.65,
+   "value": -1.66,
    "benign": 5,
    "danger": -15,
-   "score": 33.2,
+   "score": 33.3,
    "source": "Yahoo HG=F/GC=F 18 Dec 15:25 ET",
    "stale": false,
    "why": "Falling = growth scare"
@@ -290,10 +290,10 @@
    "id": "i21",
    "pillar": "trend",
    "name": "TSX vs 200-day average (%)",
-   "value": 0.06,
+   "value": 0.05,
    "benign": 8,
    "danger": -8,
-   "score": 49.6,
+   "score": 49.7,
    "source": "Yahoo ^GSPTSE 18 Dec 15:36 ET",
    "stale": false,
    "why": "Canadian market trend"
@@ -302,7 +302,7 @@
    "id": "i22",
    "pillar": "sent",
    "name": "VIX",
-   "value": 17.52,
+   "value": 17.53,
    "benign": 14,
    "danger": 35,
    "score": 16.8,
@@ -314,10 +314,10 @@
    "id": "i23",
    "pillar": "sent",
    "name": "VIX / 3-month VIX",
-   "value": 0.859,
+   "value": 0.86,
    "benign": 0.85,
    "danger": 1.1,
-   "score": 3.6,
+   "score": 4.0,
    "source": "Yahoo ^VIX/^VIX3M 18 Dec 15:21 ET",
    "stale": false,
    "why": "Above 1 = panic right now"
