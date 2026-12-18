@@ -1,855 +1,855 @@
 {
-  "_note": "Agenda for the risk meter page. One row per event. 'expected' = consensus; fill 'actual' when it is released and the page marks which scenario happened. tol = how far from expected still counts as 'in line'. 'tickers' = the names most affected. Page marks an event 'Released - data pending' once its time has passed with no actual, and shows a red STALE banner if this file is older than 36 hours. Refreshed by the scheduled Claude task (weekdays ~07:00, 12:00, 17:00 ET).",
-  "updated": "2026-12-18 16:40 ET",
-  "auto_checked": "2026-12-18 16:40 ET",
-  "auto_errors": [],
-  "events": [
-    {
-      "date": "2026-12-17",
-      "time": "Pre-open",
-      "event": "Accenture (ACN) FQ1 FY27 results (before open ~6:40 ET; EPS est 3.94, rev 19.35bln)",
-      "tier": 2,
-      "unit": "",
-      "prev": null,
-      "expected": null,
-      "actual": null,
-      "if_higher": {
-        "market": "Strong bookings / AI services: IT-services relief",
-        "meter": "-1 to -2",
-        "tickers": [
-          "ACN",
-          "IT",
-          "EPAM"
-        ]
-      },
-      "if_lower": {
-        "market": "Weak bookings: AI-disruption fear for services names",
-        "meter": "+1 to +2",
-        "tickers": [
-          "ACN",
-          "IT",
-          "EPAM"
-        ]
-      },
-      "in_line": "Date per stockti calendar; confirm timing. | Results not confirmed in this refresh.",
-      "tol": null,
-      "result": "Beat, shares fall",
-      "result_note": "EPS and revenue beat (rev +3.7% y/y); FX trimmed the EPS outlook, FY guide held; strong bookings, AI/security demand. Shares closed about -3.1% (~$214). Mild negative for IT services."
-    },
-    {
-      "date": "2026-12-17",
-      "time": "Pre-open",
-      "event": "Cintas (CTAS), FactSet (FDS), CarMax (KMX) results (pre-market Thu; per stockti calendar)",
-      "tier": 1,
-      "unit": "",
-      "prev": null,
-      "expected": null,
-      "actual": null,
-      "if_higher": {
-        "market": "Beat: business/consumer demand resilient",
-        "meter": "0 to -1",
-        "tickers": "CTAS, KMX, FDS"
-      },
-      "if_lower": {
-        "market": "Miss: softer demand",
-        "meter": "0 to +1",
-        "tickers": "CTAS, KMX, FDS"
-      },
-      "in_line": "Newsquawk consensus: CTAS EPS ~$1.37, FDS ~$5.01; General Mills reported Dec 15 per stockti (unverified). Low market impact.",
-      "tol": null,
-      "result": "Mixed",
-      "result_note": "Closes: CTAS +3.6% (~$225), KMX +13.9% (~$56), FDS -2.4% (~$295). Per ticker data; confirm details with company releases."
-    },
-    {
-      "date": "2026-12-17",
-      "time": "All day",
-      "event": "Norges Bank (hold 4.50% expected), Banxico (hold 6.25% expected), CNB and Riksbank (Wed) decisions",
-      "tier": 1,
-      "unit": "",
-      "prev": null,
-      "expected": null,
-      "actual": null,
-      "if_higher": {
-        "market": "Hawkish surprise: global yields up",
-        "meter": "0 to +1",
-        "tickers": "NOK, MXN"
-      },
-      "if_lower": {
-        "market": "Dovish: yields ease",
-        "meter": "0",
-        "tickers": "NOK, MXN"
-      },
-      "in_line": "Holds expected; sources disagree on exact Riksbank/Norges levels, so verify. | Update: Norges Bank held at 4.50% (in line, per TradingView); Banxico (hold 6.25% expected) at 14:00 ET. | Banxico decision at 14:00 ET; BoE held 4.00% (5-4) and ECB hiked to 2.75%.",
-      "tol": null
-    },
-    {
-      "date": "2026-12-17",
-      "time": "All day",
-      "event": "European Council summit (Dec 17-18)",
-      "tier": 1,
-      "unit": "",
-      "prev": null,
-      "expected": null,
-      "actual": null,
-      "if_higher": {
-        "market": "Progress on Ukraine/defence funding: neutral to positive",
-        "meter": "0 to -1",
-        "tickers": "EUFN, EWG"
-      },
-      "if_lower": {
-        "market": "Split outcome: EUR risk",
-        "meter": "0 to +1",
-        "tickers": "EUR"
-      },
-      "in_line": "Low direct market impact.",
-      "tol": null
-    },
-    {
-      "unit": "",
-      "prev": null,
-      "expected": null,
-      "actual": null,
-      "if_higher": null,
-      "if_lower": null,
-      "in_line": "Scheduled; watch for surprise vs consensus. Meter: context only until released.",
-      "date": "2026-12-17",
-      "time": "All day",
-      "event": "ECB President Lagarde press conference after the ECB decision",
-      "tier": 1
-    },
-    {
-      "unit": "index",
-      "prev": 90.6,
-      "expected": 90.7,
-      "actual": 90.7,
-      "if_higher": {
-        "market": "Firmer German sentiment",
-        "meter": "0",
-        "tickers": "EWG, EUR"
-      },
-      "if_lower": {
-        "market": "Weaker German sentiment",
-        "meter": "0 to +1",
-        "tickers": "EWG, EUR"
-      },
-      "in_line": "Released: 90.7 vs 90.7 exp (prior 90.6): in line, low impact.",
-      "date": "2026-12-17",
-      "time": "04:00",
-      "event": "Germany Ifo business climate, December",
-      "tier": 2,
-      "tol": 0.5
-    },
-    {
-      "date": "2026-12-17",
-      "time": "07:00",
-      "event": "Bank of England rate decision (Bank Rate 4.00%; 12:00 UTC)",
-      "tier": 2,
-      "unit": "%",
-      "prev": 4.0,
-      "expected": 4.25,
-      "actual": 4.0,
-      "tol": 0,
-      "if_higher": {
-        "market": "Hike to 4.25% or hawkish split: GBP up, gilt yields up",
-        "meter": "+1 (rates)",
-        "tickers": "GBP up; UK banks up; long gilts down"
-      },
-      "if_lower": {
-        "market": "Hold at 4.00%: GBP down, gilts rally",
-        "meter": "-1",
-        "tickers": "GBP down"
-      },
-      "in_line": "Market ~80% priced for +25bp; Reuters poll split (30 hold / 26 hike). Vote split drives gilts and global long ends. | Released: Held at 4.00% on a 5-4 vote (4 voted to hike) vs 25bp hike priced ~80%: dovish surprise, GBP/gilts lean lower yields."
-    },
-    {
-      "date": "2026-12-17",
-      "time": "08:15",
-      "event": "ECB deposit rate decision (13:15 UTC; 8:15 ET)",
-      "tier": 2,
-      "unit": "%",
-      "prev": 2.5,
-      "expected": 2.75,
-      "actual": 2.75,
-      "tol": 0,
-      "if_higher": {
-        "market": "Hawkish: bigger hike or tightening guidance, EUR up",
-        "meter": "+1 (rates)",
-        "tickers": "EUR up; Bund yields up"
-      },
-      "if_lower": {
-        "market": "Hold or dovish guidance, EUR down",
-        "meter": "-1",
-        "tickers": "EUR down"
-      },
-      "in_line": "All 73 economists in Reuters poll expect +25bp to 2.75% (prior 2.50%); guidance is the swing factor. | Released: Hiked 25bp to 2.75% as expected; guidance is the swing factor (Lagarde presser)."
-    },
-    {
-      "date": "2026-12-17",
-      "time": "08:30",
-      "event": "Philadelphia Fed manufacturing index, December",
-      "tier": 1,
-      "unit": "",
-      "prev": 6.3,
-      "expected": 12,
-      "actual": 2.3,
-      "tol": 5,
-      "if_higher": {
-        "market": "Stronger regional factory data",
-        "meter": "0",
-        "tickers": "XLI up"
-      },
-      "if_lower": {
-        "market": "Weaker",
-        "meter": "0 to +1",
-        "tickers": "XLI down"
-      },
-      "in_line": "Prior 6.3 | Released: 2.3 vs 12 exp (prior 6.3): much weaker regional factory data."
-    },
-    {
-      "date": "2026-12-17",
-      "time": "08:30",
-      "event": "US housing starts, November (m/m)",
-      "tier": 1,
-      "unit": "%",
-      "prev": 7.1,
-      "expected": -4.3,
-      "actual": -7.1,
-      "tol": 5,
-      "if_higher": {
-        "market": "Further rebound despite 4%+ policy rate",
-        "meter": "0",
-        "tickers": "XHB, ITB up"
-      },
-      "if_lower": {
-        "market": "Payback decline: housing strained by hikes",
-        "meter": "0 to +1",
-        "tickers": "XHB, ITB down"
-      },
-      "in_line": "Consensus 1.253M annualized (prior 1.309M, +9.9% m/m); permits seen 1.315M. | Released: Starts 1.191M vs 1.254M exp (-7.1% m/m, prior revised 1.282M); permits 1.191M vs 1.31M exp per TradingView (-8.2% m/m): housing weak under higher rates."
-    },
-    {
-      "date": "2026-12-17",
-      "time": "08:30",
-      "event": "US initial jobless claims",
-      "tier": 1,
-      "unit": "k",
-      "prev": 193,
-      "expected": 195,
-      "actual": 181.0,
-      "tol": 10,
-      "if_higher": {
-        "market": "Higher claims: labour cracks",
-        "meter": "+1",
-        "tickers": "IWM, XLY down"
-      },
-      "if_lower": {
-        "market": "Lower: labour stable, hawkish for Fed",
-        "meter": "0",
-        "tickers": "UUP up"
-      },
-      "in_line": "Warsh said he leans on the four-week average of claims",
-      "actual_src": "FRED ICSA 2026-12, auto 17 Dec 08:50 ET"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "08:30",
-      "event": "US import prices and building permits, November",
-      "tier": 1,
-      "unit": "% m/m",
-      "prev": 1.1,
-      "expected": -0.4,
-      "actual": 0.8,
-      "if_higher": {
-        "market": "Hotter import prices: sticky inflation",
-        "meter": "0 to +1",
-        "tickers": "TLT, XHB"
-      },
-      "if_lower": {
-        "market": "Softer",
-        "meter": "0 to -1",
-        "tickers": "TLT, XHB"
-      },
-      "in_line": "Import prices consensus -0.4% m/m (prior +1.1%); permits consensus 1.315M (prior 1.295M). Low impact vs central banks. | Released: Import prices +0.8% m/m vs -0.4% exp (prior +1.1%): hotter than expected; permits see housing starts row.",
-      "tol": 0.3
-    },
-    {
-      "date": "2026-12-17",
-      "time": "10:00",
-      "event": "US pending home sales, November (m/m)",
-      "tier": 3,
-      "unit": "% m/m",
-      "prev": -4.7,
-      "expected": -0.1,
-      "actual": -0.6,
-      "tol": 1.5,
-      "if_higher": {
-        "market": "Housing demand stabilises",
-        "meter": "0",
-        "tickers": "ITB, XHB up"
-      },
-      "if_lower": {
-        "market": "Another drop: housing strained by rates",
-        "meter": "0 to +1",
-        "tickers": "ITB, XHB down"
-      },
-      "in_line": "Consensus -0.1% after -4.7% (TradingView). Low impact. | Released: -0.6% m/m vs -0.1% exp (prior -4.5%): slightly weaker."
-    },
-    {
-      "date": "2026-12-17",
-      "time": "14:00",
-      "event": "Banxico rate decision (hold 6.25% expected)",
-      "tier": 3,
-      "unit": "%",
-      "prev": 6.25,
-      "expected": 6.25,
-      "actual": null,
-      "tol": 0,
-      "if_higher": {
-        "market": "Hawkish surprise: MXN up",
-        "meter": "0",
-        "tickers": "MXN"
-      },
-      "if_lower": {
-        "market": "Dovish surprise: MXN down",
-        "meter": "0",
-        "tickers": "MXN"
-      },
-      "in_line": "Hold expected per TradingView. Low global impact."
-    },
-    {
-      "date": "2026-12-17",
-      "time": "18:30",
-      "event": "Japan national CPI, November (core y/y; released 08:30 JST Fri, 18:30 ET Thu, hours before BoJ)",
-      "tier": 1,
-      "unit": "% y/y core",
-      "prev": 2.2,
-      "expected": 2.6,
-      "actual": 2.6,
-      "if_higher": {
-        "market": "Hot core CPI cements BoJ hike, JPY up",
-        "meter": "+1",
-        "tickers": "JPY, JGBs"
-      },
-      "if_lower": {
-        "market": "Cool print: hike less certain",
-        "meter": "-1",
-        "tickers": "JPY"
-      },
-      "in_line": "BoJ hike already ~93% priced per money markets; Reuters poll 70/70 for +25bp.",
-      "tol": 0.1,
-      "actual_src": "Trading Economics: Nov core CPI 2.6% y/y, in line"
-    },
-    {
-      "date": "2026-12-17",
-      "time": "After close",
-      "event": "Micron (MU) FQ1 FY27 results (after close ~4:00 pm ET; EPS est ~38.28, rev ~61.8bln; call 4:30 pm ET)",
-      "tier": 3,
-      "unit": "",
-      "prev": null,
-      "expected": null,
-      "actual": null,
-      "if_higher": {
-        "market": "Beat and strong HBM/DRAM guide: AI-memory trade supported",
-        "meter": "-1 to -2",
-        "tickers": [
-          "MU",
-          "NVDA",
-          "SOXX",
-          "AMD"
-        ]
-      },
-      "if_lower": {
-        "market": "Miss or soft guide: AI-capex doubts, semis sell off",
-        "meter": "+1 to +2",
-        "tickers": [
-          "MU",
-          "NVDA",
-          "SOXX",
-          "AMD"
-        ]
-      },
-      "in_line": "Date Thu 17 Dec after close (~4:00 pm ET). Consensus (Newsquawk): EPS ~$38.28, revenue ~$61.8bn; next-qtr EPS ~$42.0, revenue ~$67.0bn. Guide and HBM commentary matter most. | Pre-print: also announced $25bn Marcy NY HBM packaging site and $600m Wolfspeed collaboration; options implied ~7% move; quad witching Friday adds to volatility.",
-      "tol": null,
-      "result": "Beat",
-      "result_note": "Record FQ1 revenue $63.61bn (vs guide $61.5bn +/-1.5bn); non-GAAP EPS $39.93 (GAAP $41.19); FQ2 guide revenue $68.0bn +/-1.5bn, non-GAAP EPS $43.50 +/-1.00, GM ~87%; buyback authorization +$36bn. Shares slipped roughly 5-8% after hours per headlines (confirm close)."
-    },
-    {
-      "date": "2026-12-17",
-      "time": "After close",
-      "event": "Nike (NKE) FQ2 FY27 results (confirmed: Thu 17 Dec, release ~4:15 pm ET, call 5:00 pm ET)",
-      "tier": 1,
-      "unit": "",
-      "prev": null,
-      "expected": null,
-      "actual": null,
-      "if_higher": {
-        "market": "Beat: consumer discretionary relief",
-        "meter": "-1 to -2",
-        "tickers": [
-          "NKE",
-          "XLY"
-        ]
-      },
-      "if_lower": {
-        "market": "Miss: consumer weakness",
-        "meter": "+1 to +2",
-        "tickers": [
-          "NKE",
-          "XLY"
-        ]
-      },
-      "in_line": "Consensus: EPS ~$0.39, revenue ~$11.15bn | Calendars conflict (Wed 16 vs Thu 17 Dec after close); confirm with company.",
-      "tol": null,
-      "result": "Miss",
-      "result_note": "Headlines: FQ2 FY27 missed estimates, sales down ~11%, guidance reaffirmed (figures and share reaction not confirmed from primary source; check release)."
-    },
-    {
-      "date": "2026-12-18",
-      "time": "Pre-open",
-      "event": "Darden (DRI) FQ2 FY27 results (before open ~7:00 ET; EPS est 2.26, rev 3.27bln)",
-      "tier": 1,
-      "unit": "",
-      "prev": null,
-      "expected": null,
-      "actual": null,
-      "if_higher": {
-        "market": "Beat: casual-dining spend resilient",
-        "meter": "-1 to -2",
-        "tickers": [
-          "DRI",
-          "XLY"
-        ]
-      },
-      "if_lower": {
-        "market": "Miss: consumer pullback",
-        "meter": "+1 to +2",
-        "tickers": [
-          "DRI",
-          "XLY"
-        ]
-      },
-      "in_line": "Per calendar listings; confirm timing.",
-      "tol": null
-    },
-    {
-      "date": "2026-12-18",
-      "time": "Pre-open",
-      "event": "Carnival (CCL) Q4 FY26 results (before open ~9:15 ET; EPS est 0.22, rev 6.47bln)",
-      "tier": 1,
-      "unit": "",
-      "prev": null,
-      "expected": null,
-      "actual": null,
-      "if_higher": {
-        "market": "Beat: travel demand strong",
-        "meter": "-1 to -2",
-        "tickers": [
-          "CCL",
-          "RCL",
-          "NCLH"
-        ]
-      },
-      "if_lower": {
-        "market": "Miss: fuel / demand worry",
-        "meter": "+1 to +2",
-        "tickers": [
-          "CCL",
-          "RCL",
-          "NCLH"
-        ]
-      },
-      "in_line": "Per stockti calendar; confirm timing.",
-      "tol": null
-    },
-    {
-      "date": "2026-12-18",
-      "time": "All day",
-      "event": "Bank of Japan policy decision (Fri 18 Dec; hike to 1.50% from 1.25% expected, highest since 1995)",
-      "tier": 2,
-      "unit": "%",
-      "prev": 1.25,
-      "expected": 1.5,
-      "actual": 1.5,
-      "tol": 0,
-      "if_higher": {
-        "market": "Hike or hawkish guide: JPY up, JGB yields up, carry-trade unwind risk",
-        "meter": "+2 (rates, FX vol)",
-        "tickers": "JPY up; high-beta tech and crypto down"
-      },
-      "if_lower": {
-        "market": "Hold with dovish tone: JPY down, carry trades extend",
-        "meter": "-1",
-        "tickers": "JPY down"
-      },
-      "in_line": "Day confirmed Friday; release time not published (usually midday Tokyo). Hold would be a yen-negative surprise; hike with hawkish guidance lifts JGB yields and can pressure global long ends. | Decision ~02:30-03:00 UTC Fri, i.e. Thu night ET.",
-      "actual_src": "Trading Economics: hiked to 1.50%, 7-2 vote (Asada, Sato dissent)"
-    },
-    {
-      "date": "2026-12-18",
-      "time": "All day",
-      "event": "Quad witching: monthly and quarterly options/futures expiry, S&P index rebalance",
-      "tier": 2,
-      "unit": "",
-      "prev": null,
-      "expected": null,
-      "actual": null,
-      "tol": null,
-      "if_higher": {
-        "market": "Pinning or squeeze into expiry",
-        "meter": "0",
-        "tickers": "SPX, QQQ"
-      },
-      "if_lower": {
-        "market": "Volatility spike on large expiry flows",
-        "meter": "+1",
-        "tickers": "SPX, QQQ, VIX"
-      },
-      "in_line": "Third Friday of December"
-    },
-    {
-      "date": "2026-12-18",
-      "time": "All day",
-      "event": "BoJ Governor Ueda press conference (after policy decision; hike to 1.50% delivered, 7-2 vote)",
-      "tier": 2,
-      "unit": "",
-      "prev": null,
-      "expected": null,
-      "actual": null,
-      "tol": null,
-      "if_higher": {
-        "market": "Hawkish guidance on further hikes: JPY up, JGB yields up",
-        "meter": "+1",
-        "tickers": "JPY up; high-beta tech down"
-      },
-      "if_lower": {
-        "market": "Dovish: carry trades extend",
-        "meter": "0 to -1",
-        "tickers": "JPY down"
-      },
-      "in_line": "Decision lands ~02:30-03:00 UTC Fri (about 21:30-22:00 ET Thu); Ueda presser follows in Tokyo afternoon (early Thu night ET). Guidance on 2027 path matters more than the hike itself."
-    },
-    {
-      "unit": "% m/m",
-      "prev": 0.7,
-      "expected": -0.2,
-      "actual": null,
-      "if_higher": {
-        "market": "Firmer consumer: BoE hawkish lean, GBP up",
-        "meter": "0",
-        "tickers": "GBP"
-      },
-      "if_lower": {
-        "market": "Weak pre-Christmas spend: GBP down",
-        "meter": "0 to +1",
-        "tickers": "GBP, FTSE"
-      },
-      "in_line": "Consensus -0.2% m/m (prior +0.7%), y/y 2.4%. Day after BoE decision.",
-      "date": "2026-12-18",
-      "time": "02:00",
-      "event": "UK retail sales, November",
-      "tier": 2,
-      "tol": 0.3
-    },
-    {
-      "date": "2026-12-18",
-      "time": "02:00",
-      "event": "Germany GfK consumer confidence, January",
-      "tier": 3,
-      "unit": "index",
-      "prev": -30.2,
-      "expected": -29.6,
-      "actual": null,
-      "tol": 1.0,
-      "if_higher": {
-        "market": "Better German consumer mood",
-        "meter": "0",
-        "tickers": "EWG"
-      },
-      "if_lower": {
-        "market": "Weaker mood",
-        "meter": "0 to +1",
-        "tickers": "EWG"
-      },
-      "in_line": "Consensus -29.6 (prior -30.2). Low impact."
-    },
-    {
-      "date": "2026-12-18",
-      "time": "08:30",
-      "event": "Canada retail sales, October (m/m)",
-      "tier": 1,
-      "unit": "%",
-      "prev": 0.8,
-      "expected": -1.5,
-      "actual": -1.0,
-      "tol": 0.3,
-      "if_higher": {
-        "market": "Strong consumer: supports more BoC hikes",
-        "meter": "0 to +1",
-        "tickers": "CAD up; REITs down"
-      },
-      "if_lower": {
-        "market": "Weak: CAD softer",
-        "meter": "-1",
-        "tickers": "CAD down"
-      },
-      "in_line": "Prior +0.8%; ex-autos +1.0% | Ex-autos consensus -0.9%. | Released: -1.0% vs -1.5% expected (beat); ex-autos -0.4% vs -0.9%; Nov advance -0.2%.",
-      "actual_src": "investingLive"
-    },
-    {
-      "date": "2026-12-18",
-      "time": "10:00",
-      "event": "University of Michigan final sentiment and inflation expectations, December",
-      "tier": 1,
-      "unit": "index",
-      "prev": 51.5,
-      "expected": 55.7,
-      "actual": 56.4,
-      "if_higher": {
-        "market": "Higher inflation expectations: hike risk",
-        "meter": "0 to +1",
-        "tickers": "TLT"
-      },
-      "if_lower": {
-        "market": "Lower: relief",
-        "meter": "0 to -1",
-        "tickers": "TLT"
-      },
-      "in_line": "Watch 1-yr and 5-10yr expectations after Fed hike. | Released: 56.4 vs 55.7 exp; 1-yr infl exp 3.5%, 5-yr 3.2% (both unchanged from prelim).",
-      "tol": 1.5,
-      "actual_src": "investingLive"
-    },
-    {
-      "unit": "",
-      "prev": null,
-      "expected": null,
-      "actual": null,
-      "if_higher": null,
-      "if_lower": null,
-      "in_line": "Scheduled; watch for surprise vs consensus. Meter: context only until released.",
-      "date": "2026-12-18",
-      "time": "10:00",
-      "event": "US leading economic indicators (Conference Board), November",
-      "tier": 3
-    },
-    {
-      "date": "2026-12-21",
-      "time": "All day",
-      "event": "No major scheduled US data; positioning after quad witching, Fed Jan hike pricing, year-end liquidity",
-      "tier": 1,
-      "unit": "",
-      "prev": null,
-      "expected": null,
-      "actual": null,
-      "if_higher": {
-        "market": "",
-        "meter": "0",
-        "tickers": ""
-      },
-      "if_lower": {
-        "market": "",
-        "meter": "0",
-        "tickers": ""
-      },
-      "in_line": "Thin pre-holiday trading; headline-driven (G20, BoJ, geopolitics).",
-      "tol": null
-    },
-    {
-      "date": "2026-12-22",
-      "time": "02:00",
-      "event": "UK GDP, Q3 2026 (final quarterly national accounts)",
-      "tier": 3,
-      "unit": "% q/q",
-      "prev": null,
-      "expected": null,
-      "actual": null,
-      "tol": null,
-      "if_higher": {
-        "market": "Firmer UK growth: BoE hawkish lean",
-        "meter": "0",
-        "tickers": "GBP"
-      },
-      "if_lower": {
-        "market": "Weaker UK growth",
-        "meter": "0 to +1",
-        "tickers": "GBP, FTSE"
-      },
-      "in_line": "Date and consensus unverified; low impact for the meter."
-    },
-    {
-      "date": "2026-12-22",
-      "time": "08:30",
-      "event": "No major data; ADP weekly pulse, Chicago Fed activity index (Dec 21), T-bill auctions",
-      "tier": 3,
-      "unit": "",
-      "prev": null,
-      "expected": null,
-      "actual": null,
-      "tol": null,
-      "if_higher": {
-        "market": "",
-        "meter": "0",
-        "tickers": ""
-      },
-      "if_lower": {
-        "market": "",
-        "meter": "0",
-        "tickers": ""
-      },
-      "in_line": "Light calendar; Q3 GDP final, Nov core PCE (cons +0.2% m/m, prior +0.3%) and durable goods follow Wed Dec 23."
-    },
-    {
-      "date": "2026-12-22",
-      "time": "10:00",
-      "event": "US Conference Board consumer confidence, December",
-      "tier": 2,
-      "unit": "index",
-      "prev": 103.3,
-      "expected": 98.2,
-      "actual": null,
-      "tol": 3,
-      "if_higher": {
-        "market": "Firmer consumer: hawkish Fed repricing",
-        "meter": "0 to +1",
-        "tickers": "XLY, UUP up; TLT down"
-      },
-      "if_lower": {
-        "market": "Weaker confidence: growth worry",
-        "meter": "0 to +1 (sentiment)",
-        "tickers": "XLY, IWM down"
-      },
-      "in_line": "Prior 103.3. Also 20-yr bond and 5-yr TIPS auctions at 14:00 ET (tails push yields up)."
-    },
-    {
-      "date": "2026-12-23",
-      "time": "08:30",
-      "event": "US core PCE price index, November (m/m)",
-      "tier": 1,
-      "unit": "% m/m",
-      "prev": 0.3,
-      "expected": 0.2,
-      "actual": null,
-      "tol": 0.1,
-      "if_higher": {
-        "market": "Hotter Fed-preferred gauge: Jan hike pricing firms, yields up",
-        "meter": "+1 to +2",
-        "tickers": "TLT down, USD up, QQQ down"
-      },
-      "if_lower": {
-        "market": "Cooler: relief for rate-sensitive growth",
-        "meter": "-1",
-        "tickers": "TLT, QQQ up"
-      },
-      "in_line": "Consensus +0.2% m/m (prior +0.3%); headline PCE seen +0.1%, y/y prior 3.8%."
-    },
-    {
-      "date": "2026-12-23",
-      "time": "08:30",
-      "event": "US Q3 GDP (final) and November personal income/spending, durable goods",
-      "tier": 2,
-      "unit": "% q/q",
-      "prev": 2.2,
-      "expected": 4.3,
-      "actual": null,
-      "tol": 0.3,
-      "if_higher": {
-        "market": "Stronger growth: supports hawkish Fed, yields up",
-        "meter": "0 to +1",
-        "tickers": "TLT down, XLI up"
-      },
-      "if_lower": {
-        "market": "Weaker growth: growth-scare",
-        "meter": "+1 (sentiment)",
-        "tickers": "XLY, IWM down"
-      },
-      "in_line": "Q3 GDP final consensus 4.3% q/q annualised (prior 2.2% as listed by source; check revision); durable goods -0.3% m/m, ex-transport +0.5%."
-    },
-    {
-      "date": "2026-12-23",
-      "time": "08:30",
-      "event": "Canada monthly GDP, October (m/m)",
-      "tier": 3,
-      "unit": "% m/m",
-      "prev": -0.3,
-      "expected": null,
-      "actual": null,
-      "tol": 0.2,
-      "if_higher": {
-        "market": "Firmer Canadian growth: BoC stays on hold, CAD up",
-        "meter": "0",
-        "tickers": "CAD up, XIU up"
-      },
-      "if_lower": {
-        "market": "Another contraction: BoC easing bias, CAD down",
-        "meter": "0 to +1",
-        "tickers": "CAD, XIU down"
-      },
-      "in_line": "Prior -0.3% m/m; no firm consensus in sources."
-    },
-    {
-      "date": "2026-12-23",
-      "time": "10:00",
-      "event": "US new home sales, November",
-      "tier": 3,
-      "unit": "mln",
-      "prev": 0.701,
-      "expected": null,
-      "actual": null,
-      "tol": 0.04,
-      "if_higher": {
-        "market": "Firm housing demand",
-        "meter": "0",
-        "tickers": "ITB, DHI up"
-      },
-      "if_lower": {
-        "market": "Weak housing demand",
-        "meter": "0 to +1",
-        "tickers": "ITB, DHI down"
-      },
-      "in_line": "Prior 0.701m (+14.2% m/m); no consensus found."
-    },
-    {
-      "date": "2026-12-24",
-      "time": "All day",
-      "event": "US markets close early (1:00 pm ET); Christmas Day closure Dec 25",
-      "tier": 3,
-      "unit": "",
-      "prev": null,
-      "expected": null,
-      "actual": null,
-      "tol": 0,
-      "if_higher": {
-        "market": "Thin holiday liquidity",
-        "meter": "0",
-        "tickers": "broad"
-      },
-      "if_lower": {
-        "market": "Thin holiday liquidity",
-        "meter": "0",
-        "tickers": "broad"
-      },
-      "in_line": "Low-volume session; gaps possible."
-    },
-    {
-      "date": "2026-12-25",
-      "time": "All day",
-      "event": "Christmas Day: US markets closed (Dec 24 early close 1:00 pm ET)",
-      "tier": 3,
-      "unit": "",
-      "prev": null,
-      "expected": null,
-      "actual": null,
-      "if_higher": {
-        "market": "Thin holiday liquidity",
-        "meter": "0",
-        "tickers": []
-      },
-      "if_lower": {
-        "market": "Thin holiday liquidity",
-        "meter": "0",
-        "tickers": []
-      },
-      "in_line": "No scheduled data.",
-      "tol": null
-    }
-  ]
+ "_note": "Agenda for the risk meter page. One row per event. 'expected' = consensus; fill 'actual' when it is released and the page marks which scenario happened. tol = how far from expected still counts as 'in line'. 'tickers' = the names most affected. Page marks an event 'Released - data pending' once its time has passed with no actual, and shows a red STALE banner if this file is older than 36 hours. Refreshed by the scheduled Claude task (weekdays ~07:00, 12:00, 17:00 ET).",
+ "updated": "2026-12-18 16:40 ET",
+ "auto_checked": "2026-12-18 17:06 ET",
+ "auto_errors": [],
+ "events": [
+  {
+   "date": "2026-12-17",
+   "time": "Pre-open",
+   "event": "Accenture (ACN) FQ1 FY27 results (before open ~6:40 ET; EPS est 3.94, rev 19.35bln)",
+   "tier": 2,
+   "unit": "",
+   "prev": null,
+   "expected": null,
+   "actual": null,
+   "if_higher": {
+    "market": "Strong bookings / AI services: IT-services relief",
+    "meter": "-1 to -2",
+    "tickers": [
+     "ACN",
+     "IT",
+     "EPAM"
+    ]
+   },
+   "if_lower": {
+    "market": "Weak bookings: AI-disruption fear for services names",
+    "meter": "+1 to +2",
+    "tickers": [
+     "ACN",
+     "IT",
+     "EPAM"
+    ]
+   },
+   "in_line": "Date per stockti calendar; confirm timing. | Results not confirmed in this refresh.",
+   "tol": null,
+   "result": "Beat, shares fall",
+   "result_note": "EPS and revenue beat (rev +3.7% y/y); FX trimmed the EPS outlook, FY guide held; strong bookings, AI/security demand. Shares closed about -3.1% (~$214). Mild negative for IT services."
+  },
+  {
+   "date": "2026-12-17",
+   "time": "Pre-open",
+   "event": "Cintas (CTAS), FactSet (FDS), CarMax (KMX) results (pre-market Thu; per stockti calendar)",
+   "tier": 1,
+   "unit": "",
+   "prev": null,
+   "expected": null,
+   "actual": null,
+   "if_higher": {
+    "market": "Beat: business/consumer demand resilient",
+    "meter": "0 to -1",
+    "tickers": "CTAS, KMX, FDS"
+   },
+   "if_lower": {
+    "market": "Miss: softer demand",
+    "meter": "0 to +1",
+    "tickers": "CTAS, KMX, FDS"
+   },
+   "in_line": "Newsquawk consensus: CTAS EPS ~$1.37, FDS ~$5.01; General Mills reported Dec 15 per stockti (unverified). Low market impact.",
+   "tol": null,
+   "result": "Mixed",
+   "result_note": "Closes: CTAS +3.6% (~$225), KMX +13.9% (~$56), FDS -2.4% (~$295). Per ticker data; confirm details with company releases."
+  },
+  {
+   "date": "2026-12-17",
+   "time": "All day",
+   "event": "Norges Bank (hold 4.50% expected), Banxico (hold 6.25% expected), CNB and Riksbank (Wed) decisions",
+   "tier": 1,
+   "unit": "",
+   "prev": null,
+   "expected": null,
+   "actual": null,
+   "if_higher": {
+    "market": "Hawkish surprise: global yields up",
+    "meter": "0 to +1",
+    "tickers": "NOK, MXN"
+   },
+   "if_lower": {
+    "market": "Dovish: yields ease",
+    "meter": "0",
+    "tickers": "NOK, MXN"
+   },
+   "in_line": "Holds expected; sources disagree on exact Riksbank/Norges levels, so verify. | Update: Norges Bank held at 4.50% (in line, per TradingView); Banxico (hold 6.25% expected) at 14:00 ET. | Banxico decision at 14:00 ET; BoE held 4.00% (5-4) and ECB hiked to 2.75%.",
+   "tol": null
+  },
+  {
+   "date": "2026-12-17",
+   "time": "All day",
+   "event": "European Council summit (Dec 17-18)",
+   "tier": 1,
+   "unit": "",
+   "prev": null,
+   "expected": null,
+   "actual": null,
+   "if_higher": {
+    "market": "Progress on Ukraine/defence funding: neutral to positive",
+    "meter": "0 to -1",
+    "tickers": "EUFN, EWG"
+   },
+   "if_lower": {
+    "market": "Split outcome: EUR risk",
+    "meter": "0 to +1",
+    "tickers": "EUR"
+   },
+   "in_line": "Low direct market impact.",
+   "tol": null
+  },
+  {
+   "unit": "",
+   "prev": null,
+   "expected": null,
+   "actual": null,
+   "if_higher": null,
+   "if_lower": null,
+   "in_line": "Scheduled; watch for surprise vs consensus. Meter: context only until released.",
+   "date": "2026-12-17",
+   "time": "All day",
+   "event": "ECB President Lagarde press conference after the ECB decision",
+   "tier": 1
+  },
+  {
+   "unit": "index",
+   "prev": 90.6,
+   "expected": 90.7,
+   "actual": 90.7,
+   "if_higher": {
+    "market": "Firmer German sentiment",
+    "meter": "0",
+    "tickers": "EWG, EUR"
+   },
+   "if_lower": {
+    "market": "Weaker German sentiment",
+    "meter": "0 to +1",
+    "tickers": "EWG, EUR"
+   },
+   "in_line": "Released: 90.7 vs 90.7 exp (prior 90.6): in line, low impact.",
+   "date": "2026-12-17",
+   "time": "04:00",
+   "event": "Germany Ifo business climate, December",
+   "tier": 2,
+   "tol": 0.5
+  },
+  {
+   "date": "2026-12-17",
+   "time": "07:00",
+   "event": "Bank of England rate decision (Bank Rate 4.00%; 12:00 UTC)",
+   "tier": 2,
+   "unit": "%",
+   "prev": 4.0,
+   "expected": 4.25,
+   "actual": 4.0,
+   "tol": 0,
+   "if_higher": {
+    "market": "Hike to 4.25% or hawkish split: GBP up, gilt yields up",
+    "meter": "+1 (rates)",
+    "tickers": "GBP up; UK banks up; long gilts down"
+   },
+   "if_lower": {
+    "market": "Hold at 4.00%: GBP down, gilts rally",
+    "meter": "-1",
+    "tickers": "GBP down"
+   },
+   "in_line": "Market ~80% priced for +25bp; Reuters poll split (30 hold / 26 hike). Vote split drives gilts and global long ends. | Released: Held at 4.00% on a 5-4 vote (4 voted to hike) vs 25bp hike priced ~80%: dovish surprise, GBP/gilts lean lower yields."
+  },
+  {
+   "date": "2026-12-17",
+   "time": "08:15",
+   "event": "ECB deposit rate decision (13:15 UTC; 8:15 ET)",
+   "tier": 2,
+   "unit": "%",
+   "prev": 2.5,
+   "expected": 2.75,
+   "actual": 2.75,
+   "tol": 0,
+   "if_higher": {
+    "market": "Hawkish: bigger hike or tightening guidance, EUR up",
+    "meter": "+1 (rates)",
+    "tickers": "EUR up; Bund yields up"
+   },
+   "if_lower": {
+    "market": "Hold or dovish guidance, EUR down",
+    "meter": "-1",
+    "tickers": "EUR down"
+   },
+   "in_line": "All 73 economists in Reuters poll expect +25bp to 2.75% (prior 2.50%); guidance is the swing factor. | Released: Hiked 25bp to 2.75% as expected; guidance is the swing factor (Lagarde presser)."
+  },
+  {
+   "date": "2026-12-17",
+   "time": "08:30",
+   "event": "Philadelphia Fed manufacturing index, December",
+   "tier": 1,
+   "unit": "",
+   "prev": 6.3,
+   "expected": 12,
+   "actual": 2.3,
+   "tol": 5,
+   "if_higher": {
+    "market": "Stronger regional factory data",
+    "meter": "0",
+    "tickers": "XLI up"
+   },
+   "if_lower": {
+    "market": "Weaker",
+    "meter": "0 to +1",
+    "tickers": "XLI down"
+   },
+   "in_line": "Prior 6.3 | Released: 2.3 vs 12 exp (prior 6.3): much weaker regional factory data."
+  },
+  {
+   "date": "2026-12-17",
+   "time": "08:30",
+   "event": "US housing starts, November (m/m)",
+   "tier": 1,
+   "unit": "%",
+   "prev": 7.1,
+   "expected": -4.3,
+   "actual": -7.1,
+   "tol": 5,
+   "if_higher": {
+    "market": "Further rebound despite 4%+ policy rate",
+    "meter": "0",
+    "tickers": "XHB, ITB up"
+   },
+   "if_lower": {
+    "market": "Payback decline: housing strained by hikes",
+    "meter": "0 to +1",
+    "tickers": "XHB, ITB down"
+   },
+   "in_line": "Consensus 1.253M annualized (prior 1.309M, +9.9% m/m); permits seen 1.315M. | Released: Starts 1.191M vs 1.254M exp (-7.1% m/m, prior revised 1.282M); permits 1.191M vs 1.31M exp per TradingView (-8.2% m/m): housing weak under higher rates."
+  },
+  {
+   "date": "2026-12-17",
+   "time": "08:30",
+   "event": "US initial jobless claims",
+   "tier": 1,
+   "unit": "k",
+   "prev": 193,
+   "expected": 195,
+   "actual": 181.0,
+   "tol": 10,
+   "if_higher": {
+    "market": "Higher claims: labour cracks",
+    "meter": "+1",
+    "tickers": "IWM, XLY down"
+   },
+   "if_lower": {
+    "market": "Lower: labour stable, hawkish for Fed",
+    "meter": "0",
+    "tickers": "UUP up"
+   },
+   "in_line": "Warsh said he leans on the four-week average of claims",
+   "actual_src": "FRED ICSA 2026-12, auto 17 Dec 08:50 ET"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "08:30",
+   "event": "US import prices and building permits, November",
+   "tier": 1,
+   "unit": "% m/m",
+   "prev": 1.1,
+   "expected": -0.4,
+   "actual": 0.8,
+   "if_higher": {
+    "market": "Hotter import prices: sticky inflation",
+    "meter": "0 to +1",
+    "tickers": "TLT, XHB"
+   },
+   "if_lower": {
+    "market": "Softer",
+    "meter": "0 to -1",
+    "tickers": "TLT, XHB"
+   },
+   "in_line": "Import prices consensus -0.4% m/m (prior +1.1%); permits consensus 1.315M (prior 1.295M). Low impact vs central banks. | Released: Import prices +0.8% m/m vs -0.4% exp (prior +1.1%): hotter than expected; permits see housing starts row.",
+   "tol": 0.3
+  },
+  {
+   "date": "2026-12-17",
+   "time": "10:00",
+   "event": "US pending home sales, November (m/m)",
+   "tier": 3,
+   "unit": "% m/m",
+   "prev": -4.7,
+   "expected": -0.1,
+   "actual": -0.6,
+   "tol": 1.5,
+   "if_higher": {
+    "market": "Housing demand stabilises",
+    "meter": "0",
+    "tickers": "ITB, XHB up"
+   },
+   "if_lower": {
+    "market": "Another drop: housing strained by rates",
+    "meter": "0 to +1",
+    "tickers": "ITB, XHB down"
+   },
+   "in_line": "Consensus -0.1% after -4.7% (TradingView). Low impact. | Released: -0.6% m/m vs -0.1% exp (prior -4.5%): slightly weaker."
+  },
+  {
+   "date": "2026-12-17",
+   "time": "14:00",
+   "event": "Banxico rate decision (hold 6.25% expected)",
+   "tier": 3,
+   "unit": "%",
+   "prev": 6.25,
+   "expected": 6.25,
+   "actual": null,
+   "tol": 0,
+   "if_higher": {
+    "market": "Hawkish surprise: MXN up",
+    "meter": "0",
+    "tickers": "MXN"
+   },
+   "if_lower": {
+    "market": "Dovish surprise: MXN down",
+    "meter": "0",
+    "tickers": "MXN"
+   },
+   "in_line": "Hold expected per TradingView. Low global impact."
+  },
+  {
+   "date": "2026-12-17",
+   "time": "18:30",
+   "event": "Japan national CPI, November (core y/y; released 08:30 JST Fri, 18:30 ET Thu, hours before BoJ)",
+   "tier": 1,
+   "unit": "% y/y core",
+   "prev": 2.2,
+   "expected": 2.6,
+   "actual": 2.6,
+   "if_higher": {
+    "market": "Hot core CPI cements BoJ hike, JPY up",
+    "meter": "+1",
+    "tickers": "JPY, JGBs"
+   },
+   "if_lower": {
+    "market": "Cool print: hike less certain",
+    "meter": "-1",
+    "tickers": "JPY"
+   },
+   "in_line": "BoJ hike already ~93% priced per money markets; Reuters poll 70/70 for +25bp.",
+   "tol": 0.1,
+   "actual_src": "Trading Economics: Nov core CPI 2.6% y/y, in line"
+  },
+  {
+   "date": "2026-12-17",
+   "time": "After close",
+   "event": "Micron (MU) FQ1 FY27 results (after close ~4:00 pm ET; EPS est ~38.28, rev ~61.8bln; call 4:30 pm ET)",
+   "tier": 3,
+   "unit": "",
+   "prev": null,
+   "expected": null,
+   "actual": null,
+   "if_higher": {
+    "market": "Beat and strong HBM/DRAM guide: AI-memory trade supported",
+    "meter": "-1 to -2",
+    "tickers": [
+     "MU",
+     "NVDA",
+     "SOXX",
+     "AMD"
+    ]
+   },
+   "if_lower": {
+    "market": "Miss or soft guide: AI-capex doubts, semis sell off",
+    "meter": "+1 to +2",
+    "tickers": [
+     "MU",
+     "NVDA",
+     "SOXX",
+     "AMD"
+    ]
+   },
+   "in_line": "Date Thu 17 Dec after close (~4:00 pm ET). Consensus (Newsquawk): EPS ~$38.28, revenue ~$61.8bn; next-qtr EPS ~$42.0, revenue ~$67.0bn. Guide and HBM commentary matter most. | Pre-print: also announced $25bn Marcy NY HBM packaging site and $600m Wolfspeed collaboration; options implied ~7% move; quad witching Friday adds to volatility.",
+   "tol": null,
+   "result": "Beat",
+   "result_note": "Record FQ1 revenue $63.61bn (vs guide $61.5bn +/-1.5bn); non-GAAP EPS $39.93 (GAAP $41.19); FQ2 guide revenue $68.0bn +/-1.5bn, non-GAAP EPS $43.50 +/-1.00, GM ~87%; buyback authorization +$36bn. Shares slipped roughly 5-8% after hours per headlines (confirm close)."
+  },
+  {
+   "date": "2026-12-17",
+   "time": "After close",
+   "event": "Nike (NKE) FQ2 FY27 results (confirmed: Thu 17 Dec, release ~4:15 pm ET, call 5:00 pm ET)",
+   "tier": 1,
+   "unit": "",
+   "prev": null,
+   "expected": null,
+   "actual": null,
+   "if_higher": {
+    "market": "Beat: consumer discretionary relief",
+    "meter": "-1 to -2",
+    "tickers": [
+     "NKE",
+     "XLY"
+    ]
+   },
+   "if_lower": {
+    "market": "Miss: consumer weakness",
+    "meter": "+1 to +2",
+    "tickers": [
+     "NKE",
+     "XLY"
+    ]
+   },
+   "in_line": "Consensus: EPS ~$0.39, revenue ~$11.15bn | Calendars conflict (Wed 16 vs Thu 17 Dec after close); confirm with company.",
+   "tol": null,
+   "result": "Miss",
+   "result_note": "Headlines: FQ2 FY27 missed estimates, sales down ~11%, guidance reaffirmed (figures and share reaction not confirmed from primary source; check release)."
+  },
+  {
+   "date": "2026-12-18",
+   "time": "Pre-open",
+   "event": "Darden (DRI) FQ2 FY27 results (before open ~7:00 ET; EPS est 2.26, rev 3.27bln)",
+   "tier": 1,
+   "unit": "",
+   "prev": null,
+   "expected": null,
+   "actual": null,
+   "if_higher": {
+    "market": "Beat: casual-dining spend resilient",
+    "meter": "-1 to -2",
+    "tickers": [
+     "DRI",
+     "XLY"
+    ]
+   },
+   "if_lower": {
+    "market": "Miss: consumer pullback",
+    "meter": "+1 to +2",
+    "tickers": [
+     "DRI",
+     "XLY"
+    ]
+   },
+   "in_line": "Per calendar listings; confirm timing.",
+   "tol": null
+  },
+  {
+   "date": "2026-12-18",
+   "time": "Pre-open",
+   "event": "Carnival (CCL) Q4 FY26 results (before open ~9:15 ET; EPS est 0.22, rev 6.47bln)",
+   "tier": 1,
+   "unit": "",
+   "prev": null,
+   "expected": null,
+   "actual": null,
+   "if_higher": {
+    "market": "Beat: travel demand strong",
+    "meter": "-1 to -2",
+    "tickers": [
+     "CCL",
+     "RCL",
+     "NCLH"
+    ]
+   },
+   "if_lower": {
+    "market": "Miss: fuel / demand worry",
+    "meter": "+1 to +2",
+    "tickers": [
+     "CCL",
+     "RCL",
+     "NCLH"
+    ]
+   },
+   "in_line": "Per stockti calendar; confirm timing.",
+   "tol": null
+  },
+  {
+   "date": "2026-12-18",
+   "time": "All day",
+   "event": "Bank of Japan policy decision (Fri 18 Dec; hike to 1.50% from 1.25% expected, highest since 1995)",
+   "tier": 2,
+   "unit": "%",
+   "prev": 1.25,
+   "expected": 1.5,
+   "actual": 1.5,
+   "tol": 0,
+   "if_higher": {
+    "market": "Hike or hawkish guide: JPY up, JGB yields up, carry-trade unwind risk",
+    "meter": "+2 (rates, FX vol)",
+    "tickers": "JPY up; high-beta tech and crypto down"
+   },
+   "if_lower": {
+    "market": "Hold with dovish tone: JPY down, carry trades extend",
+    "meter": "-1",
+    "tickers": "JPY down"
+   },
+   "in_line": "Day confirmed Friday; release time not published (usually midday Tokyo). Hold would be a yen-negative surprise; hike with hawkish guidance lifts JGB yields and can pressure global long ends. | Decision ~02:30-03:00 UTC Fri, i.e. Thu night ET.",
+   "actual_src": "Trading Economics: hiked to 1.50%, 7-2 vote (Asada, Sato dissent)"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "All day",
+   "event": "Quad witching: monthly and quarterly options/futures expiry, S&P index rebalance",
+   "tier": 2,
+   "unit": "",
+   "prev": null,
+   "expected": null,
+   "actual": null,
+   "tol": null,
+   "if_higher": {
+    "market": "Pinning or squeeze into expiry",
+    "meter": "0",
+    "tickers": "SPX, QQQ"
+   },
+   "if_lower": {
+    "market": "Volatility spike on large expiry flows",
+    "meter": "+1",
+    "tickers": "SPX, QQQ, VIX"
+   },
+   "in_line": "Third Friday of December"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "All day",
+   "event": "BoJ Governor Ueda press conference (after policy decision; hike to 1.50% delivered, 7-2 vote)",
+   "tier": 2,
+   "unit": "",
+   "prev": null,
+   "expected": null,
+   "actual": null,
+   "tol": null,
+   "if_higher": {
+    "market": "Hawkish guidance on further hikes: JPY up, JGB yields up",
+    "meter": "+1",
+    "tickers": "JPY up; high-beta tech down"
+   },
+   "if_lower": {
+    "market": "Dovish: carry trades extend",
+    "meter": "0 to -1",
+    "tickers": "JPY down"
+   },
+   "in_line": "Decision lands ~02:30-03:00 UTC Fri (about 21:30-22:00 ET Thu); Ueda presser follows in Tokyo afternoon (early Thu night ET). Guidance on 2027 path matters more than the hike itself."
+  },
+  {
+   "unit": "% m/m",
+   "prev": 0.7,
+   "expected": -0.2,
+   "actual": null,
+   "if_higher": {
+    "market": "Firmer consumer: BoE hawkish lean, GBP up",
+    "meter": "0",
+    "tickers": "GBP"
+   },
+   "if_lower": {
+    "market": "Weak pre-Christmas spend: GBP down",
+    "meter": "0 to +1",
+    "tickers": "GBP, FTSE"
+   },
+   "in_line": "Consensus -0.2% m/m (prior +0.7%), y/y 2.4%. Day after BoE decision.",
+   "date": "2026-12-18",
+   "time": "02:00",
+   "event": "UK retail sales, November",
+   "tier": 2,
+   "tol": 0.3
+  },
+  {
+   "date": "2026-12-18",
+   "time": "02:00",
+   "event": "Germany GfK consumer confidence, January",
+   "tier": 3,
+   "unit": "index",
+   "prev": -30.2,
+   "expected": -29.6,
+   "actual": null,
+   "tol": 1.0,
+   "if_higher": {
+    "market": "Better German consumer mood",
+    "meter": "0",
+    "tickers": "EWG"
+   },
+   "if_lower": {
+    "market": "Weaker mood",
+    "meter": "0 to +1",
+    "tickers": "EWG"
+   },
+   "in_line": "Consensus -29.6 (prior -30.2). Low impact."
+  },
+  {
+   "date": "2026-12-18",
+   "time": "08:30",
+   "event": "Canada retail sales, October (m/m)",
+   "tier": 1,
+   "unit": "%",
+   "prev": 0.8,
+   "expected": -1.5,
+   "actual": -1.0,
+   "tol": 0.3,
+   "if_higher": {
+    "market": "Strong consumer: supports more BoC hikes",
+    "meter": "0 to +1",
+    "tickers": "CAD up; REITs down"
+   },
+   "if_lower": {
+    "market": "Weak: CAD softer",
+    "meter": "-1",
+    "tickers": "CAD down"
+   },
+   "in_line": "Prior +0.8%; ex-autos +1.0% | Ex-autos consensus -0.9%. | Released: -1.0% vs -1.5% expected (beat); ex-autos -0.4% vs -0.9%; Nov advance -0.2%.",
+   "actual_src": "investingLive"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "10:00",
+   "event": "University of Michigan final sentiment and inflation expectations, December",
+   "tier": 1,
+   "unit": "index",
+   "prev": 51.5,
+   "expected": 55.7,
+   "actual": 56.4,
+   "if_higher": {
+    "market": "Higher inflation expectations: hike risk",
+    "meter": "0 to +1",
+    "tickers": "TLT"
+   },
+   "if_lower": {
+    "market": "Lower: relief",
+    "meter": "0 to -1",
+    "tickers": "TLT"
+   },
+   "in_line": "Watch 1-yr and 5-10yr expectations after Fed hike. | Released: 56.4 vs 55.7 exp; 1-yr infl exp 3.5%, 5-yr 3.2% (both unchanged from prelim).",
+   "tol": 1.5,
+   "actual_src": "investingLive"
+  },
+  {
+   "unit": "",
+   "prev": null,
+   "expected": null,
+   "actual": null,
+   "if_higher": null,
+   "if_lower": null,
+   "in_line": "Scheduled; watch for surprise vs consensus. Meter: context only until released.",
+   "date": "2026-12-18",
+   "time": "10:00",
+   "event": "US leading economic indicators (Conference Board), November",
+   "tier": 3
+  },
+  {
+   "date": "2026-12-21",
+   "time": "All day",
+   "event": "No major scheduled US data; positioning after quad witching, Fed Jan hike pricing, year-end liquidity",
+   "tier": 1,
+   "unit": "",
+   "prev": null,
+   "expected": null,
+   "actual": null,
+   "if_higher": {
+    "market": "",
+    "meter": "0",
+    "tickers": ""
+   },
+   "if_lower": {
+    "market": "",
+    "meter": "0",
+    "tickers": ""
+   },
+   "in_line": "Thin pre-holiday trading; headline-driven (G20, BoJ, geopolitics).",
+   "tol": null
+  },
+  {
+   "date": "2026-12-22",
+   "time": "02:00",
+   "event": "UK GDP, Q3 2026 (final quarterly national accounts)",
+   "tier": 3,
+   "unit": "% q/q",
+   "prev": null,
+   "expected": null,
+   "actual": null,
+   "tol": null,
+   "if_higher": {
+    "market": "Firmer UK growth: BoE hawkish lean",
+    "meter": "0",
+    "tickers": "GBP"
+   },
+   "if_lower": {
+    "market": "Weaker UK growth",
+    "meter": "0 to +1",
+    "tickers": "GBP, FTSE"
+   },
+   "in_line": "Date and consensus unverified; low impact for the meter."
+  },
+  {
+   "date": "2026-12-22",
+   "time": "08:30",
+   "event": "No major data; ADP weekly pulse, Chicago Fed activity index (Dec 21), T-bill auctions",
+   "tier": 3,
+   "unit": "",
+   "prev": null,
+   "expected": null,
+   "actual": null,
+   "tol": null,
+   "if_higher": {
+    "market": "",
+    "meter": "0",
+    "tickers": ""
+   },
+   "if_lower": {
+    "market": "",
+    "meter": "0",
+    "tickers": ""
+   },
+   "in_line": "Light calendar; Q3 GDP final, Nov core PCE (cons +0.2% m/m, prior +0.3%) and durable goods follow Wed Dec 23."
+  },
+  {
+   "date": "2026-12-22",
+   "time": "10:00",
+   "event": "US Conference Board consumer confidence, December",
+   "tier": 2,
+   "unit": "index",
+   "prev": 103.3,
+   "expected": 98.2,
+   "actual": null,
+   "tol": 3,
+   "if_higher": {
+    "market": "Firmer consumer: hawkish Fed repricing",
+    "meter": "0 to +1",
+    "tickers": "XLY, UUP up; TLT down"
+   },
+   "if_lower": {
+    "market": "Weaker confidence: growth worry",
+    "meter": "0 to +1 (sentiment)",
+    "tickers": "XLY, IWM down"
+   },
+   "in_line": "Prior 103.3. Also 20-yr bond and 5-yr TIPS auctions at 14:00 ET (tails push yields up)."
+  },
+  {
+   "date": "2026-12-23",
+   "time": "08:30",
+   "event": "US core PCE price index, November (m/m)",
+   "tier": 1,
+   "unit": "% m/m",
+   "prev": 0.3,
+   "expected": 0.2,
+   "actual": null,
+   "tol": 0.1,
+   "if_higher": {
+    "market": "Hotter Fed-preferred gauge: Jan hike pricing firms, yields up",
+    "meter": "+1 to +2",
+    "tickers": "TLT down, USD up, QQQ down"
+   },
+   "if_lower": {
+    "market": "Cooler: relief for rate-sensitive growth",
+    "meter": "-1",
+    "tickers": "TLT, QQQ up"
+   },
+   "in_line": "Consensus +0.2% m/m (prior +0.3%); headline PCE seen +0.1%, y/y prior 3.8%."
+  },
+  {
+   "date": "2026-12-23",
+   "time": "08:30",
+   "event": "US Q3 GDP (final) and November personal income/spending, durable goods",
+   "tier": 2,
+   "unit": "% q/q",
+   "prev": 2.2,
+   "expected": 4.3,
+   "actual": null,
+   "tol": 0.3,
+   "if_higher": {
+    "market": "Stronger growth: supports hawkish Fed, yields up",
+    "meter": "0 to +1",
+    "tickers": "TLT down, XLI up"
+   },
+   "if_lower": {
+    "market": "Weaker growth: growth-scare",
+    "meter": "+1 (sentiment)",
+    "tickers": "XLY, IWM down"
+   },
+   "in_line": "Q3 GDP final consensus 4.3% q/q annualised (prior 2.2% as listed by source; check revision); durable goods -0.3% m/m, ex-transport +0.5%."
+  },
+  {
+   "date": "2026-12-23",
+   "time": "08:30",
+   "event": "Canada monthly GDP, October (m/m)",
+   "tier": 3,
+   "unit": "% m/m",
+   "prev": -0.3,
+   "expected": null,
+   "actual": null,
+   "tol": 0.2,
+   "if_higher": {
+    "market": "Firmer Canadian growth: BoC stays on hold, CAD up",
+    "meter": "0",
+    "tickers": "CAD up, XIU up"
+   },
+   "if_lower": {
+    "market": "Another contraction: BoC easing bias, CAD down",
+    "meter": "0 to +1",
+    "tickers": "CAD, XIU down"
+   },
+   "in_line": "Prior -0.3% m/m; no firm consensus in sources."
+  },
+  {
+   "date": "2026-12-23",
+   "time": "10:00",
+   "event": "US new home sales, November",
+   "tier": 3,
+   "unit": "mln",
+   "prev": 0.701,
+   "expected": null,
+   "actual": null,
+   "tol": 0.04,
+   "if_higher": {
+    "market": "Firm housing demand",
+    "meter": "0",
+    "tickers": "ITB, DHI up"
+   },
+   "if_lower": {
+    "market": "Weak housing demand",
+    "meter": "0 to +1",
+    "tickers": "ITB, DHI down"
+   },
+   "in_line": "Prior 0.701m (+14.2% m/m); no consensus found."
+  },
+  {
+   "date": "2026-12-24",
+   "time": "All day",
+   "event": "US markets close early (1:00 pm ET); Christmas Day closure Dec 25",
+   "tier": 3,
+   "unit": "",
+   "prev": null,
+   "expected": null,
+   "actual": null,
+   "tol": 0,
+   "if_higher": {
+    "market": "Thin holiday liquidity",
+    "meter": "0",
+    "tickers": "broad"
+   },
+   "if_lower": {
+    "market": "Thin holiday liquidity",
+    "meter": "0",
+    "tickers": "broad"
+   },
+   "in_line": "Low-volume session; gaps possible."
+  },
+  {
+   "date": "2026-12-25",
+   "time": "All day",
+   "event": "Christmas Day: US markets closed (Dec 24 early close 1:00 pm ET)",
+   "tier": 3,
+   "unit": "",
+   "prev": null,
+   "expected": null,
+   "actual": null,
+   "if_higher": {
+    "market": "Thin holiday liquidity",
+    "meter": "0",
+    "tickers": []
+   },
+   "if_lower": {
+    "market": "Thin holiday liquidity",
+    "meter": "0",
+    "tickers": []
+   },
+   "in_line": "No scheduled data.",
+   "tol": null
+  }
+ ]
 }
