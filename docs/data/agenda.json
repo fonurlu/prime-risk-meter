@@ -1,7 +1,7 @@
 {
  "_note": "Agenda for the risk meter page. One row per event. 'expected' = consensus; fill 'actual' when it is released and the page marks which scenario happened. tol = how far from expected still counts as 'in line'. 'tickers' = the names most affected. Page marks an event 'Released - data pending' once its time has passed with no actual, and shows a red STALE banner if this file is older than 36 hours. Refreshed by the scheduled Claude task (weekdays ~07:00, 12:00, 17:00 ET).",
- "updated": "2026-12-18 06:36 ET",
- "auto_checked": "2026-12-18 11:20 ET",
+ "updated": "2026-12-18 11:35 ET",
+ "auto_checked": "2026-12-18 11:35 ET",
  "auto_errors": [],
  "events": [
   {
@@ -580,7 +580,7 @@
    "unit": "%",
    "prev": 0.8,
    "expected": -1.5,
-   "actual": null,
+   "actual": -1.0,
    "tol": 0.3,
    "if_higher": {
     "market": "Strong consumer: supports more BoC hikes",
@@ -592,7 +592,8 @@
     "meter": "-1",
     "tickers": "CAD down"
    },
-   "in_line": "Prior +0.8%; ex-autos +1.0% | Ex-autos consensus -0.9%."
+   "in_line": "Prior +0.8%; ex-autos +1.0% | Ex-autos consensus -0.9%. | Released: -1.0% vs -1.5% expected (beat); ex-autos -0.4% vs -0.9%; Nov advance -0.2%.",
+   "actual_src": "investingLive"
   },
   {
    "date": "2026-12-18",
@@ -602,7 +603,7 @@
    "unit": "index",
    "prev": 51.5,
    "expected": 55.7,
-   "actual": null,
+   "actual": 56.4,
    "if_higher": {
     "market": "Higher inflation expectations: hike risk",
     "meter": "0 to +1",
@@ -613,8 +614,9 @@
     "meter": "0 to -1",
     "tickers": "TLT"
    },
-   "in_line": "Watch 1-yr and 5-10yr expectations after Fed hike.",
-   "tol": 1.5
+   "in_line": "Watch 1-yr and 5-10yr expectations after Fed hike. | Released: 56.4 vs 55.7 exp; 1-yr infl exp 3.5%, 5-yr 3.2% (both unchanged from prelim).",
+   "tol": 1.5,
+   "actual_src": "investingLive"
   },
   {
    "unit": "",
