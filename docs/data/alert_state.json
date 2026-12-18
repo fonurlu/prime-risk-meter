@@ -24,12 +24,18 @@
    "msg": "Building permits (k, annual rate) = 1191.0 (score 100/100). Housing leads the cycle.",
    "issue": 52,
    "since": "2026-12-17 11:35 ET"
+  },
+  "ind:i10": {
+   "msg": "Junk vs Treasuries, 3-month change (%) = -3.28 (score 71/100). Junk bonds lagging Treasuries = risk-off.",
+   "issue": 53,
+   "since": "2026-12-17 21:30 ET"
   }
  },
  "sent_today": {
   "line:i17": "2026-12-17 07:05 ET",
   "ind:i25": "2026-12-17 08:20 ET",
-  "ind:i05": "2026-12-17 11:35 ET"
+  "ind:i05": "2026-12-17 11:35 ET",
+  "ind:i10": "2026-12-17 21:30 ET"
  },
  "day": "2026-12-17"
 }
