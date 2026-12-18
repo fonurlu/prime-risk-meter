@@ -1,7 +1,7 @@
 {
  "fetch_errors": {},
- "updated": "2026-12-18 05:05 ET",
- "updated_iso": "2026-12-18T05:05:58.884498-05:00",
+ "updated": "2026-12-18 05:20 ET",
+ "updated_iso": "2026-12-18T05:20:58.966955-05:00",
  "gauge": 40,
  "zone": "Yellow",
  "contrarian": false,
@@ -278,11 +278,11 @@
    "id": "i20",
    "pillar": "trend",
    "name": "Copper/gold ratio, 6-month change (%)",
-   "value": -1.97,
+   "value": -1.88,
    "benign": 5,
    "danger": -15,
-   "score": 34.8,
-   "source": "Yahoo HG=F/GC=F 18 Dec 04:55 ET",
+   "score": 34.4,
+   "source": "Yahoo HG=F/GC=F 18 Dec 05:10 ET",
    "stale": false,
    "why": "Falling = growth scare"
   },
@@ -306,7 +306,7 @@
    "benign": 14,
    "danger": 35,
    "score": 32.5,
-   "source": "Yahoo ^VIX 18 Dec 04:50 ET",
+   "source": "Yahoo ^VIX 18 Dec 05:05 ET",
    "stale": false,
    "why": "Wall Street fear gauge"
   },
@@ -318,7 +318,7 @@
    "benign": 0.85,
    "danger": 1.1,
    "score": 38.4,
-   "source": "Yahoo ^VIX/^VIX3M 18 Dec 04:50 ET",
+   "source": "Yahoo ^VIX/^VIX3M 18 Dec 05:05 ET",
    "stale": false,
    "why": "Above 1 = panic right now"
   },
