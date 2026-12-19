@@ -1,7 +1,7 @@
 {
  "fetch_errors": {},
- "updated": "2026-12-18 19:51 ET",
- "updated_iso": "2026-12-18T19:51:20.125998-05:00",
+ "updated": "2026-12-18 20:06 ET",
+ "updated_iso": "2026-12-18T20:06:09.409871-05:00",
  "gauge": 35,
  "zone": "Yellow",
  "contrarian": false,
@@ -16,7 +16,7 @@
    "key": "credit",
    "name": "Credit & liquidity",
    "weight": 25,
-   "score": 27.0
+   "score": 27.6
   },
   {
    "key": "trend",
@@ -42,7 +42,7 @@
   },
   {
    "name": "Recession within 12 months",
-   "score": 34
+   "score": 35
   }
  ],
  "indicators": [
@@ -158,10 +158,10 @@
    "id": "i10",
    "pillar": "credit",
    "name": "Junk vs Treasuries, 3-month change (%)",
-   "value": -3.14,
+   "value": -3.33,
    "benign": 1.0,
    "danger": -5.0,
-   "score": 69.0,
+   "score": 72.2,
    "source": "Yahoo HYG/IEF 18 Dec 16:00 ET",
    "stale": false,
    "why": "Junk bonds lagging Treasuries = risk-off"
@@ -254,7 +254,7 @@
    "id": "i18",
    "pillar": "trend",
    "name": "Equal-weight vs cap-weight S&P, 3m (%)",
-   "value": 7.52,
+   "value": 6.07,
    "benign": 2,
    "danger": -5,
    "score": 0.0,
@@ -266,10 +266,10 @@
    "id": "i19",
    "pillar": "trend",
    "name": "Equal-weight S&P vs 200-day (%)",
-   "value": 2.21,
+   "value": 2.24,
    "benign": 8,
    "danger": -8,
-   "score": 36.2,
+   "score": 36.0,
    "source": "Yahoo RSP 18 Dec 16:00 ET",
    "stale": false,
    "why": "Breadth of the market"
