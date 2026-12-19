@@ -1,7 +1,7 @@
 {
  "fetch_errors": {},
- "updated": "2026-12-19 00:06 ET",
- "updated_iso": "2026-12-19T00:06:20.567709-05:00",
+ "updated": "2026-12-19 00:21 ET",
+ "updated_iso": "2026-12-19T00:21:20.657394-05:00",
  "gauge": 35,
  "zone": "Yellow",
  "contrarian": false,
@@ -222,7 +222,7 @@
    "benign": 8,
    "danger": -8,
    "score": 56.6,
-   "source": "Yahoo ^GSPC 18 Dec 16:00 ET",
+   "source": "Yahoo ^GSPC 18 Dec 16:40 ET",
    "stale": false,
    "why": "Below the 200-day = bear trend"
   },
@@ -234,7 +234,7 @@
    "benign": 0,
    "danger": -20,
    "score": 33.1,
-   "source": "Yahoo ^GSPC 18 Dec 16:00 ET",
+   "source": "Yahoo ^GSPC 18 Dec 16:40 ET",
    "stale": false,
    "why": "-10 = correction, -20 = bear market"
   },
