@@ -1,7 +1,7 @@
 {
  "fetch_errors": {},
- "updated": "2026-12-18 20:21 ET",
- "updated_iso": "2026-12-18T20:21:09.945692-05:00",
+ "updated": "2026-12-18 20:36 ET",
+ "updated_iso": "2026-12-18T20:36:10.134108-05:00",
  "gauge": 35,
  "zone": "Yellow",
  "contrarian": false,
@@ -10,7 +10,7 @@
    "key": "macro",
    "name": "Macro / recession",
    "weight": 30,
-   "score": 39.3
+   "score": 39.5
   },
   {
    "key": "credit",
@@ -50,11 +50,11 @@
    "id": "i01",
    "pillar": "macro",
    "name": "Yield curve 10y-3m (%)",
-   "value": 0.59,
+   "value": 0.56,
    "benign": 1.5,
    "danger": -0.5,
-   "score": 45.5,
-   "source": "FRED T10Y3M 2026-12-17",
+   "score": 47.0,
+   "source": "FRED T10Y3M 2026-12-18",
    "stale": false,
    "why": "Inversion = recession in 6-18 months; un-inverting after an inversion is the late warning"
   },
