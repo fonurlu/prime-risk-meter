@@ -1,7 +1,7 @@
 {
  "fetch_errors": {},
  "updated": "2026-12-21 14:51 ET",
- "updated_iso": "2026-12-21T14:51:02.811534-05:00",
+ "updated_iso": "2026-12-21T14:51:21.143672-05:00",
  "gauge": 34,
  "zone": "Yellow",
  "contrarian": false,
@@ -22,7 +22,7 @@
    "key": "trend",
    "name": "Market trend & breadth",
    "weight": 25,
-   "score": 33.5
+   "score": 33.6
   },
   {
    "key": "sent",
@@ -38,7 +38,7 @@
   },
   {
    "name": "Bear market (-20%) within 6 months",
-   "score": 29
+   "score": 30
   },
   {
    "name": "Recession within 12 months",
@@ -158,10 +158,10 @@
    "id": "i10",
    "pillar": "credit",
    "name": "Junk vs Treasuries, 3-month change (%)",
-   "value": -2.77,
+   "value": -2.76,
    "benign": 1.0,
    "danger": -5.0,
-   "score": 62.8,
+   "score": 62.7,
    "source": "Yahoo HYG/IEF 21 Dec 14:51 ET",
    "stale": false,
    "why": "Junk bonds lagging Treasuries = risk-off"
@@ -218,7 +218,7 @@
    "id": "i15",
    "pillar": "trend",
    "name": "S&P 500 vs 200-day average (%)",
-   "value": -0.62,
+   "value": -0.63,
    "benign": 8,
    "danger": -8,
    "score": 53.9,
@@ -230,7 +230,7 @@
    "id": "i16",
    "pillar": "trend",
    "name": "S&P 500 drawdown from 1-yr high (%)",
-   "value": -6.17,
+   "value": -6.18,
    "benign": 0,
    "danger": -20,
    "score": 30.9,
@@ -242,11 +242,11 @@
    "id": "i17",
    "pillar": "trend",
    "name": "Nasdaq drawdown from 1-yr high (%)",
-   "value": -9.62,
+   "value": -9.63,
    "benign": 0,
    "danger": -20,
-   "score": 48.1,
-   "source": "Yahoo ^IXIC 21 Dec 14:50 ET",
+   "score": 48.2,
+   "source": "Yahoo ^IXIC 21 Dec 14:51 ET",
    "stale": false,
    "why": "Health of the AI/tech leaders"
   },
@@ -258,7 +258,7 @@
    "benign": 2,
    "danger": -5,
    "score": 0.0,
-   "source": "Yahoo RSP/SPY 21 Dec 14:50 ET",
+   "source": "Yahoo RSP/SPY 21 Dec 14:51 ET",
    "stale": false,
    "why": "A narrow market is fragile"
   },
@@ -270,7 +270,7 @@
    "benign": 8,
    "danger": -8,
    "score": 36.8,
-   "source": "Yahoo RSP 21 Dec 14:50 ET",
+   "source": "Yahoo RSP 21 Dec 14:51 ET",
    "stale": false,
    "why": "Breadth of the market"
   },
@@ -282,7 +282,7 @@
    "benign": 5,
    "danger": -15,
    "score": 15.0,
-   "source": "Yahoo HG=F/GC=F 21 Dec 14:40 ET",
+   "source": "Yahoo HG=F/GC=F 21 Dec 14:41 ET",
    "stale": false,
    "why": "Falling = growth scare"
   },
