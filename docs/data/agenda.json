@@ -1,7 +1,7 @@
 {
  "_note": "Agenda for the risk meter page. One row per event. 'expected' = consensus; fill 'actual' when it is released and the page marks which scenario happened. tol = how far from expected still counts as 'in line'. 'tickers' = the names most affected. Page marks an event 'Released - data pending' once its time has passed with no actual, and shows a red STALE banner if this file is older than 36 hours. Refreshed by the scheduled Claude task (weekdays ~07:00, 12:00, 17:00 ET).",
- "updated": "2026-12-21 06:45 ET",
- "auto_checked": "2026-12-21 11:20 ET",
+ "updated": "2026-12-21 11:45 ET",
+ "auto_checked": "2026-12-21 11:45 ET",
  "auto_errors": [],
  "events": [
   {
@@ -12,7 +12,7 @@
    "unit": "%",
    "prev": 3.0,
    "expected": 3.0,
-   "actual": null,
+   "actual": 3.0,
    "tol": 0.0,
    "if_higher": {
     "market": "Cut: mild China-stimulus lift for metals",
@@ -24,7 +24,8 @@
     "meter": "0",
     "tickers": "FXI"
    },
-   "in_line": "Consensus hold."
+   "in_line": "Consensus hold.",
+   "actual_src": "TradingEconomics: 1Y 3.0%, 5Y 3.5%, held (19th month)"
   },
   {
    "date": "2026-12-21",
@@ -76,7 +77,7 @@
    "event": "Chicago Fed National Activity Index, November",
    "tier": 3,
    "unit": "index",
-   "prev": null,
+   "prev": -0.06,
    "expected": null,
    "actual": null,
    "tol": null,
@@ -187,7 +188,7 @@
    "tier": 2,
    "unit": "index",
    "prev": 103.3,
-   "expected": 98.2,
+   "expected": 101.6,
    "actual": null,
    "tol": 3,
    "if_higher": {
@@ -222,7 +223,7 @@
     "meter": "0",
     "tickers": "XLI"
    },
-   "in_line": "No consensus found."
+   "in_line": "Consensus +4 (prior +3)."
   },
   {
    "date": "2026-12-22",
@@ -464,7 +465,7 @@
     "meter": "0 to +1",
     "tickers": "TLT down"
    },
-   "in_line": "No consensus found; thin holiday trading."
+   "in_line": "Consensus ~190k (prior 181k); thin holiday trading, markets close 1:00 pm ET."
   },
   {
    "date": "2026-12-25",
@@ -487,6 +488,72 @@
    },
    "in_line": "No scheduled data.",
    "tol": null
+  },
+  {
+   "date": "2026-12-28",
+   "time": "08:30",
+   "event": "US advance goods trade balance, November",
+   "tier": 3,
+   "unit": "$bn",
+   "prev": -149.7,
+   "expected": null,
+   "actual": null,
+   "tol": null,
+   "if_higher": {
+    "market": "Wider deficit: GDP drag",
+    "meter": "0",
+    "tickers": "UUP"
+   },
+   "if_lower": {
+    "market": "Narrower deficit",
+    "meter": "0",
+    "tickers": "UUP"
+   },
+   "in_line": "Prior -$149.7bn; no consensus found."
+  },
+  {
+   "date": "2026-12-28",
+   "time": "10:30",
+   "event": "Dallas Fed manufacturing index, December",
+   "tier": 3,
+   "unit": "index",
+   "prev": 6.8,
+   "expected": null,
+   "actual": null,
+   "tol": null,
+   "if_higher": {
+    "market": "Firmer Texas factory activity",
+    "meter": "0",
+    "tickers": "XLI"
+   },
+   "if_lower": {
+    "market": "Softer factory activity",
+    "meter": "0",
+    "tickers": "XLI"
+   },
+   "in_line": "Prior 6.8; no consensus found. Holiday-thin session."
+  },
+  {
+   "date": "2026-12-28",
+   "time": "13:00",
+   "event": "US 2-year ($69bn) and 5-year note auctions",
+   "tier": 3,
+   "unit": "%",
+   "prev": 4.7,
+   "expected": null,
+   "actual": null,
+   "tol": null,
+   "if_higher": {
+    "market": "Tail: yields up, weak demand",
+    "meter": "0 to +1",
+    "tickers": "TLT down, QQQ down"
+   },
+   "if_lower": {
+    "market": "Strong demand: yields ease",
+    "meter": "0",
+    "tickers": "TLT up"
+   },
+   "in_line": "2y prior 4.700%, 5y prior 4.719%. 7y follows Dec 29; FOMC minutes Dec 30 2:00 pm ET."
   }
  ]
 }
