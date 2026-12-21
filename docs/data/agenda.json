@@ -1,7 +1,7 @@
 {
  "_note": "Agenda for the risk meter page. One row per event. 'expected' = consensus; fill 'actual' when it is released and the page marks which scenario happened. tol = how far from expected still counts as 'in line'. 'tickers' = the names most affected. Page marks an event 'Released - data pending' once its time has passed with no actual, and shows a red STALE banner if this file is older than 36 hours. Refreshed by the scheduled Claude task (weekdays ~07:00, 12:00, 17:00 ET).",
- "updated": "2026-12-21 11:45 ET",
- "auto_checked": "2026-12-21 16:20 ET",
+ "updated": "2026-12-21 16:55 ET",
+ "auto_checked": "2026-12-21 16:55 ET",
  "auto_errors": [],
  "events": [
   {
@@ -52,13 +52,13 @@
   {
    "date": "2026-12-21",
    "time": "All day",
-   "event": "ECB Lane speaks; euro-area flash consumer confidence, December",
+   "event": "Euro-area flash consumer confidence, December (cons -17); ECB Lane speaks",
    "tier": 3,
-   "unit": "",
+   "unit": "index",
    "prev": null,
-   "expected": null,
+   "expected": -17,
    "actual": null,
-   "tol": null,
+   "tol": 1,
    "if_higher": {
     "market": "Hawkish tone: EUR up",
     "meter": "0",
@@ -69,7 +69,7 @@
     "meter": "0",
     "tickers": "EUR"
    },
-   "in_line": "No figures found."
+   "in_line": "Consensus -17 (ThriveInMarkets); prior not confirmed."
   },
   {
    "date": "2026-12-21",
@@ -77,10 +77,10 @@
    "event": "Chicago Fed National Activity Index, November",
    "tier": 3,
    "unit": "index",
-   "prev": -0.06,
+   "prev": 0.0,
    "expected": null,
-   "actual": null,
-   "tol": null,
+   "actual": -0.15,
+   "tol": 0.1,
    "if_higher": {
     "market": "Firm activity",
     "meter": "0",
@@ -91,7 +91,8 @@
     "meter": "0",
     "tickers": "XLI"
    },
-   "in_line": "No consensus found; low impact."
+   "in_line": "Released -0.15 vs prior 0.00 (revised): mild softening; no consensus found.",
+   "actual_src": "Newsquawk headline: CFNAI Nov -0.15, prev 0.00"
   },
   {
    "date": "2026-12-22",
@@ -117,28 +118,6 @@
   },
   {
    "date": "2026-12-22",
-   "time": "Pre-open",
-   "event": "Paychex (PAYX) FQ2 results (before open)",
-   "tier": 3,
-   "unit": "",
-   "prev": null,
-   "expected": null,
-   "actual": null,
-   "tol": null,
-   "if_higher": {
-    "market": "Solid small-business jobs read",
-    "meter": "0",
-    "tickers": "PAYX"
-   },
-   "if_lower": {
-    "market": "Soft hiring read",
-    "meter": "0 to +1",
-    "tickers": "PAYX"
-   },
-   "in_line": "Estimates not found; read-through for US labor market."
-  },
-  {
-   "date": "2026-12-22",
    "time": "02:00",
    "event": "UK GDP, Q3 2026 (final quarterly national accounts)",
    "tier": 3,
@@ -158,6 +137,50 @@
     "tickers": "GBP, FTSE"
    },
    "in_line": "TradingEconomics expects 0.7% vs 0.5% in Q2; q/q vs y/y basis unverified. Low meter impact."
+  },
+  {
+   "date": "2026-12-22",
+   "time": "02:00",
+   "event": "UK public sector net borrowing, November (cons ~GBP 11bn)",
+   "tier": 3,
+   "unit": "GBP bn",
+   "prev": null,
+   "expected": 11,
+   "actual": null,
+   "tol": 2,
+   "if_higher": {
+    "market": "Wider borrowing: gilt supply worry",
+    "meter": "0 to +1",
+    "tickers": "GBP, gilts"
+   },
+   "if_lower": {
+    "market": "Narrower borrowing",
+    "meter": "0",
+    "tickers": "GBP"
+   },
+   "in_line": "TradingEconomics consensus; time unconfirmed."
+  },
+  {
+   "date": "2026-12-22",
+   "time": "Pre-open",
+   "event": "Paychex (PAYX) FQ2 results (before open)",
+   "tier": 3,
+   "unit": "",
+   "prev": null,
+   "expected": null,
+   "actual": null,
+   "tol": null,
+   "if_higher": {
+    "market": "Solid small-business jobs read",
+    "meter": "0",
+    "tickers": "PAYX"
+   },
+   "if_lower": {
+    "market": "Soft hiring read",
+    "meter": "0 to +1",
+    "tickers": "PAYX"
+   },
+   "in_line": "Estimates not found; read-through for US labor market."
   },
   {
    "date": "2026-12-22",
@@ -271,28 +294,6 @@
   },
   {
    "date": "2026-12-23",
-   "time": "Pre-open",
-   "event": "Bank of Canada December meeting minutes (BoC hiked 25bp in December); Canada monthly GDP same day",
-   "tier": 2,
-   "unit": "",
-   "prev": null,
-   "expected": null,
-   "actual": null,
-   "tol": null,
-   "if_higher": {
-    "market": "Hawkish: CAD up",
-    "meter": "0",
-    "tickers": "CAD, XIU"
-   },
-   "if_lower": {
-    "market": "Dovish: CAD down",
-    "meter": "0",
-    "tickers": "CAD, XIU"
-   },
-   "in_line": "Time not published in sources."
-  },
-  {
-   "date": "2026-12-23",
    "time": "All day",
    "event": "Euro-area and UK flash PMIs, December (eurozone services prior 50.9)",
    "tier": 3,
@@ -312,6 +313,28 @@
     "tickers": "EUR, DAX"
    },
    "in_line": "Times not confirmed in sources."
+  },
+  {
+   "date": "2026-12-23",
+   "time": "Pre-open",
+   "event": "Bank of Canada December meeting minutes (BoC hiked 25bp in December); Canada monthly GDP same day",
+   "tier": 2,
+   "unit": "",
+   "prev": null,
+   "expected": null,
+   "actual": null,
+   "tol": null,
+   "if_higher": {
+    "market": "Hawkish: CAD up",
+    "meter": "0",
+    "tickers": "CAD, XIU"
+   },
+   "if_lower": {
+    "market": "Dovish: CAD down",
+    "meter": "0",
+    "tickers": "CAD, XIU"
+   },
+   "in_line": "Time not published in sources."
   },
   {
    "date": "2026-12-23",
@@ -468,6 +491,28 @@
    "in_line": "Consensus ~190k (prior 181k); thin holiday trading, markets close 1:00 pm ET."
   },
   {
+   "date": "2026-12-24",
+   "time": "19:30",
+   "event": "Japan unemployment rate, November (cons 2.4%)",
+   "tier": 3,
+   "unit": "%",
+   "prev": 2.4,
+   "expected": 2.4,
+   "actual": null,
+   "tol": 0.1,
+   "if_higher": {
+    "market": "Softer labor: BoJ less hawkish",
+    "meter": "0",
+    "tickers": "JPY"
+   },
+   "if_lower": {
+    "market": "Tight labor: BoJ hike support",
+    "meter": "0",
+    "tickers": "JPY"
+   },
+   "in_line": "Release time (ET) approximate, Dec 24 evening / Dec 25 JST."
+  },
+  {
    "date": "2026-12-25",
    "time": "All day",
    "event": "Christmas Day: US markets closed (Dec 24 early close 1:00 pm ET)",
@@ -488,6 +533,28 @@
    },
    "in_line": "No scheduled data.",
    "tol": null
+  },
+  {
+   "date": "2026-12-28",
+   "time": "All day",
+   "event": "UK bank holiday (Boxing Day observed): London markets closed",
+   "tier": 3,
+   "unit": "",
+   "prev": null,
+   "expected": null,
+   "actual": null,
+   "tol": null,
+   "if_higher": {
+    "market": "",
+    "meter": "0",
+    "tickers": ""
+   },
+   "if_lower": {
+    "market": "",
+    "meter": "0",
+    "tickers": ""
+   },
+   "in_line": "Thin European liquidity."
   },
   {
    "date": "2026-12-28",
