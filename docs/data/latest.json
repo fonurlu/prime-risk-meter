@@ -1,7 +1,7 @@
 {
  "fetch_errors": {},
- "updated": "2026-12-22 03:50 ET",
- "updated_iso": "2026-12-22T03:50:57.188965-05:00",
+ "updated": "2026-12-22 03:51 ET",
+ "updated_iso": "2026-12-22T03:51:12.931796-05:00",
  "gauge": 33,
  "zone": "Yellow",
  "contrarian": false,
@@ -282,7 +282,7 @@
    "benign": 5,
    "danger": -15,
    "score": 15.8,
-   "source": "Yahoo HG=F/GC=F 22 Dec 03:40 ET",
+   "source": "Yahoo HG=F/GC=F 22 Dec 03:41 ET",
    "stale": false,
    "why": "Falling = growth scare"
   },
@@ -306,7 +306,7 @@
    "benign": 14,
    "danger": 35,
    "score": 17.0,
-   "source": "Yahoo ^VIX 22 Dec 03:35 ET",
+   "source": "Yahoo ^VIX 22 Dec 03:36 ET",
    "stale": false,
    "why": "Wall Street fear gauge"
   },
@@ -318,7 +318,7 @@
    "benign": 0.85,
    "danger": 1.1,
    "score": 13.2,
-   "source": "Yahoo ^VIX/^VIX3M 22 Dec 03:35 ET",
+   "source": "Yahoo ^VIX/^VIX3M 22 Dec 03:36 ET",
    "stale": false,
    "why": "Above 1 = panic right now"
   },
