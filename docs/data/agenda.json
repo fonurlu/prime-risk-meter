@@ -1,7 +1,7 @@
 {
  "_note": "Agenda for the risk meter page. One row per event. 'expected' = consensus; fill 'actual' when it is released and the page marks which scenario happened. tol = how far from expected still counts as 'in line'. 'tickers' = the names most affected. Page marks an event 'Released - data pending' once its time has passed with no actual, and shows a red STALE banner if this file is older than 36 hours. Refreshed by the scheduled Claude task (weekdays ~07:00, 12:00, 17:00 ET).",
- "updated": "2026-12-22 06:45 ET",
- "auto_checked": "2026-12-22 11:36 ET",
+ "updated": "2026-12-22 11:40 ET",
+ "auto_checked": "2026-12-22 11:40 ET",
  "auto_errors": [],
  "events": [
   {
@@ -621,6 +621,28 @@
     "tickers": "TLT up"
    },
    "in_line": "2y prior 4.700%, 5y prior 4.719%. 7y follows Dec 29; FOMC minutes Dec 30 2:00 pm ET."
+  },
+  {
+   "date": "2026-12-29",
+   "time": "09:00",
+   "event": "S&P CoreLogic Case-Shiller 20-city home prices, October (y/y)",
+   "tier": 3,
+   "unit": "%",
+   "prev": null,
+   "expected": null,
+   "actual": null,
+   "tol": 0.3,
+   "if_higher": {
+    "market": "Firmer housing: slightly hawkish for rates",
+    "meter": "0 to +1",
+    "tickers": "homebuilders, XHB"
+   },
+   "if_lower": {
+    "market": "Softer housing: mild dovish read",
+    "meter": "0 to -1",
+    "tickers": "XHB, TLT"
+   },
+   "in_line": "Low-impact, thin holiday liquidity."
   },
   {
    "date": "2026-12-30",
