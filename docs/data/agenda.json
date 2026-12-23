@@ -1,606 +1,607 @@
 {
- "_note": "Agenda for the risk meter page. One row per event. 'expected' = consensus; fill 'actual' when it is released and the page marks which scenario happened. tol = how far from expected still counts as 'in line'. 'tickers' = the names most affected. Page marks an event 'Released - data pending' once its time has passed with no actual, and shows a red STALE banner if this file is older than 36 hours. Refreshed by the scheduled Claude task (weekdays ~07:00, 12:00, 17:00 ET).",
- "updated": "2026-12-23 11:40 ET",
- "auto_checked": "2026-12-23 16:20 ET",
- "auto_errors": [],
- "events": [
-  {
-   "date": "2026-12-22",
-   "time": "Overnight",
-   "event": "RBA, BoJ (Oct) and Riksbank minutes",
-   "tier": 3,
-   "unit": "",
-   "prev": null,
-   "expected": null,
-   "actual": null,
-   "tol": null,
-   "if_higher": {
-    "market": "Hawkish minutes",
-    "meter": "0",
-    "tickers": "AUD, JPY"
-   },
-   "if_lower": {
-    "market": "Dovish minutes",
-    "meter": "0",
-    "tickers": "AUD, JPY"
-   },
-   "in_line": "RBA held at 4.85% in December."
-  },
-  {
-   "date": "2026-12-22",
-   "time": "Pre-open",
-   "event": "Paychex (PAYX) FQ2 results (before open)",
-   "tier": 3,
-   "unit": "",
-   "prev": null,
-   "expected": null,
-   "actual": null,
-   "tol": null,
-   "if_higher": {
-    "market": "Solid small-business jobs read",
-    "meter": "0",
-    "tickers": "PAYX"
-   },
-   "if_lower": {
-    "market": "Soft hiring read",
-    "meter": "0 to +1",
-    "tickers": "PAYX"
-   },
-   "in_line": "Estimates not found; read-through for US labor market."
-  },
-  {
-   "date": "2026-12-22",
-   "time": "02:00",
-   "event": "UK GDP, Q3 2026 (final quarterly national accounts)",
-   "tier": 3,
-   "unit": "% (basis per TradingEconomics)",
-   "prev": 0.5,
-   "expected": 0.7,
-   "actual": null,
-   "tol": 0.2,
-   "if_higher": {
-    "market": "Firmer UK growth: BoE hawkish lean",
-    "meter": "0",
-    "tickers": "GBP"
-   },
-   "if_lower": {
-    "market": "Weaker UK growth",
-    "meter": "0 to +1",
-    "tickers": "GBP, FTSE"
-   },
-   "in_line": "TradingEconomics expects 0.7% vs 0.5% in Q2; q/q vs y/y basis unverified. Low meter impact."
-  },
-  {
-   "date": "2026-12-22",
-   "time": "02:00",
-   "event": "UK public sector net borrowing, November (cons ~GBP 11bn)",
-   "tier": 3,
-   "unit": "GBP bn",
-   "prev": null,
-   "expected": 11,
-   "actual": null,
-   "tol": 2,
-   "if_higher": {
-    "market": "Wider borrowing: gilt supply worry",
-    "meter": "0 to +1",
-    "tickers": "GBP, gilts"
-   },
-   "if_lower": {
-    "market": "Narrower borrowing",
-    "meter": "0",
-    "tickers": "GBP"
-   },
-   "in_line": "TradingEconomics consensus; time unconfirmed."
-  },
-  {
-   "date": "2026-12-22",
-   "time": "08:30",
-   "event": "No major data; ADP weekly pulse, Chicago Fed activity index (Dec 21), T-bill auctions",
-   "tier": 3,
-   "unit": "",
-   "prev": null,
-   "expected": null,
-   "actual": null,
-   "tol": null,
-   "if_higher": {
-    "market": "",
-    "meter": "0",
-    "tickers": ""
-   },
-   "if_lower": {
-    "market": "",
-    "meter": "0",
-    "tickers": ""
-   },
-   "in_line": "Light calendar; Q3 GDP final, Nov core PCE (cons +0.2% m/m, prior +0.3%) and durable goods follow Wed Dec 23. ADP weekly 4-wk avg +4.75K vs +1.25K prior (Newsquawk)."
-  },
-  {
-   "date": "2026-12-22",
-   "time": "10:00",
-   "event": "US Conference Board consumer confidence, December",
-   "tier": 2,
-   "unit": "index",
-   "prev": 102.4,
-   "expected": 101.6,
-   "actual": 92.2,
-   "tol": 3,
-   "if_higher": {
-    "market": "Firmer consumer: hawkish Fed repricing",
-    "meter": "0 to +1",
-    "tickers": "XLY, UUP up; TLT down"
-   },
-   "if_lower": {
-    "market": "Weaker confidence: growth worry",
-    "meter": "0 to +1 (sentiment)",
-    "tickers": "XLY, IWM down"
-   },
-   "in_line": "Prior 103.3. 20-yr note auction ($16bn) at 13:00 ET (tails push yields up); Richmond Fed manufacturing also 10:00. RESULT: 92.2 vs 102.4 revised (prior 103.3 unrevised); Expectations index 73.8 (<80 recession signal), jobs plentiful 26.3%, 12m inflation exp 5.4%. Well below scenario: growth worry.",
-   "actual_src": "Conference Board via stockanalysis.com"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "10:00",
-   "event": "Richmond Fed manufacturing index, December",
-   "tier": 3,
-   "unit": "index",
-   "prev": 3,
-   "expected": 4,
-   "actual": 4,
-   "tol": 4,
-   "if_higher": {
-    "market": "Firmer factory activity",
-    "meter": "0",
-    "tickers": "XLI"
-   },
-   "if_lower": {
-    "market": "Weak factory activity",
-    "meter": "0",
-    "tickers": "XLI"
-   },
-   "in_line": "Dec 4 vs exp 4 (prior 3); shipments 7, services revenues -8.",
-   "actual_src": "Newsquawk"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "13:00",
-   "event": "US 20-year note auction ($16bn); Treasury 10y-20y buyback",
-   "tier": 2,
-   "unit": "",
-   "prev": null,
-   "expected": null,
-   "actual": null,
-   "tol": null,
-   "if_higher": {
-    "market": "Strong demand: yields ease",
-    "meter": "0 to -1",
-    "tickers": "TLT"
-   },
-   "if_lower": {
-    "market": "Tail: yields up",
-    "meter": "0 to +1",
-    "tickers": "TLT, QQQ"
-   },
-   "in_line": "Long-end supply test in thin holiday liquidity."
-  },
-  {
-   "date": "2026-12-22",
-   "time": "After close",
-   "event": "KB Home (KBH) FQ4 results (after close)",
-   "tier": 3,
-   "unit": "",
-   "prev": null,
-   "expected": null,
-   "actual": null,
-   "tol": null,
-   "if_higher": {
-    "market": "Better orders/margins: homebuilders up",
-    "meter": "0",
-    "tickers": "KBH, ITB, DHI"
-   },
-   "if_lower": {
-    "market": "Weak orders: homebuilders down",
-    "meter": "0 to +1",
-    "tickers": "KBH, ITB, DHI"
-   },
-   "in_line": "Estimates not found. See result_note.",
-   "result": "Miss; shares about -3% to -4% after hours",
-   "result_note": "FQ4 EPS $1.07 vs $1.55 yr ago; revenue $1.54bn (-9%); net orders 1,827 (-24%); cancellation rate 25% vs 18%; housing gross margin 14.1% vs 17.0%. Q1 guide: deliveries 2,000-2,100, housing revenue $900-950m, margin 11.2-12.8% ex charges; 2027 outlook deferred. Weak orders and margins: homebuilders (ITB, DHI) soft."
-  },
-  {
-   "date": "2026-12-23",
-   "time": "08:30",
-   "event": "US core PCE price index, November (m/m)",
-   "tier": 1,
-   "unit": "% m/m",
-   "prev": 0.3,
-   "expected": 0.2,
-   "actual": 0.2,
-   "tol": 0.1,
-   "if_higher": {
-    "market": "Hotter Fed-preferred gauge: Jan hike pricing firms, yields up",
-    "meter": "+1 to +2",
-    "tickers": "TLT down, USD up, QQQ down"
-   },
-   "if_lower": {
-    "market": "Cooler: relief for rate-sensitive growth",
-    "meter": "-1",
-    "tickers": "TLT, QQQ up"
-   },
-   "in_line": "Consensus +0.2% m/m (prior +0.3%); Oxford sees core y/y 3.3%, headline +0.1% m/m (TE: flat). Last big print before holiday; thin liquidity amplifies moves. RELEASED: core +0.2% m/m (in line, prior +0.3%); headline PCE +0.1% m/m, 3.8% y/y vs 3.7% cons (prior 3.9%). Verdict: in line, no meter change."
-  },
-  {
-   "date": "2026-12-23",
-   "time": "08:30",
-   "event": "US Q3 GDP (final) and November personal income/spending, durable goods",
-   "tier": 2,
-   "unit": "% q/q",
-   "prev": 4.3,
-   "expected": 4.3,
-   "actual": 4.3,
-   "tol": 0.3,
-   "if_higher": {
-    "market": "Stronger growth: supports hawkish Fed, yields up",
-    "meter": "0 to +1",
-    "tickers": "TLT down, XLI up"
-   },
-   "if_lower": {
-    "market": "Weaker growth: growth-scare",
-    "meter": "+1 (sentiment)",
-    "tickers": "XLY, IWM down"
-   },
-   "in_line": "Q3 GDP final consensus 4.3% annualised (prior 4.3%); consumption cons 4.0%; durable goods cons -0.5% m/m (prior +0.2%); personal income cons +0.3% (prior +0.7%). All 08:30 ET. RELEASED: Q3 GDP 4.3% (in line); GDP price index 2.0% (cons 1.9%); personal income +0.3% (in line), spending +0.4% (cons +0.3%); durable goods -1.6% m/m vs -0.6% cons (ex-transport -0.2% vs +0.5%): soft capex signal."
-  },
-  {
-   "date": "2026-12-23",
-   "time": "08:30",
-   "event": "Canada monthly GDP, October (m/m)",
-   "tier": 3,
-   "unit": "% m/m",
-   "prev": -0.3,
-   "expected": 0.2,
-   "actual": 0.2,
-   "tol": 0.2,
-   "if_higher": {
-    "market": "Firmer Canadian growth: BoC stays on hold, CAD up",
-    "meter": "0",
-    "tickers": "CAD up, XIU up"
-   },
-   "if_lower": {
-    "market": "Another contraction: BoC easing bias, CAD down",
-    "meter": "0 to +1",
-    "tickers": "CAD, XIU down"
-   },
-   "in_line": "Oct GDP +0.2% m/m, in line with consensus +0.2% after -0.3% prior: partial rebound."
-  },
-  {
-   "date": "2026-12-23",
-   "time": "08:30",
-   "event": "US initial jobless claims (week ending Dec 13; released early for holiday week)",
-   "tier": 1,
-   "unit": "k",
-   "prev": 181,
-   "expected": 190,
-   "actual": 181,
-   "tol": 8,
-   "if_higher": {
-    "market": "Higher claims: cooler labor",
-    "meter": "0 to -1",
-    "tickers": "TLT up"
-   },
-   "if_lower": {
-    "market": "Low claims: hawkish",
-    "meter": "0 to +1",
-    "tickers": "TLT down"
-   },
-   "in_line": "RELEASED Dec 23 08:30 ET (moved up from Dec 24): 181k vs 190k cons, unchanged from prior; labor market still tight."
-  },
-  {
-   "date": "2026-12-23",
-   "time": "10:00",
-   "event": "US new home sales, November",
-   "tier": 3,
-   "unit": "mln",
-   "prev": 0.701,
-   "expected": 0.655,
-   "actual": 0.562,
-   "tol": 0.04,
-   "if_higher": {
-    "market": "Firm housing demand",
-    "meter": "0",
-    "tickers": "ITB, DHI up"
-   },
-   "if_lower": {
-    "market": "Weak housing demand",
-    "meter": "0 to +1",
-    "tickers": "ITB, DHI down"
-   },
-   "in_line": "Prior 0.701m (+14.2% m/m); consensus about 0.655m (about -6% m/m). RELEASED: 0.562m vs 0.655m cons (prior revised 0.632m; -11.1% m/m): big miss, weak housing."
-  },
-  {
-   "date": "2026-12-23",
-   "time": "13:30",
-   "event": "Bank of Canada summary of deliberations (Dec 7 meeting; BoC hiked 25bp)",
-   "tier": 2,
-   "unit": "",
-   "prev": null,
-   "expected": null,
-   "actual": null,
-   "tol": null,
-   "if_higher": {
-    "market": "Hawkish: CAD up",
-    "meter": "0",
-    "tickers": "CAD, XIU"
-   },
-   "if_lower": {
-    "market": "Dovish: CAD down",
-    "meter": "0",
-    "tickers": "CAD, XIU"
-   },
-   "in_line": "13:30 ET per TD Economics. Canada monthly GDP (Oct) at 08:30 same day, prior -0.3%."
-  },
-  {
-   "date": "2026-12-24",
-   "time": "All day",
-   "event": "US markets close early (1:00 pm ET); Christmas Day closure Dec 25",
-   "tier": 3,
-   "unit": "",
-   "prev": null,
-   "expected": null,
-   "actual": null,
-   "tol": 0,
-   "if_higher": {
-    "market": "Thin holiday liquidity",
-    "meter": "0",
-    "tickers": "broad"
-   },
-   "if_lower": {
-    "market": "Thin holiday liquidity",
-    "meter": "0",
-    "tickers": "broad"
-   },
-   "in_line": "Low-volume session; gaps possible."
-  },
-  {
-   "date": "2026-12-24",
-   "time": "18:30",
-   "event": "Japan Tokyo CPI, December (headline cons 3.1% vs 2.8%); BoJ Ueda speaks",
-   "tier": 2,
-   "unit": "% y/y core",
-   "prev": 2.8,
-   "expected": 3.1,
-   "actual": null,
-   "tol": 0.1,
-   "if_higher": {
-    "market": "Hotter: further BoJ hikes priced, JPY up",
-    "meter": "0 to +1",
-    "tickers": "USDJPY down, JGB yields up"
-   },
-   "if_lower": {
-    "market": "Cooler: BoJ pause",
-    "meter": "0",
-    "tickers": "USDJPY up"
-   },
-   "in_line": "Prior core 2.9%, headline 2.8%."
-  },
-  {
-   "date": "2026-12-24",
-   "time": "18:30",
-   "event": "Japan unemployment rate, November (cons 2.4%)",
-   "tier": 3,
-   "unit": "%",
-   "prev": 2.4,
-   "expected": 2.4,
-   "actual": null,
-   "tol": 0.1,
-   "if_higher": {
-    "market": "Softer labor: BoJ less hawkish",
-    "meter": "0",
-    "tickers": "JPY"
-   },
-   "if_lower": {
-    "market": "Tight labor: BoJ hike support",
-    "meter": "0",
-    "tickers": "JPY"
-   },
-   "in_line": "18:30 ET Dec 24 (08:30 JST Dec 25), per TD Economics."
-  },
-  {
-   "date": "2026-12-25",
-   "time": "All day",
-   "event": "Christmas Day: US markets closed (Dec 24 early close 1:00 pm ET)",
-   "tier": 3,
-   "unit": "",
-   "prev": null,
-   "expected": null,
-   "actual": null,
-   "if_higher": {
-    "market": "Thin holiday liquidity",
-    "meter": "0",
-    "tickers": []
-   },
-   "if_lower": {
-    "market": "Thin holiday liquidity",
-    "meter": "0",
-    "tickers": []
-   },
-   "in_line": "No scheduled data.",
-   "tol": null
-  },
-  {
-   "date": "2026-12-28",
-   "time": "All day",
-   "event": "UK bank holiday (Boxing Day observed): London markets closed",
-   "tier": 3,
-   "unit": "",
-   "prev": null,
-   "expected": null,
-   "actual": null,
-   "tol": null,
-   "if_higher": {
-    "market": "",
-    "meter": "0",
-    "tickers": ""
-   },
-   "if_lower": {
-    "market": "",
-    "meter": "0",
-    "tickers": ""
-   },
-   "in_line": "Thin European liquidity."
-  },
-  {
-   "date": "2026-12-28",
-   "time": "08:30",
-   "event": "US advance goods trade balance, November",
-   "tier": 3,
-   "unit": "$bn",
-   "prev": -149.5,
-   "expected": -146.4,
-   "actual": null,
-   "tol": null,
-   "if_higher": {
-    "market": "Wider deficit: GDP drag",
-    "meter": "0",
-    "tickers": "UUP"
-   },
-   "if_lower": {
-    "market": "Narrower deficit",
-    "meter": "0",
-    "tickers": "UUP"
-   },
-   "in_line": "Consensus -$146.4bn (prior -$149.5bn)."
-  },
-  {
-   "date": "2026-12-28",
-   "time": "10:30",
-   "event": "Dallas Fed manufacturing index, December",
-   "tier": 3,
-   "unit": "index",
-   "prev": 6.8,
-   "expected": null,
-   "actual": null,
-   "tol": null,
-   "if_higher": {
-    "market": "Firmer Texas factory activity",
-    "meter": "0",
-    "tickers": "XLI"
-   },
-   "if_lower": {
-    "market": "Softer factory activity",
-    "meter": "0",
-    "tickers": "XLI"
-   },
-   "in_line": "Prior 6.8; no consensus found. Holiday-thin session."
-  },
-  {
-   "date": "2026-12-28",
-   "time": "13:00",
-   "event": "US 2-year ($69bn) and 5-year note auctions",
-   "tier": 3,
-   "unit": "%",
-   "prev": 4.7,
-   "expected": null,
-   "actual": null,
-   "tol": null,
-   "if_higher": {
-    "market": "Tail: yields up, weak demand",
-    "meter": "0 to +1",
-    "tickers": "TLT down, QQQ down"
-   },
-   "if_lower": {
-    "market": "Strong demand: yields ease",
-    "meter": "0",
-    "tickers": "TLT up"
-   },
-   "in_line": "2y prior 4.700%, 5y prior 4.719%. 7y follows Dec 29; FOMC minutes Dec 30 2:00 pm ET."
-  },
-  {
-   "date": "2026-12-29",
-   "time": "09:00",
-   "event": "S&P CoreLogic Case-Shiller 20-city home prices, October (y/y)",
-   "tier": 3,
-   "unit": "%",
-   "prev": 2.6,
-   "expected": 2.4,
-   "actual": null,
-   "tol": 0.3,
-   "if_higher": {
-    "market": "Firmer housing: slightly hawkish for rates",
-    "meter": "0 to +1",
-    "tickers": "homebuilders, XHB"
-   },
-   "if_lower": {
-    "market": "Softer housing: mild dovish read",
-    "meter": "0 to -1",
-    "tickers": "XHB, TLT"
-   },
-   "in_line": "Oct y/y cons 2.4% (prior 2.6%); m/m cons +0.1%. Low-impact, thin holiday liquidity."
-  },
-  {
-   "date": "2026-12-30",
-   "time": "09:45",
-   "event": "US Chicago PMI, December",
-   "tier": 3,
-   "unit": "index",
-   "prev": 57.4,
-   "expected": 56.5,
-   "actual": null,
-   "tol": 2,
-   "if_higher": {
-    "market": "Firmer Midwest factory activity",
-    "meter": "0",
-    "tickers": "XLI"
-   },
-   "if_lower": {
-    "market": "Softer factory activity",
-    "meter": "0",
-    "tickers": "XLI"
-   },
-   "in_line": "Consensus 56.5 (prior 57.4). Holiday-thin session."
-  },
-  {
-   "date": "2026-12-30",
-   "time": "14:00",
-   "event": "FOMC minutes, December 8-9 meeting",
-   "tier": 2,
-   "unit": "text",
-   "prev": null,
-   "expected": null,
-   "actual": null,
-   "tol": null,
-   "if_higher": {
-    "market": "Hawkish tone: fewer cuts priced",
-    "meter": "+1",
-    "tickers": "TLT, QQQ down; UUP up"
-   },
-   "if_lower": {
-    "market": "Dovish tone: easing bias",
-    "meter": "-1",
-    "tickers": "TLT, QQQ up"
-   },
-   "in_line": "Minutes of the Dec meeting; thin holiday liquidity can amplify the reaction. Time per usual 2:00 pm ET schedule (Newsquawk lists minutes for Wed Dec 30)."
-  },
-  {
-   "date": "2026-12-31",
-   "time": "08:30",
-   "event": "US initial jobless claims (week ending Dec 20)",
-   "tier": 2,
-   "unit": "k",
-   "prev": 181,
-   "expected": null,
-   "actual": null,
-   "tol": 8,
-   "if_higher": {
-    "market": "Higher claims: cooler labor",
-    "meter": "0 to -1",
-    "tickers": "TLT up"
-   },
-   "if_lower": {
-    "market": "Low claims: hawkish",
-    "meter": "0 to +1",
-    "tickers": "TLT down"
-   },
-   "in_line": "Prior 181k; no consensus yet. Year-end thin liquidity."
-  }
- ]
+  "_note": "Agenda for the risk meter page. One row per event. 'expected' = consensus; fill 'actual' when it is released and the page marks which scenario happened. tol = how far from expected still counts as 'in line'. 'tickers' = the names most affected. Page marks an event 'Released - data pending' once its time has passed with no actual, and shows a red STALE banner if this file is older than 36 hours. Refreshed by the scheduled Claude task (weekdays ~07:00, 12:00, 17:00 ET).",
+  "updated": "2026-12-23 16:35 ET",
+  "auto_checked": "2026-12-23 16:35 ET",
+  "auto_errors": [],
+  "events": [
+    {
+      "date": "2026-12-22",
+      "time": "Overnight",
+      "event": "RBA, BoJ (Oct) and Riksbank minutes",
+      "tier": 3,
+      "unit": "",
+      "prev": null,
+      "expected": null,
+      "actual": null,
+      "tol": null,
+      "if_higher": {
+        "market": "Hawkish minutes",
+        "meter": "0",
+        "tickers": "AUD, JPY"
+      },
+      "if_lower": {
+        "market": "Dovish minutes",
+        "meter": "0",
+        "tickers": "AUD, JPY"
+      },
+      "in_line": "RBA held at 4.85% in December."
+    },
+    {
+      "date": "2026-12-22",
+      "time": "Pre-open",
+      "event": "Paychex (PAYX) FQ2 results (before open)",
+      "tier": 3,
+      "unit": "",
+      "prev": null,
+      "expected": null,
+      "actual": null,
+      "tol": null,
+      "if_higher": {
+        "market": "Solid small-business jobs read",
+        "meter": "0",
+        "tickers": "PAYX"
+      },
+      "if_lower": {
+        "market": "Soft hiring read",
+        "meter": "0 to +1",
+        "tickers": "PAYX"
+      },
+      "in_line": "Estimates not found; read-through for US labor market."
+    },
+    {
+      "date": "2026-12-22",
+      "time": "02:00",
+      "event": "UK GDP, Q3 2026 (final quarterly national accounts)",
+      "tier": 3,
+      "unit": "% (basis per TradingEconomics)",
+      "prev": 0.5,
+      "expected": 0.7,
+      "actual": null,
+      "tol": 0.2,
+      "if_higher": {
+        "market": "Firmer UK growth: BoE hawkish lean",
+        "meter": "0",
+        "tickers": "GBP"
+      },
+      "if_lower": {
+        "market": "Weaker UK growth",
+        "meter": "0 to +1",
+        "tickers": "GBP, FTSE"
+      },
+      "in_line": "TradingEconomics expects 0.7% vs 0.5% in Q2; q/q vs y/y basis unverified. Low meter impact."
+    },
+    {
+      "date": "2026-12-22",
+      "time": "02:00",
+      "event": "UK public sector net borrowing, November (cons ~GBP 11bn)",
+      "tier": 3,
+      "unit": "GBP bn",
+      "prev": null,
+      "expected": 11,
+      "actual": 8.7,
+      "tol": 2,
+      "if_higher": {
+        "market": "Wider borrowing: gilt supply worry",
+        "meter": "0 to +1",
+        "tickers": "GBP, gilts"
+      },
+      "if_lower": {
+        "market": "Narrower borrowing",
+        "meter": "0",
+        "tickers": "GBP"
+      },
+      "in_line": "TradingEconomics consensus; time unconfirmed.",
+      "actual_src": "TradingEconomics: GBP 8.7bn vs 10.9bn expected (yr ago 9.8bn)"
+    },
+    {
+      "date": "2026-12-22",
+      "time": "08:30",
+      "event": "No major data; ADP weekly pulse, Chicago Fed activity index (Dec 21), T-bill auctions",
+      "tier": 3,
+      "unit": "",
+      "prev": null,
+      "expected": null,
+      "actual": null,
+      "tol": null,
+      "if_higher": {
+        "market": "",
+        "meter": "0",
+        "tickers": ""
+      },
+      "if_lower": {
+        "market": "",
+        "meter": "0",
+        "tickers": ""
+      },
+      "in_line": "Light calendar; Q3 GDP final, Nov core PCE (cons +0.2% m/m, prior +0.3%) and durable goods follow Wed Dec 23. ADP weekly 4-wk avg +4.75K vs +1.25K prior (Newsquawk)."
+    },
+    {
+      "date": "2026-12-22",
+      "time": "10:00",
+      "event": "US Conference Board consumer confidence, December",
+      "tier": 2,
+      "unit": "index",
+      "prev": 102.4,
+      "expected": 101.6,
+      "actual": 92.2,
+      "tol": 3,
+      "if_higher": {
+        "market": "Firmer consumer: hawkish Fed repricing",
+        "meter": "0 to +1",
+        "tickers": "XLY, UUP up; TLT down"
+      },
+      "if_lower": {
+        "market": "Weaker confidence: growth worry",
+        "meter": "0 to +1 (sentiment)",
+        "tickers": "XLY, IWM down"
+      },
+      "in_line": "Prior 103.3. 20-yr note auction ($16bn) at 13:00 ET (tails push yields up); Richmond Fed manufacturing also 10:00. RESULT: 92.2 vs 102.4 revised (prior 103.3 unrevised); Expectations index 73.8 (<80 recession signal), jobs plentiful 26.3%, 12m inflation exp 5.4%. Well below scenario: growth worry.",
+      "actual_src": "Conference Board via stockanalysis.com"
+    },
+    {
+      "date": "2026-12-22",
+      "time": "10:00",
+      "event": "Richmond Fed manufacturing index, December",
+      "tier": 3,
+      "unit": "index",
+      "prev": 3,
+      "expected": 4,
+      "actual": 4,
+      "tol": 4,
+      "if_higher": {
+        "market": "Firmer factory activity",
+        "meter": "0",
+        "tickers": "XLI"
+      },
+      "if_lower": {
+        "market": "Weak factory activity",
+        "meter": "0",
+        "tickers": "XLI"
+      },
+      "in_line": "Dec 4 vs exp 4 (prior 3); shipments 7, services revenues -8.",
+      "actual_src": "Newsquawk"
+    },
+    {
+      "date": "2026-12-22",
+      "time": "13:00",
+      "event": "US 20-year note auction ($16bn); Treasury 10y-20y buyback",
+      "tier": 2,
+      "unit": "",
+      "prev": null,
+      "expected": null,
+      "actual": null,
+      "tol": null,
+      "if_higher": {
+        "market": "Strong demand: yields ease",
+        "meter": "0 to -1",
+        "tickers": "TLT"
+      },
+      "if_lower": {
+        "market": "Tail: yields up",
+        "meter": "0 to +1",
+        "tickers": "TLT, QQQ"
+      },
+      "in_line": "Long-end supply test in thin holiday liquidity."
+    },
+    {
+      "date": "2026-12-22",
+      "time": "After close",
+      "event": "KB Home (KBH) FQ4 results (after close)",
+      "tier": 3,
+      "unit": "",
+      "prev": null,
+      "expected": null,
+      "actual": null,
+      "tol": null,
+      "if_higher": {
+        "market": "Better orders/margins: homebuilders up",
+        "meter": "0",
+        "tickers": "KBH, ITB, DHI"
+      },
+      "if_lower": {
+        "market": "Weak orders: homebuilders down",
+        "meter": "0 to +1",
+        "tickers": "KBH, ITB, DHI"
+      },
+      "in_line": "Estimates not found. See result_note.",
+      "result": "Miss; shares about -3% to -4% after hours",
+      "result_note": "FQ4 EPS $1.07 vs $1.55 yr ago; revenue $1.54bn (-9%); net orders 1,827 (-24%); cancellation rate 25% vs 18%; housing gross margin 14.1% vs 17.0%. Q1 guide: deliveries 2,000-2,100, housing revenue $900-950m, margin 11.2-12.8% ex charges; 2027 outlook deferred. Weak orders and margins: homebuilders (ITB, DHI) soft."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "08:30",
+      "event": "US core PCE price index, November (m/m)",
+      "tier": 1,
+      "unit": "% m/m",
+      "prev": 0.3,
+      "expected": 0.2,
+      "actual": 0.2,
+      "tol": 0.1,
+      "if_higher": {
+        "market": "Hotter Fed-preferred gauge: Jan hike pricing firms, yields up",
+        "meter": "+1 to +2",
+        "tickers": "TLT down, USD up, QQQ down"
+      },
+      "if_lower": {
+        "market": "Cooler: relief for rate-sensitive growth",
+        "meter": "-1",
+        "tickers": "TLT, QQQ up"
+      },
+      "in_line": "Consensus +0.2% m/m (prior +0.3%); Oxford sees core y/y 3.3%, headline +0.1% m/m (TE: flat). Last big print before holiday; thin liquidity amplifies moves. RELEASED: core +0.2% m/m (in line, prior +0.3%); headline PCE +0.1% m/m, 3.8% y/y vs 3.7% cons (prior 3.9%). Verdict: in line, no meter change."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "08:30",
+      "event": "US Q3 GDP (final) and November personal income/spending, durable goods",
+      "tier": 2,
+      "unit": "% q/q",
+      "prev": 4.3,
+      "expected": 4.3,
+      "actual": 4.3,
+      "tol": 0.3,
+      "if_higher": {
+        "market": "Stronger growth: supports hawkish Fed, yields up",
+        "meter": "0 to +1",
+        "tickers": "TLT down, XLI up"
+      },
+      "if_lower": {
+        "market": "Weaker growth: growth-scare",
+        "meter": "+1 (sentiment)",
+        "tickers": "XLY, IWM down"
+      },
+      "in_line": "Q3 GDP final consensus 4.3% annualised (prior 4.3%); consumption cons 4.0%; durable goods cons -0.5% m/m (prior +0.2%); personal income cons +0.3% (prior +0.7%). All 08:30 ET. RELEASED: Q3 GDP 4.3% (in line); GDP price index 2.0% (cons 1.9%); personal income +0.3% (in line), spending +0.4% (cons +0.3%); durable goods -1.6% m/m vs -0.6% cons (ex-transport -0.2% vs +0.5%): soft capex signal."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "08:30",
+      "event": "Canada monthly GDP, October (m/m)",
+      "tier": 3,
+      "unit": "% m/m",
+      "prev": -0.3,
+      "expected": 0.2,
+      "actual": 0.2,
+      "tol": 0.2,
+      "if_higher": {
+        "market": "Firmer Canadian growth: BoC stays on hold, CAD up",
+        "meter": "0",
+        "tickers": "CAD up, XIU up"
+      },
+      "if_lower": {
+        "market": "Another contraction: BoC easing bias, CAD down",
+        "meter": "0 to +1",
+        "tickers": "CAD, XIU down"
+      },
+      "in_line": "Oct GDP +0.2% m/m, in line with consensus +0.2% after -0.3% prior: partial rebound."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "08:30",
+      "event": "US initial jobless claims (week ending Dec 13; released early for holiday week)",
+      "tier": 1,
+      "unit": "k",
+      "prev": 181,
+      "expected": 190,
+      "actual": 181,
+      "tol": 8,
+      "if_higher": {
+        "market": "Higher claims: cooler labor",
+        "meter": "0 to -1",
+        "tickers": "TLT up"
+      },
+      "if_lower": {
+        "market": "Low claims: hawkish",
+        "meter": "0 to +1",
+        "tickers": "TLT down"
+      },
+      "in_line": "RELEASED Dec 23 08:30 ET (moved up from Dec 24): 181k vs 190k cons, unchanged from prior; labor market still tight."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "10:00",
+      "event": "US new home sales, November",
+      "tier": 3,
+      "unit": "mln",
+      "prev": 0.701,
+      "expected": 0.655,
+      "actual": 0.562,
+      "tol": 0.04,
+      "if_higher": {
+        "market": "Firm housing demand",
+        "meter": "0",
+        "tickers": "ITB, DHI up"
+      },
+      "if_lower": {
+        "market": "Weak housing demand",
+        "meter": "0 to +1",
+        "tickers": "ITB, DHI down"
+      },
+      "in_line": "Prior 0.701m (+14.2% m/m); consensus about 0.655m (about -6% m/m). RELEASED: 0.562m vs 0.655m cons (prior revised 0.632m; -11.1% m/m): big miss, weak housing."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "13:30",
+      "event": "Bank of Canada summary of deliberations (Dec 7 meeting; BoC hiked 25bp)",
+      "tier": 2,
+      "unit": "",
+      "prev": null,
+      "expected": null,
+      "actual": null,
+      "tol": null,
+      "if_higher": {
+        "market": "Hawkish: CAD up",
+        "meter": "0",
+        "tickers": "CAD, XIU"
+      },
+      "if_lower": {
+        "market": "Dovish: CAD down",
+        "meter": "0",
+        "tickers": "CAD, XIU"
+      },
+      "in_line": "13:30 ET per TD Economics. Canada monthly GDP (Oct) at 08:30 same day, prior -0.3%."
+    },
+    {
+      "date": "2026-12-24",
+      "time": "All day",
+      "event": "US markets close early (1:00 pm ET); Christmas Day closure Dec 25",
+      "tier": 3,
+      "unit": "",
+      "prev": null,
+      "expected": null,
+      "actual": null,
+      "tol": 0,
+      "if_higher": {
+        "market": "Thin holiday liquidity",
+        "meter": "0",
+        "tickers": "broad"
+      },
+      "if_lower": {
+        "market": "Thin holiday liquidity",
+        "meter": "0",
+        "tickers": "broad"
+      },
+      "in_line": "Low-volume session; gaps possible."
+    },
+    {
+      "date": "2026-12-24",
+      "time": "18:30",
+      "event": "Japan Tokyo CPI, December (headline cons 3.1% vs 2.8%); BoJ Ueda speaks",
+      "tier": 2,
+      "unit": "% y/y core",
+      "prev": 2.8,
+      "expected": 3.1,
+      "actual": null,
+      "tol": 0.1,
+      "if_higher": {
+        "market": "Hotter: further BoJ hikes priced, JPY up",
+        "meter": "0 to +1",
+        "tickers": "USDJPY down, JGB yields up"
+      },
+      "if_lower": {
+        "market": "Cooler: BoJ pause",
+        "meter": "0",
+        "tickers": "USDJPY up"
+      },
+      "in_line": "Prior core 2.9%, headline 2.8%."
+    },
+    {
+      "date": "2026-12-24",
+      "time": "18:30",
+      "event": "Japan unemployment rate, November (cons 2.4%)",
+      "tier": 3,
+      "unit": "%",
+      "prev": 2.4,
+      "expected": 2.4,
+      "actual": null,
+      "tol": 0.1,
+      "if_higher": {
+        "market": "Softer labor: BoJ less hawkish",
+        "meter": "0",
+        "tickers": "JPY"
+      },
+      "if_lower": {
+        "market": "Tight labor: BoJ hike support",
+        "meter": "0",
+        "tickers": "JPY"
+      },
+      "in_line": "18:30 ET Dec 24 (08:30 JST Dec 25), per TD Economics."
+    },
+    {
+      "date": "2026-12-25",
+      "time": "All day",
+      "event": "Christmas Day: US markets closed (Dec 24 early close 1:00 pm ET)",
+      "tier": 3,
+      "unit": "",
+      "prev": null,
+      "expected": null,
+      "actual": null,
+      "if_higher": {
+        "market": "Thin holiday liquidity",
+        "meter": "0",
+        "tickers": []
+      },
+      "if_lower": {
+        "market": "Thin holiday liquidity",
+        "meter": "0",
+        "tickers": []
+      },
+      "in_line": "No scheduled data.",
+      "tol": null
+    },
+    {
+      "date": "2026-12-28",
+      "time": "All day",
+      "event": "UK bank holiday (Boxing Day observed): London markets closed",
+      "tier": 3,
+      "unit": "",
+      "prev": null,
+      "expected": null,
+      "actual": null,
+      "tol": null,
+      "if_higher": {
+        "market": "",
+        "meter": "0",
+        "tickers": ""
+      },
+      "if_lower": {
+        "market": "",
+        "meter": "0",
+        "tickers": ""
+      },
+      "in_line": "Thin European liquidity."
+    },
+    {
+      "date": "2026-12-28",
+      "time": "08:30",
+      "event": "US advance goods trade balance, November",
+      "tier": 3,
+      "unit": "$bn",
+      "prev": -149.5,
+      "expected": -146.4,
+      "actual": null,
+      "tol": null,
+      "if_higher": {
+        "market": "Wider deficit: GDP drag",
+        "meter": "0",
+        "tickers": "UUP"
+      },
+      "if_lower": {
+        "market": "Narrower deficit",
+        "meter": "0",
+        "tickers": "UUP"
+      },
+      "in_line": "Consensus -$146.4bn (prior -$149.5bn)."
+    },
+    {
+      "date": "2026-12-28",
+      "time": "10:30",
+      "event": "Dallas Fed manufacturing index, December",
+      "tier": 3,
+      "unit": "index",
+      "prev": 6.8,
+      "expected": null,
+      "actual": null,
+      "tol": null,
+      "if_higher": {
+        "market": "Firmer Texas factory activity",
+        "meter": "0",
+        "tickers": "XLI"
+      },
+      "if_lower": {
+        "market": "Softer factory activity",
+        "meter": "0",
+        "tickers": "XLI"
+      },
+      "in_line": "Prior 6.8; no consensus found. Holiday-thin session."
+    },
+    {
+      "date": "2026-12-28",
+      "time": "13:00",
+      "event": "US 2-year ($69bn) and 5-year note auctions",
+      "tier": 3,
+      "unit": "%",
+      "prev": 4.7,
+      "expected": null,
+      "actual": null,
+      "tol": null,
+      "if_higher": {
+        "market": "Tail: yields up, weak demand",
+        "meter": "0 to +1",
+        "tickers": "TLT down, QQQ down"
+      },
+      "if_lower": {
+        "market": "Strong demand: yields ease",
+        "meter": "0",
+        "tickers": "TLT up"
+      },
+      "in_line": "2y prior 4.700%, 5y prior 4.719%. 7y follows Dec 29; FOMC minutes Dec 30 2:00 pm ET."
+    },
+    {
+      "date": "2026-12-29",
+      "time": "09:00",
+      "event": "S&P CoreLogic Case-Shiller 20-city home prices, October (y/y)",
+      "tier": 3,
+      "unit": "%",
+      "prev": 2.6,
+      "expected": 2.4,
+      "actual": null,
+      "tol": 0.3,
+      "if_higher": {
+        "market": "Firmer housing: slightly hawkish for rates",
+        "meter": "0 to +1",
+        "tickers": "homebuilders, XHB"
+      },
+      "if_lower": {
+        "market": "Softer housing: mild dovish read",
+        "meter": "0 to -1",
+        "tickers": "XHB, TLT"
+      },
+      "in_line": "Oct y/y cons 2.4% (prior 2.6%); m/m cons +0.1%. Low-impact, thin holiday liquidity."
+    },
+    {
+      "date": "2026-12-30",
+      "time": "09:45",
+      "event": "US Chicago PMI, December",
+      "tier": 3,
+      "unit": "index",
+      "prev": 57.4,
+      "expected": 56.5,
+      "actual": null,
+      "tol": 2,
+      "if_higher": {
+        "market": "Firmer Midwest factory activity",
+        "meter": "0",
+        "tickers": "XLI"
+      },
+      "if_lower": {
+        "market": "Softer factory activity",
+        "meter": "0",
+        "tickers": "XLI"
+      },
+      "in_line": "Consensus 56.5 (prior 57.4). Holiday-thin session."
+    },
+    {
+      "date": "2026-12-30",
+      "time": "14:00",
+      "event": "FOMC minutes, December 8-9 meeting",
+      "tier": 2,
+      "unit": "text",
+      "prev": null,
+      "expected": null,
+      "actual": null,
+      "tol": null,
+      "if_higher": {
+        "market": "Hawkish tone: fewer cuts priced",
+        "meter": "+1",
+        "tickers": "TLT, QQQ down; UUP up"
+      },
+      "if_lower": {
+        "market": "Dovish tone: easing bias",
+        "meter": "-1",
+        "tickers": "TLT, QQQ up"
+      },
+      "in_line": "Minutes of the Dec meeting; thin holiday liquidity can amplify the reaction. Time per usual 2:00 pm ET schedule (Newsquawk lists minutes for Wed Dec 30)."
+    },
+    {
+      "date": "2026-12-31",
+      "time": "08:30",
+      "event": "US initial jobless claims (week ending Dec 20)",
+      "tier": 2,
+      "unit": "k",
+      "prev": 181,
+      "expected": null,
+      "actual": null,
+      "tol": 8,
+      "if_higher": {
+        "market": "Higher claims: cooler labor",
+        "meter": "0 to -1",
+        "tickers": "TLT up"
+      },
+      "if_lower": {
+        "market": "Low claims: hawkish",
+        "meter": "0 to +1",
+        "tickers": "TLT down"
+      },
+      "in_line": "Prior 181k; no consensus yet. Year-end thin liquidity."
+    }
+  ]
 }
