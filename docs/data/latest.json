@@ -1,7 +1,7 @@
 {
  "fetch_errors": {},
- "updated": "2026-12-23 03:20 ET",
- "updated_iso": "2026-12-23T03:20:48.521666-05:00",
+ "updated": "2026-12-23 03:35 ET",
+ "updated_iso": "2026-12-23T03:35:48.769691-05:00",
  "gauge": 34,
  "zone": "Yellow",
  "contrarian": false,
@@ -278,11 +278,11 @@
    "id": "i20",
    "pillar": "trend",
    "name": "Copper/gold ratio, 6-month change (%)",
-   "value": 0.52,
+   "value": 0.54,
    "benign": 5,
    "danger": -15,
-   "score": 22.4,
-   "source": "Yahoo HG=F/GC=F 23 Dec 03:10 ET",
+   "score": 22.3,
+   "source": "Yahoo HG=F/GC=F 23 Dec 03:25 ET",
    "stale": false,
    "why": "Falling = growth scare"
   },
@@ -306,7 +306,7 @@
    "benign": 14,
    "danger": 35,
    "score": 16.0,
-   "source": "Yahoo ^VIX 22 Dec 16:15 ET",
+   "source": "Yahoo ^VIX 23 Dec 03:20 ET",
    "stale": false,
    "why": "Wall Street fear gauge"
   },
@@ -318,7 +318,7 @@
    "benign": 0.85,
    "danger": 1.1,
    "score": 4.8,
-   "source": "Yahoo ^VIX/^VIX3M 22 Dec 16:15 ET",
+   "source": "Yahoo ^VIX/^VIX3M 23 Dec 03:20 ET",
    "stale": false,
    "why": "Above 1 = panic right now"
   },
@@ -342,7 +342,7 @@
    "benign": 75,
    "danger": 5,
    "score": 44.3,
-   "source": "CNN 22 Dec",
+   "source": "CNN 23 Dec",
    "stale": false,
    "why": "Below 25 = extreme fear"
   },
