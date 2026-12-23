@@ -1,99 +1,9 @@
 {
  "_note": "Agenda for the risk meter page. One row per event. 'expected' = consensus; fill 'actual' when it is released and the page marks which scenario happened. tol = how far from expected still counts as 'in line'. 'tickers' = the names most affected. Page marks an event 'Released - data pending' once its time has passed with no actual, and shows a red STALE banner if this file is older than 36 hours. Refreshed by the scheduled Claude task (weekdays ~07:00, 12:00, 17:00 ET).",
- "updated": "2026-12-22 16:35 ET",
- "auto_checked": "2026-12-23 06:35 ET",
+ "updated": "2026-12-23 06:50 ET",
+ "auto_checked": "2026-12-23 06:50 ET",
  "auto_errors": [],
  "events": [
-  {
-   "date": "2026-12-21",
-   "time": "Overnight",
-   "event": "China loan prime rates (1Y 3.00%, 5Y 3.50%): unchanged expected, 19th straight hold",
-   "tier": 3,
-   "unit": "%",
-   "prev": 3.0,
-   "expected": 3.0,
-   "actual": 3.0,
-   "tol": 0.0,
-   "if_higher": {
-    "market": "Cut: mild China-stimulus lift for metals",
-    "meter": "0 to -1",
-    "tickers": "FXI, copper, gold"
-   },
-   "if_lower": {
-    "market": "Hold as expected: no impulse",
-    "meter": "0",
-    "tickers": "FXI"
-   },
-   "in_line": "Consensus hold.",
-   "actual_src": "TradingEconomics: 1Y 3.0%, 5Y 3.5%, held (19th month)"
-  },
-  {
-   "date": "2026-12-21",
-   "time": "All day",
-   "event": "No major scheduled US data; positioning after quad witching, Fed Jan hike pricing, year-end liquidity",
-   "tier": 1,
-   "unit": "",
-   "prev": null,
-   "expected": null,
-   "actual": null,
-   "if_higher": {
-    "market": "",
-    "meter": "0",
-    "tickers": ""
-   },
-   "if_lower": {
-    "market": "",
-    "meter": "0",
-    "tickers": ""
-   },
-   "in_line": "Thin pre-holiday trading; headline-driven (G20, BoJ, geopolitics).",
-   "tol": null
-  },
-  {
-   "date": "2026-12-21",
-   "time": "All day",
-   "event": "Euro-area flash consumer confidence, December (cons -17); ECB Lane speaks",
-   "tier": 3,
-   "unit": "index",
-   "prev": null,
-   "expected": -17,
-   "actual": null,
-   "tol": 1,
-   "if_higher": {
-    "market": "Hawkish tone: EUR up",
-    "meter": "0",
-    "tickers": "EUR"
-   },
-   "if_lower": {
-    "market": "Dovish tone",
-    "meter": "0",
-    "tickers": "EUR"
-   },
-   "in_line": "Consensus -17 (ThriveInMarkets); prior not confirmed."
-  },
-  {
-   "date": "2026-12-21",
-   "time": "08:30",
-   "event": "Chicago Fed National Activity Index, November",
-   "tier": 3,
-   "unit": "index",
-   "prev": 0.0,
-   "expected": null,
-   "actual": -0.15,
-   "tol": 0.1,
-   "if_higher": {
-    "market": "Firm activity",
-    "meter": "0",
-    "tickers": "XLI"
-   },
-   "if_lower": {
-    "market": "Weak activity",
-    "meter": "0",
-    "tickers": "XLI"
-   },
-   "in_line": "Released -0.15 vs prior 0.00 (revised): mild softening; no consensus found.",
-   "actual_src": "Newsquawk headline: CFNAI Nov -0.15, prev 0.00"
-  },
   {
    "date": "2026-12-22",
    "time": "Overnight",
@@ -292,34 +202,14 @@
     "meter": "0 to +1",
     "tickers": "KBH, ITB, DHI"
    },
-   "in_line": "Estimates not found."
+   "in_line": "Estimates not found. See result_note.",
+   "result": "Miss; shares about -3% to -4% after hours",
+   "result_note": "FQ4 EPS $1.07 vs $1.55 yr ago; revenue $1.54bn (-9%); net orders 1,827 (-24%); cancellation rate 25% vs 18%; housing gross margin 14.1% vs 17.0%. Q1 guide: deliveries 2,000-2,100, housing revenue $900-950m, margin 11.2-12.8% ex charges; 2027 outlook deferred. Weak orders and margins: homebuilders (ITB, DHI) soft."
   },
   {
    "date": "2026-12-23",
-   "time": "All day",
-   "event": "Euro-area and UK flash PMIs, December (eurozone services prior 50.9)",
-   "tier": 3,
-   "unit": "index",
-   "prev": 50.9,
-   "expected": null,
-   "actual": null,
-   "tol": null,
-   "if_higher": {
-    "market": "Firm Europe",
-    "meter": "0",
-    "tickers": "EUR, FTSE"
-   },
-   "if_lower": {
-    "market": "Weak Europe",
-    "meter": "0 to +1",
-    "tickers": "EUR, DAX"
-   },
-   "in_line": "Times not confirmed in sources."
-  },
-  {
-   "date": "2026-12-23",
-   "time": "Pre-open",
-   "event": "Bank of Canada December meeting minutes (BoC hiked 25bp in December); Canada monthly GDP same day",
+   "time": "13:30",
+   "event": "Bank of Canada summary of deliberations (Dec 7 meeting; BoC hiked 25bp)",
    "tier": 2,
    "unit": "",
    "prev": null,
@@ -336,7 +226,7 @@
     "meter": "0",
     "tickers": "CAD, XIU"
    },
-   "in_line": "Time not published in sources."
+   "in_line": "13:30 ET per TD Economics. Canada monthly GDP (Oct) at 08:30 same day, prior -0.3%."
   },
   {
    "date": "2026-12-23",
@@ -366,7 +256,7 @@
    "event": "US Q3 GDP (final) and November personal income/spending, durable goods",
    "tier": 2,
    "unit": "% q/q",
-   "prev": 2.2,
+   "prev": 4.3,
    "expected": 4.3,
    "actual": null,
    "tol": 0.3,
@@ -380,7 +270,7 @@
     "meter": "+1 (sentiment)",
     "tickers": "XLY, IWM down"
    },
-   "in_line": "Q3 GDP final consensus 4.3% annualised (TradingEconomics); durable goods -0.5% m/m; personal income and spending +0.3% each. All 08:30 ET."
+   "in_line": "Q3 GDP final consensus 4.3% annualised (prior 4.3%); consumption cons 4.0%; durable goods cons -0.5% m/m (prior +0.2%); personal income cons +0.3% (prior +0.7%). All 08:30 ET."
   },
   {
    "date": "2026-12-23",
@@ -411,7 +301,7 @@
    "tier": 3,
    "unit": "mln",
    "prev": 0.701,
-   "expected": 0.66,
+   "expected": 0.655,
    "actual": null,
    "tol": 0.04,
    "if_higher": {
@@ -424,7 +314,7 @@
     "meter": "0 to +1",
     "tickers": "ITB, DHI down"
    },
-   "in_line": "Prior 0.701m (+14.2% m/m); TradingEconomics expects a drop of almost 6% (~0.66m)."
+   "in_line": "Prior 0.701m (+14.2% m/m); consensus about 0.655m (about -6% m/m)."
   },
   {
    "date": "2026-12-24",
@@ -450,12 +340,12 @@
   },
   {
    "date": "2026-12-24",
-   "time": "All day",
-   "event": "Japan Tokyo CPI, December (core expected 3.2% vs 2.9%); BoJ Ueda speaks",
+   "time": "18:30",
+   "event": "Japan Tokyo CPI, December (headline cons 3.1% vs 2.8%); BoJ Ueda speaks",
    "tier": 2,
    "unit": "% y/y core",
-   "prev": 2.9,
-   "expected": 3.2,
+   "prev": 2.8,
+   "expected": 3.1,
    "actual": null,
    "tol": 0.1,
    "if_higher": {
@@ -476,10 +366,10 @@
    "event": "US initial and continuing jobless claims (week ending Dec 19)",
    "tier": 1,
    "unit": "k",
-   "prev": null,
-   "expected": null,
+   "prev": 181,
+   "expected": 188,
    "actual": null,
-   "tol": null,
+   "tol": 8,
    "if_higher": {
     "market": "Higher claims: cooler labor",
     "meter": "0 to -1",
@@ -490,11 +380,11 @@
     "meter": "0 to +1",
     "tickers": "TLT down"
    },
-   "in_line": "Consensus ~190k (prior 181k); thin holiday trading, markets close 1:00 pm ET."
+   "in_line": "Consensus ~188k (prior 181k); continuing ~1,680k. Thin holiday trading, markets close 1:00 pm ET."
   },
   {
    "date": "2026-12-24",
-   "time": "19:30",
+   "time": "18:30",
    "event": "Japan unemployment rate, November (cons 2.4%)",
    "tier": 3,
    "unit": "%",
@@ -512,7 +402,7 @@
     "meter": "0",
     "tickers": "JPY"
    },
-   "in_line": "Release time (ET) approximate, Dec 24 evening / Dec 25 JST."
+   "in_line": "18:30 ET Dec 24 (08:30 JST Dec 25), per TD Economics."
   },
   {
    "date": "2026-12-25",
