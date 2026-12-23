@@ -1,7 +1,7 @@
 {
  "fetch_errors": {},
- "updated": "2026-12-23 03:51 ET",
- "updated_iso": "2026-12-23T03:51:06.022378-05:00",
+ "updated": "2026-12-23 04:06 ET",
+ "updated_iso": "2026-12-23T04:06:05.537838-05:00",
  "gauge": 34,
  "zone": "Yellow",
  "contrarian": false,
@@ -22,19 +22,19 @@
    "key": "trend",
    "name": "Market trend & breadth",
    "weight": 25,
-   "score": 35.0
+   "score": 35.6
   },
   {
    "key": "sent",
    "name": "Volatility & sentiment",
    "weight": 20,
-   "score": 35.7
+   "score": 35.4
   }
  ],
  "horizon": [
   {
    "name": "Correction (-10%) within 3 months",
-   "score": 35
+   "score": 36
   },
   {
    "name": "Bear market (-20%) within 6 months",
@@ -218,11 +218,11 @@
    "id": "i15",
    "pillar": "trend",
    "name": "S&P 500 vs 200-day average (%)",
-   "value": -0.45,
+   "value": -0.87,
    "benign": 8,
    "danger": -8,
-   "score": 52.8,
-   "source": "Yahoo ^GSPC 21 Dec 16:00 ET",
+   "score": 55.4,
+   "source": "Yahoo ^GSPC 22 Dec 16:36 ET",
    "stale": false,
    "why": "Below the 200-day = bear trend"
   },
@@ -230,11 +230,11 @@
    "id": "i16",
    "pillar": "trend",
    "name": "S&P 500 drawdown from 1-yr high (%)",
-   "value": -6.01,
+   "value": -6.41,
    "benign": 0,
    "danger": -20,
-   "score": 30.0,
-   "source": "Yahoo ^GSPC 21 Dec 16:00 ET",
+   "score": 32.0,
+   "source": "Yahoo ^GSPC 22 Dec 16:36 ET",
    "stale": false,
    "why": "-10 = correction, -20 = bear market"
   },
@@ -282,7 +282,7 @@
    "benign": 5,
    "danger": -15,
    "score": 22.9,
-   "source": "Yahoo HG=F/GC=F 23 Dec 03:40 ET",
+   "source": "Yahoo HG=F/GC=F 23 Dec 03:55 ET",
    "stale": false,
    "why": "Falling = growth scare"
   },
@@ -302,11 +302,11 @@
    "id": "i22",
    "pillar": "sent",
    "name": "VIX",
-   "value": 17.3,
+   "value": 17.24,
    "benign": 14,
    "danger": 35,
-   "score": 15.7,
-   "source": "Yahoo ^VIX 23 Dec 03:36 ET",
+   "score": 15.4,
+   "source": "Yahoo ^VIX 23 Dec 03:51 ET",
    "stale": false,
    "why": "Wall Street fear gauge"
   },
@@ -314,11 +314,11 @@
    "id": "i23",
    "pillar": "sent",
    "name": "VIX / 3-month VIX",
-   "value": 0.859,
+   "value": 0.856,
    "benign": 0.85,
    "danger": 1.1,
-   "score": 3.6,
-   "source": "Yahoo ^VIX/^VIX3M 23 Dec 03:36 ET",
+   "score": 2.4,
+   "source": "Yahoo ^VIX/^VIX3M 23 Dec 03:51 ET",
    "stale": false,
    "why": "Above 1 = panic right now"
   },
