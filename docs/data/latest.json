@@ -1,7 +1,7 @@
 {
  "fetch_errors": {},
- "updated": "2026-12-24 03:50 ET",
- "updated_iso": "2026-12-24T03:50:54.833937-05:00",
+ "updated": "2026-12-24 03:51 ET",
+ "updated_iso": "2026-12-24T03:51:12.864452-05:00",
  "gauge": 34,
  "zone": "Yellow",
  "contrarian": false,
@@ -306,7 +306,7 @@
    "benign": 14,
    "danger": 35,
    "score": 7.6,
-   "source": "Yahoo ^VIX 24 Dec 03:35 ET",
+   "source": "Yahoo ^VIX 24 Dec 03:36 ET",
    "stale": false,
    "why": "Wall Street fear gauge"
   },
@@ -318,7 +318,7 @@
    "benign": 0.85,
    "danger": 1.1,
    "score": 0.0,
-   "source": "Yahoo ^VIX/^VIX3M 24 Dec 03:35 ET",
+   "source": "Yahoo ^VIX/^VIX3M 24 Dec 03:36 ET",
    "stale": false,
    "why": "Above 1 = panic right now"
   },
