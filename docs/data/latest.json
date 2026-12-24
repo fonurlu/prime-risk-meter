@@ -1,7 +1,7 @@
 {
  "fetch_errors": {},
- "updated": "2026-12-24 14:21 ET",
- "updated_iso": "2026-12-24T14:21:17.345238-05:00",
+ "updated": "2026-12-24 14:36 ET",
+ "updated_iso": "2026-12-24T14:36:17.322696-05:00",
  "gauge": 32,
  "zone": "Yellow",
  "contrarian": false,
@@ -194,11 +194,11 @@
    "id": "i13",
    "pillar": "credit",
    "name": "MOVE bond volatility",
-   "value": 82.74,
+   "value": 82.73,
    "benign": 80,
    "danger": 140,
    "score": 4.6,
-   "source": "Yahoo ^MOVE 24 Dec 14:02 ET",
+   "source": "Yahoo ^MOVE 24 Dec 14:17 ET",
    "stale": false,
    "why": "Bond-market fear"
   },
