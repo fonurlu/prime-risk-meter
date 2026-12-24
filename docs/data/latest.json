@@ -1,7 +1,7 @@
 {
  "fetch_errors": {},
- "updated": "2026-12-24 14:06 ET",
- "updated_iso": "2026-12-24T14:06:17.504932-05:00",
+ "updated": "2026-12-24 14:21 ET",
+ "updated_iso": "2026-12-24T14:21:17.345238-05:00",
  "gauge": 32,
  "zone": "Yellow",
  "contrarian": false,
@@ -198,7 +198,7 @@
    "benign": 80,
    "danger": 140,
    "score": 4.6,
-   "source": "Yahoo ^MOVE 24 Dec 13:47 ET",
+   "source": "Yahoo ^MOVE 24 Dec 14:02 ET",
    "stale": false,
    "why": "Bond-market fear"
   },
@@ -246,7 +246,7 @@
    "benign": 0,
    "danger": -20,
    "score": 43.7,
-   "source": "Yahoo ^IXIC 24 Dec 14:06 ET",
+   "source": "Yahoo ^IXIC 24 Dec 14:15 ET",
    "stale": false,
    "why": "Health of the AI/tech leaders"
   },
