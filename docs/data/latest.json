@@ -1,7 +1,7 @@
 {
  "fetch_errors": {},
- "updated": "2026-12-23 20:36 ET",
- "updated_iso": "2026-12-23T20:36:03.205137-05:00",
+ "updated": "2026-12-23 20:51 ET",
+ "updated_iso": "2026-12-23T20:51:02.960313-05:00",
  "gauge": 33,
  "zone": "Yellow",
  "contrarian": false,
@@ -22,7 +22,7 @@
    "key": "trend",
    "name": "Market trend & breadth",
    "weight": 25,
-   "score": 31.9
+   "score": 32.0
   },
   {
    "key": "sent",
@@ -38,7 +38,7 @@
   },
   {
    "name": "Bear market (-20%) within 6 months",
-   "score": 28
+   "score": 29
   },
   {
    "name": "Recession within 12 months",
@@ -278,11 +278,11 @@
    "id": "i20",
    "pillar": "trend",
    "name": "Copper/gold ratio, 6-month change (%)",
-   "value": 0.94,
+   "value": 0.82,
    "benign": 5,
    "danger": -15,
-   "score": 20.3,
-   "source": "Yahoo HG=F/GC=F 23 Dec 20:25 ET",
+   "score": 20.9,
+   "source": "Yahoo HG=F/GC=F 23 Dec 20:40 ET",
    "stale": false,
    "why": "Falling = growth scare"
   },
