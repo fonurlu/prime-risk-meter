@@ -1,7 +1,7 @@
 {
  "fetch_errors": {},
- "updated": "2026-12-24 03:51 ET",
- "updated_iso": "2026-12-24T03:51:12.864452-05:00",
+ "updated": "2026-12-24 04:06 ET",
+ "updated_iso": "2026-12-24T04:06:12.586924-05:00",
  "gauge": 34,
  "zone": "Yellow",
  "contrarian": false,
@@ -22,7 +22,7 @@
    "key": "trend",
    "name": "Market trend & breadth",
    "weight": 25,
-   "score": 32.5
+   "score": 32.4
   },
   {
    "key": "sent",
@@ -278,11 +278,11 @@
    "id": "i20",
    "pillar": "trend",
    "name": "Copper/gold ratio, 6-month change (%)",
-   "value": 0.2,
+   "value": 0.32,
    "benign": 5,
    "danger": -15,
-   "score": 24.0,
-   "source": "Yahoo HG=F/GC=F 24 Dec 03:40 ET",
+   "score": 23.4,
+   "source": "Yahoo HG=F/GC=F 24 Dec 03:55 ET",
    "stale": false,
    "why": "Falling = growth scare"
   },
@@ -302,11 +302,11 @@
    "id": "i22",
    "pillar": "sent",
    "name": "VIX",
-   "value": 15.59,
+   "value": 15.6,
    "benign": 14,
    "danger": 35,
    "score": 7.6,
-   "source": "Yahoo ^VIX 24 Dec 03:36 ET",
+   "source": "Yahoo ^VIX 24 Dec 03:51 ET",
    "stale": false,
    "why": "Wall Street fear gauge"
   },
@@ -318,7 +318,7 @@
    "benign": 0.85,
    "danger": 1.1,
    "score": 0.0,
-   "source": "Yahoo ^VIX/^VIX3M 24 Dec 03:36 ET",
+   "source": "Yahoo ^VIX/^VIX3M 24 Dec 03:51 ET",
    "stale": false,
    "why": "Above 1 = panic right now"
   },
