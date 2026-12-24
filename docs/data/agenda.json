@@ -1,7 +1,7 @@
 {
  "_note": "Agenda for the risk meter page. One row per event. 'expected' = consensus; fill 'actual' when it is released and the page marks which scenario happened. tol = how far from expected still counts as 'in line'. 'tickers' = the names most affected. Page marks an event 'Released - data pending' once its time has passed with no actual, and shows a red STALE banner if this file is older than 36 hours. Refreshed by the scheduled Claude task (weekdays ~07:00, 12:00, 17:00 ET).",
- "updated": "2026-12-24 11:34 ET",
- "auto_checked": "2026-12-24 16:20 ET",
+ "updated": "2026-12-24 16:40 ET",
+ "auto_checked": "2026-12-24 16:40 ET",
  "auto_errors": [],
  "events": [
   {
@@ -333,6 +333,28 @@
     "tickers": "XHB, TLT"
    },
    "in_line": "Oct y/y cons 2.4% (prior 2.6%); m/m cons +0.1%. Low-impact, thin holiday liquidity."
+  },
+  {
+   "date": "2026-12-29",
+   "time": "13:00",
+   "event": "US 7-year note auction",
+   "tier": 3,
+   "unit": "%",
+   "prev": null,
+   "expected": null,
+   "actual": null,
+   "tol": null,
+   "if_higher": {
+    "market": "Tail: weak demand, yields up",
+    "meter": "0 to +1",
+    "tickers": "TLT down, QQQ down"
+   },
+   "if_lower": {
+    "market": "Strong demand: yields ease",
+    "meter": "0",
+    "tickers": "TLT up"
+   },
+   "in_line": "Follows 2y/5y auctions Dec 28; FOMC minutes Dec 30 2:00 pm ET. Thin holiday liquidity."
   },
   {
    "date": "2026-12-30",
