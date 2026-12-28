@@ -1,7 +1,7 @@
 {
  "_note": "Agenda for the risk meter page. One row per event. 'expected' = consensus; fill 'actual' when it is released and the page marks which scenario happened. tol = how far from expected still counts as 'in line'. 'tickers' = the names most affected. Page marks an event 'Released - data pending' once its time has passed with no actual, and shows a red STALE banner if this file is older than 36 hours. Refreshed by the scheduled Claude task (weekdays ~07:00, 12:00, 17:00 ET).",
- "updated": "2026-12-28 06:35 ET",
- "auto_checked": "2026-12-28 11:20 ET",
+ "updated": "2026-12-28 11:45 ET",
+ "auto_checked": "2026-12-28 11:45 ET",
  "auto_errors": [],
  "events": [
   {
@@ -54,10 +54,10 @@
    "event": "US advance goods trade balance, November (forecast range -149.7 to -145.7)",
    "tier": 3,
    "unit": "$bn",
-   "prev": -149.5,
+   "prev": -149.7,
    "expected": -146.4,
-   "actual": null,
-   "tol": null,
+   "actual": -162.7,
+   "tol": 3,
    "if_higher": {
     "market": "Wider deficit: GDP drag",
     "meter": "0",
@@ -68,7 +68,8 @@
     "meter": "0",
     "tickers": "UUP"
    },
-   "in_line": "Consensus -$146.4bn (prior -$149.5bn)."
+   "in_line": "Actual -$162.7bn vs cons -$146.4bn: much wider deficit (exports $210.9bn, imports $373.6bn; Oct revised to -$149.7bn). Source: Census CB26-208.",
+   "actual_src": "Census advance indicators, Dec 28 2026"
   },
   {
    "date": "2026-12-28",
@@ -377,6 +378,28 @@
     "tickers": "broad"
    },
    "in_line": "Low-volume session; gaps possible."
+  },
+  {
+   "date": "2027-01-04",
+   "time": "10:00",
+   "event": "US ISM manufacturing PMI, December",
+   "tier": 2,
+   "unit": "index",
+   "prev": 55.4,
+   "expected": null,
+   "actual": null,
+   "tol": 1,
+   "if_higher": {
+    "market": "Firmer factory activity/prices: hawkish for rates",
+    "meter": "0 to +1",
+    "tickers": "TLT down, XLI up"
+   },
+   "if_lower": {
+    "market": "Cooling manufacturing: dovish read",
+    "meter": "0 to -1",
+    "tickers": "TLT up, XLI down"
+   },
+   "in_line": "Prior 55.4 (Nov, 11th straight month of expansion; cons was 55.0). No December consensus found yet. First full session of 2027."
   }
  ]
 }
