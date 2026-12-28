@@ -1,7 +1,7 @@
 {
  "_note": "Agenda for the risk meter page. One row per event. 'expected' = consensus; fill 'actual' when it is released and the page marks which scenario happened. tol = how far from expected still counts as 'in line'. 'tickers' = the names most affected. Page marks an event 'Released - data pending' once its time has passed with no actual, and shows a red STALE banner if this file is older than 36 hours. Refreshed by the scheduled Claude task (weekdays ~07:00, 12:00, 17:00 ET).",
- "updated": "2026-12-28 11:45 ET",
- "auto_checked": "2026-12-28 16:35 ET",
+ "updated": "2026-12-28 16:40 ET",
+ "auto_checked": "2026-12-28 16:40 ET",
  "auto_errors": [],
  "events": [
   {
@@ -380,7 +380,7 @@
    "in_line": "Low-volume session; gaps possible."
   },
   {
-   "date": "2027-01-04",
+   "date": "2027-01-05",
    "time": "10:00",
    "event": "US ISM manufacturing PMI, December",
    "tier": 2,
@@ -399,7 +399,29 @@
     "meter": "0 to -1",
     "tickers": "TLT up, XLI down"
    },
-   "in_line": "Prior 55.4 (Nov, 11th straight month of expansion; cons was 55.0). No December consensus found yet. First full session of 2027."
+   "in_line": "Prior 55.4 (Nov, 11th straight month of expansion; cons was 55.0). No December consensus found yet. Date moved to Tue Jan 5 10:00 ET per ThriveInMarkets and FinanceCalendar listings."
+  },
+  {
+   "date": "2027-01-05",
+   "time": "10:00",
+   "event": "US JOLTS job openings, November",
+   "tier": 2,
+   "unit": "m",
+   "prev": null,
+   "expected": null,
+   "actual": null,
+   "tol": 0.3,
+   "if_higher": {
+    "market": "Tight labor demand: hawkish for rates",
+    "meter": "0 to +1",
+    "tickers": "TLT down, UUP up"
+   },
+   "if_lower": {
+    "market": "Cooling labor demand: dovish read",
+    "meter": "0 to -1",
+    "tickers": "TLT up"
+   },
+   "in_line": "No consensus found yet; listed by ThriveInMarkets for Tue Jan 5 10:00 ET."
   }
  ]
 }
