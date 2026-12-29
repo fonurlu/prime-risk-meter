@@ -1,7 +1,7 @@
 {
  "fetch_errors": {},
- "updated": "2026-12-29 04:54 ET",
- "updated_iso": "2026-12-29T04:54:46.732543-05:00",
+ "updated": "2026-12-29 05:09 ET",
+ "updated_iso": "2026-12-29T05:09:46.690998-05:00",
  "gauge": 34,
  "zone": "Yellow",
  "contrarian": false,
@@ -28,7 +28,7 @@
    "key": "sent",
    "name": "Volatility & sentiment",
    "weight": 20,
-   "score": 32.8
+   "score": 32.9
   }
  ],
  "horizon": [
@@ -282,7 +282,7 @@
    "benign": 5,
    "danger": -15,
    "score": 30.6,
-   "source": "Yahoo HG=F/GC=F 29 Dec 04:44 ET",
+   "source": "Yahoo HG=F/GC=F 29 Dec 04:59 ET",
    "stale": false,
    "why": "Falling = growth scare"
   },
@@ -302,11 +302,11 @@
    "id": "i22",
    "pillar": "sent",
    "name": "VIX",
-   "value": 15.86,
+   "value": 15.88,
    "benign": 14,
    "danger": 35,
-   "score": 8.9,
-   "source": "Yahoo ^VIX 29 Dec 04:39 ET",
+   "score": 9.0,
+   "source": "Yahoo ^VIX 29 Dec 04:54 ET",
    "stale": false,
    "why": "Wall Street fear gauge"
   },
@@ -314,11 +314,11 @@
    "id": "i23",
    "pillar": "sent",
    "name": "VIX / 3-month VIX",
-   "value": 0.869,
+   "value": 0.87,
    "benign": 0.85,
    "danger": 1.1,
-   "score": 7.6,
-   "source": "Yahoo ^VIX/^VIX3M 29 Dec 04:39 ET",
+   "score": 8.0,
+   "source": "Yahoo ^VIX/^VIX3M 29 Dec 04:54 ET",
    "stale": false,
    "why": "Above 1 = panic right now"
   },
