@@ -1,7 +1,7 @@
 {
  "_note": "Agenda for the risk meter page. One row per event. 'expected' = consensus; fill 'actual' when it is released and the page marks which scenario happened. tol = how far from expected still counts as 'in line'. 'tickers' = the names most affected. Page marks an event 'Released - data pending' once its time has passed with no actual, and shows a red STALE banner if this file is older than 36 hours. Refreshed by the scheduled Claude task (weekdays ~07:00, 12:00, 17:00 ET).",
- "updated": "2026-12-29 06:40 ET",
- "auto_checked": "2026-12-29 11:36 ET",
+ "updated": "2026-12-29 11:40 ET",
+ "auto_checked": "2026-12-29 11:40 ET",
  "auto_errors": [],
  "events": [
   {
@@ -289,7 +289,7 @@
     "meter": "0 to +1",
     "tickers": "FCX, SCCO, copper miners"
    },
-   "in_line": "Consensus per TradingEconomics: mfg 49.4, non-mfg 49.7; 50 is the expansion line."
+   "in_line": "Consensus per TradingEconomics: mfg 49.4, non-mfg 49.7; 50 is the expansion line. Newsquawk lists NBS PMIs for Thu Dec 31 Beijing time."
   },
   {
    "date": "2026-12-31",
@@ -333,7 +333,7 @@
     "meter": "0 to +1",
     "tickers": "TLT down"
    },
-   "in_line": "Prior 181k (week ending Dec 13); no consensus yet. Year-end thin liquidity."
+   "in_line": "Prior 181k (week ending Dec 13); no consensus yet. Year-end thin liquidity. Newsquawk lists claims (Dec 26 week) for Thu Dec 31."
   },
   {
    "date": "2026-12-31",
