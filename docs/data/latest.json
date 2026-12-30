@@ -1,7 +1,7 @@
 {
  "fetch_errors": {},
- "updated": "2026-12-30 09:06 ET",
- "updated_iso": "2026-12-30T09:06:12.287867-05:00",
+ "updated": "2026-12-30 09:21 ET",
+ "updated_iso": "2026-12-30T09:21:12.293059-05:00",
  "gauge": 32,
  "zone": "Yellow",
  "contrarian": false,
@@ -16,13 +16,13 @@
    "key": "credit",
    "name": "Credit & liquidity",
    "weight": 25,
-   "score": 24.4
+   "score": 24.3
   },
   {
    "key": "trend",
    "name": "Market trend & breadth",
    "weight": 25,
-   "score": 28.9
+   "score": 28.7
   },
   {
    "key": "sent",
@@ -38,7 +38,7 @@
   },
   {
    "name": "Bear market (-20%) within 6 months",
-   "score": 27
+   "score": 26
   },
   {
    "name": "Recession within 12 months",
@@ -194,11 +194,11 @@
    "id": "i13",
    "pillar": "credit",
    "name": "MOVE bond volatility",
-   "value": 89.14,
+   "value": 88.92,
    "benign": 80,
    "danger": 140,
-   "score": 15.2,
-   "source": "Yahoo ^MOVE 29 Dec 16:17 ET",
+   "score": 14.9,
+   "source": "Yahoo ^MOVE 30 Dec 09:02 ET",
    "stale": false,
    "why": "Bond-market fear"
   },
@@ -278,11 +278,11 @@
    "id": "i20",
    "pillar": "trend",
    "name": "Copper/gold ratio, 6-month change (%)",
-   "value": 3.91,
+   "value": 4.16,
    "benign": 5,
    "danger": -15,
-   "score": 5.4,
-   "source": "Yahoo HG=F/GC=F 30 Dec 08:56 ET",
+   "score": 4.2,
+   "source": "Yahoo HG=F/GC=F 30 Dec 09:11 ET",
    "stale": false,
    "why": "Falling = growth scare"
   },
@@ -302,11 +302,11 @@
    "id": "i22",
    "pillar": "sent",
    "name": "VIX",
-   "value": 15.62,
+   "value": 15.61,
    "benign": 14,
    "danger": 35,
    "score": 7.7,
-   "source": "Yahoo ^VIX 30 Dec 08:51 ET",
+   "source": "Yahoo ^VIX 30 Dec 09:06 ET",
    "stale": false,
    "why": "Wall Street fear gauge"
   },
@@ -314,11 +314,11 @@
    "id": "i23",
    "pillar": "sent",
    "name": "VIX / 3-month VIX",
-   "value": 0.847,
+   "value": 0.846,
    "benign": 0.85,
    "danger": 1.1,
    "score": 0.0,
-   "source": "Yahoo ^VIX/^VIX3M 30 Dec 08:51 ET",
+   "source": "Yahoo ^VIX/^VIX3M 30 Dec 09:06 ET",
    "stale": false,
    "why": "Above 1 = panic right now"
   },
