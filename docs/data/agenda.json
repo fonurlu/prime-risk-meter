@@ -1,561 +1,561 @@
 {
-  "_note": "Agenda for the risk meter page. One row per event. 'expected' = consensus; fill 'actual' when it is released and the page marks which scenario happened. tol = how far from expected still counts as 'in line'. 'tickers' = the names most affected. Page marks an event 'Released - data pending' once its time has passed with no actual, and shows a red STALE banner if this file is older than 36 hours. Refreshed by the scheduled Claude task (weekdays ~07:00, 12:00, 17:00 ET).",
-  "updated": "2026-12-30 16:45 ET",
-  "auto_checked": "2026-12-30 16:45 ET",
-  "auto_errors": [],
-  "events": [
-    {
-      "date": "2026-12-29",
-      "time": "09:00",
-      "event": "S&P CoreLogic Case-Shiller 20-city home prices, October (y/y)",
-      "tier": 3,
-      "unit": "%",
-      "prev": 2.6,
-      "expected": 2.4,
-      "actual": null,
-      "tol": 0.3,
-      "if_higher": {
-        "market": "Firmer housing: slightly hawkish for rates",
-        "meter": "0 to +1",
-        "tickers": "homebuilders, XHB"
-      },
-      "if_lower": {
-        "market": "Softer housing: mild dovish read",
-        "meter": "0 to -1",
-        "tickers": "XHB, TLT"
-      },
-      "in_line": "Oct y/y cons 2.4% (prior 2.6%); m/m cons +0.1%. Low-impact, thin holiday liquidity."
-    },
-    {
-      "date": "2026-12-29",
-      "time": "10:30",
-      "event": "Dallas Fed services index, December",
-      "tier": 3,
-      "unit": "index",
-      "prev": null,
-      "expected": null,
-      "actual": null,
-      "tol": 5,
-      "if_higher": {
-        "market": "Firmer services activity",
-        "meter": "0",
-        "tickers": "broad"
-      },
-      "if_lower": {
-        "market": "Softer services activity",
-        "meter": "0",
-        "tickers": "broad"
-      },
-      "in_line": "Low-impact regional survey; no consensus yet."
-    },
-    {
-      "date": "2026-12-29",
-      "time": "13:00",
-      "event": "US 7-year note auction",
-      "tier": 3,
-      "unit": "%",
-      "prev": null,
-      "expected": null,
-      "actual": null,
-      "tol": null,
-      "if_higher": {
-        "market": "Tail: weak demand, yields up",
-        "meter": "0 to +1",
-        "tickers": "TLT down, QQQ down"
-      },
-      "if_lower": {
-        "market": "Strong demand: yields ease",
-        "meter": "0",
-        "tickers": "TLT up"
-      },
-      "in_line": "Follows 2y/5y auctions Dec 28; FOMC minutes Dec 30 2:00 pm ET. Thin holiday liquidity."
-    },
-    {
-      "date": "2026-12-30",
-      "time": "All day",
-      "event": "German markets early close (last trading day of 2026); London/Euronext early close Dec 31",
-      "tier": 3,
-      "unit": "",
-      "prev": null,
-      "expected": null,
-      "actual": null,
-      "tol": null,
-      "if_higher": {
-        "market": "",
-        "meter": "0",
-        "tickers": ""
-      },
-      "if_lower": {
-        "market": "",
-        "meter": "0",
-        "tickers": ""
-      },
-      "in_line": "Thin year-end liquidity in Europe."
-    },
-    {
-      "date": "2026-12-30",
-      "time": "09:45",
-      "event": "US Chicago PMI, December",
-      "tier": 3,
-      "unit": "index",
-      "prev": 57.4,
-      "expected": 56.6,
-      "actual": 53.9,
-      "tol": 2,
-      "if_higher": {
-        "market": "Firmer Midwest factory activity",
-        "meter": "0",
-        "tickers": "XLI"
-      },
-      "if_lower": {
-        "market": "Softer factory activity",
-        "meter": "0",
-        "tickers": "XLI"
-      },
-      "in_line": "Dec actual 53.9 vs cons 56.6 (prior 57.4): miss, still above 50 for a 4th month; prices paid fell 11 pts to lowest since March."
-    },
-    {
-      "date": "2026-12-30",
-      "time": "10:30",
-      "event": "US EIA crude oil inventories, week ending Dec 25",
-      "tier": 3,
-      "unit": "m bbl",
-      "prev": null,
-      "expected": null,
-      "actual": null,
-      "tol": null,
-      "if_higher": {
-        "market": "Bigger build: crude softer, energy lags",
-        "meter": "0",
-        "tickers": "XLE, XOM, OXY"
-      },
-      "if_lower": {
-        "market": "Bigger draw: crude firmer",
-        "meter": "0",
-        "tickers": "XLE, XOM, OXY"
-      },
-      "in_line": "Consensus not confirmed; oil-sensitive names react to the draw/build."
-    },
-    {
-      "date": "2026-12-30",
-      "time": "14:00",
-      "event": "FOMC minutes, December 8-9 meeting (2:00 pm ET)",
-      "tier": 2,
-      "unit": "text",
-      "prev": null,
-      "expected": null,
-      "actual": "Hawkish",
-      "tol": null,
-      "if_higher": {
-        "market": "Hawkish tone: fewer cuts priced",
-        "meter": "+1",
-        "tickers": "TLT, QQQ down; UUP up"
-      },
-      "if_lower": {
-        "market": "Dovish tone: easing bias",
-        "meter": "-1",
-        "tickers": "TLT, QQQ up"
-      },
-      "in_line": "Minutes of the Dec meeting; thin holiday liquidity can amplify the reaction. Time per usual 2:00 pm ET schedule (Newsquawk lists minutes for Wed Dec 30).",
-      "result": "Hawkish: all officials backed the Dec hike; almost all see more increases needed",
-      "result_note": "Per Bloomberg: S&P 500, Nasdaq 100 and Dow each about -1.1% late afternoon (worst close since Dec 15/22); 10y ~5.06%; dollar index highest in ~21 months; gold -0.6% to ~16-month low; Nvidia -2.9%; WTI -3.3%.",
-      "actual_src": "Bloomberg via swissinfo, Dec 30"
-    },
-    {
-      "date": "2026-12-30",
-      "time": "20:30",
-      "event": "China official manufacturing/non-manufacturing PMI, December (Dec 31 Beijing; TradingEconomics cons mfg 49.4, non-mfg 49.7)",
-      "tier": 3,
-      "unit": "index",
-      "prev": null,
-      "expected": 49.4,
-      "actual": null,
-      "tol": 0.3,
-      "if_higher": {
-        "market": "Firmer China demand: metals, copper, semis supported",
-        "meter": "0 to -1",
-        "tickers": "FCX, SCCO, copper miners"
-      },
-      "if_lower": {
-        "market": "Weaker China demand: metals and cyclicals soft",
-        "meter": "0 to +1",
-        "tickers": "FCX, SCCO, copper miners"
-      },
-      "in_line": "Consensus per TradingEconomics: mfg 49.4, non-mfg 49.7; 50 is the expansion line. Newsquawk lists NBS PMIs for Thu Dec 31 Beijing time."
-    },
-    {
-      "date": "2026-12-31",
-      "time": "All day",
-      "event": "Year-end session; US markets closed Jan 1 (New Year's Day)",
-      "tier": 3,
-      "unit": "",
-      "prev": null,
-      "expected": null,
-      "actual": null,
-      "tol": 0,
-      "if_higher": {
-        "market": "Thin liquidity, year-end rebalancing",
-        "meter": "0",
-        "tickers": "broad"
-      },
-      "if_lower": {
-        "market": "Thin liquidity, year-end rebalancing",
-        "meter": "0",
-        "tickers": "broad"
-      },
-      "in_line": "Low-volume session; gaps possible."
-    },
-    {
-      "date": "2026-12-31",
-      "time": "08:30",
-      "event": "US initial jobless claims (week ending Dec 26)",
-      "tier": 2,
-      "unit": "k",
-      "prev": 181,
-      "expected": 190,
-      "actual": null,
-      "tol": 8,
-      "if_higher": {
-        "market": "Higher claims: cooler labor",
-        "meter": "0 to -1",
-        "tickers": "TLT up"
-      },
-      "if_lower": {
-        "market": "Low claims: hawkish",
-        "meter": "0 to +1",
-        "tickers": "TLT down"
-      },
-      "in_line": "Prior 181k (week ending Dec 13); no consensus yet. Year-end thin liquidity. Newsquawk lists claims (Dec 26 week) for Thu Dec 31."
-    },
-    {
-      "date": "2026-12-31",
-      "time": "14:00",
-      "event": "US bond market early close (SIFMA); Tokyo, Frankfurt, Zurich closed",
-      "tier": 3,
-      "unit": "",
-      "prev": null,
-      "expected": null,
-      "actual": null,
-      "tol": null,
-      "if_higher": {
-        "market": "",
-        "meter": "0",
-        "tickers": ""
-      },
-      "if_lower": {
-        "market": "",
-        "meter": "0",
-        "tickers": ""
-      },
-      "in_line": "Thin year-end liquidity; window-dressing and rebalancing flows can move rates late in the session."
-    },
-    {
-      "date": "2027-01-01",
-      "time": "All day",
-      "event": "New Year's Day: global markets closed",
-      "tier": 3,
-      "unit": "",
-      "prev": null,
-      "expected": null,
-      "actual": null,
-      "tol": 0,
-      "if_higher": {
-        "market": "Thin liquidity, year-end rebalancing",
-        "meter": "0",
-        "tickers": "broad"
-      },
-      "if_lower": {
-        "market": "Thin liquidity, year-end rebalancing",
-        "meter": "0",
-        "tickers": "broad"
-      },
-      "in_line": "Low-volume session; gaps possible."
-    },
-    {
-      "date": "2027-01-03",
-      "time": "20:45",
-      "event": "China RatingDog manufacturing PMI, December (Jan 4 Beijing)",
-      "tier": 3,
-      "unit": "index",
-      "prev": 51.6,
-      "expected": 51.1,
-      "actual": null,
-      "tol": 0.5,
-      "if_higher": {
-        "market": "Firmer China factory demand: supports metals, semis",
-        "meter": "0 to -1",
-        "tickers": "FXI, copper, SOXX"
-      },
-      "if_lower": {
-        "market": "Softer China demand: metals and cyclicals lean lower",
-        "meter": "0 to +1",
-        "tickers": "FXI, copper, silver"
-      },
-      "in_line": "Cons 51.1 vs prior 51.6. Low-impact; first read of 2027 for Asia."
-    },
-    {
-      "date": "2027-01-04",
-      "time": "09:30",
-      "event": "S&P Global Canada manufacturing PMI, December",
-      "tier": 3,
-      "unit": "index",
-      "prev": null,
-      "expected": null,
-      "actual": null,
-      "tol": 1.5,
-      "if_higher": {
-        "market": "Firmer Canadian factory activity: mildly CAD supportive",
-        "meter": "0",
-        "tickers": "EWC, XIC"
-      },
-      "if_lower": {
-        "market": "Softer Canadian factory activity",
-        "meter": "0",
-        "tickers": "EWC, XIC"
-      },
-      "in_line": "Consensus not yet published; low impact, first session of 2027 (US markets open Jan 4)."
-    },
-    {
-      "date": "2027-01-04",
-      "time": "09:45",
-      "event": "S&P Global US manufacturing PMI, December (final)",
-      "tier": 3,
-      "unit": "index",
-      "prev": 52.2,
-      "expected": null,
-      "actual": null,
-      "tol": 1.0,
-      "if_higher": {
-        "market": "Firmer factory activity: mildly hawkish",
-        "meter": "0 to +1",
-        "tickers": "industrials, XLI"
-      },
-      "if_lower": {
-        "market": "Softer factory activity: mildly dovish",
-        "meter": "0 to -1",
-        "tickers": "XLI, TLT"
-      },
-      "in_line": "Final print of flash; prior 52.2. Low impact ahead of ISM Jan 5."
-    },
-    {
-      "date": "2027-01-05",
-      "time": "10:00",
-      "event": "US ISM manufacturing PMI, December",
-      "tier": 2,
-      "unit": "index",
-      "prev": 55.4,
-      "expected": 54.7,
-      "actual": null,
-      "tol": 1,
-      "if_higher": {
-        "market": "Firmer factory activity/prices: hawkish for rates",
-        "meter": "0 to +1",
-        "tickers": "TLT down, XLI up"
-      },
-      "if_lower": {
-        "market": "Cooling manufacturing: dovish read",
-        "meter": "0 to -1",
-        "tickers": "TLT up, XLI down"
-      },
-      "in_line": "Prior 55.4 (Nov, 11th straight month of expansion; cons was 55.0). No December consensus found yet. Date moved to Tue Jan 5 10:00 ET per ThriveInMarkets and FinanceCalendar listings."
-    },
-    {
-      "date": "2027-01-05",
-      "time": "10:00",
-      "event": "US JOLTS job openings, November",
-      "tier": 2,
-      "unit": "m",
-      "prev": 7.74,
-      "expected": null,
-      "actual": null,
-      "tol": 0.3,
-      "if_higher": {
-        "market": "Tight labor demand: hawkish for rates",
-        "meter": "0 to +1",
-        "tickers": "TLT down, UUP up"
-      },
-      "if_lower": {
-        "market": "Cooling labor demand: dovish read",
-        "meter": "0 to -1",
-        "tickers": "TLT up"
-      },
-      "in_line": "No consensus found yet; listed by ThriveInMarkets for Tue Jan 5 10:00 ET."
-    },
-    {
-      "date": "2027-01-06",
-      "time": "05:00",
-      "event": "Euro area flash CPI, December",
-      "tier": 3,
-      "unit": "% y/y",
-      "prev": 3.7,
-      "expected": 3.7,
-      "actual": null,
-      "tol": 0.2,
-      "if_higher": {
-        "market": "Hotter: ECB hawkish, yields up",
-        "meter": "0 to +1",
-        "tickers": "EUO, TLT down"
-      },
-      "if_lower": {
-        "market": "Cooler: dovish",
-        "meter": "0 to -1",
-        "tickers": "TLT up"
-      },
-      "in_line": "No consensus found yet."
-    },
-    {
-      "date": "2027-01-06",
-      "time": "08:15",
-      "event": "ADP private payrolls, December",
-      "tier": 2,
-      "unit": "k",
-      "prev": 76,
-      "expected": null,
-      "actual": null,
-      "tol": 40,
-      "if_higher": {
-        "market": "Strong hiring: hawkish into Friday NFP",
-        "meter": "0 to +1",
-        "tickers": "TLT down, XLF up"
-      },
-      "if_lower": {
-        "market": "Weak hiring: dovish",
-        "meter": "0 to -1",
-        "tickers": "TLT up"
-      },
-      "in_line": "No consensus found yet."
-    },
-    {
-      "date": "2027-01-06",
-      "time": "09:45",
-      "event": "S&P Global US services PMI, December (final)",
-      "tier": 3,
-      "unit": "",
-      "prev": 51.7,
-      "expected": null,
-      "actual": null,
-      "tol": 1.0,
-      "if_higher": {
-        "market": "Firmer services: mildly hawkish",
-        "meter": "0 to +1",
-        "tickers": "SPY, TLT"
-      },
-      "if_lower": {
-        "market": "Softer services: mildly dovish",
-        "meter": "0 to -1",
-        "tickers": "SPY, TLT"
-      },
-      "in_line": "Prior 51.7; composite prior 51.3. Overshadowed by ADP and ISM."
-    },
-    {
-      "date": "2027-01-07",
-      "time": "08:30",
-      "event": "US initial jobless claims (week ending Jan 2)",
-      "tier": 2,
-      "unit": "k",
-      "prev": null,
-      "expected": null,
-      "actual": null,
-      "tol": 15,
-      "if_higher": {
-        "market": "Higher claims: labor softening, dovish",
-        "meter": "0 to +1",
-        "tickers": "TLT, QQQ"
-      },
-      "if_lower": {
-        "market": "Lower claims: tight labor, hawkish",
-        "meter": "0 to +1",
-        "tickers": "TLT, QQQ"
-      },
-      "in_line": "No consensus yet; Dec 31 print (cons 190k, prior 181k) sets the base. Pre-NFP."
-    },
-    {
-      "date": "2027-01-07",
-      "time": "08:30",
-      "event": "US trade balance, November",
-      "tier": 3,
-      "unit": "$B",
-      "prev": -120.3,
-      "expected": null,
-      "actual": null,
-      "tol": 10,
-      "if_higher": {
-        "market": "Wider deficit: GDP drag",
-        "meter": "0",
-        "tickers": "broad"
-      },
-      "if_lower": {
-        "market": "Narrower deficit",
-        "meter": "0",
-        "tickers": "broad"
-      },
-      "in_line": "Prior -$120.3B; no consensus yet."
-    },
-    {
-      "date": "2027-01-07",
-      "time": "10:00",
-      "event": "US ISM services PMI, December",
-      "tier": 2,
-      "unit": "index",
-      "prev": 55.8,
-      "expected": null,
-      "actual": null,
-      "tol": 1,
-      "if_higher": {
-        "market": "Firmer services/prices: hawkish",
-        "meter": "0 to +1",
-        "tickers": "TLT down, XLF up"
-      },
-      "if_lower": {
-        "market": "Cooling services: dovish",
-        "meter": "0 to -1",
-        "tickers": "TLT up"
-      },
-      "in_line": "No consensus found yet."
-    },
-    {
-      "date": "2027-01-08",
-      "time": "08:30",
-      "event": "US nonfarm payrolls and unemployment rate, December",
-      "tier": 1,
-      "unit": "k",
-      "prev": -6,
-      "expected": 95,
-      "actual": null,
-      "tol": 50,
-      "if_higher": {
-        "market": "Strong jobs: hawkish ahead of Jan 26-27 FOMC",
-        "meter": "+1 to +2",
-        "tickers": "TLT down, QQQ down"
-      },
-      "if_lower": {
-        "market": "Weak jobs: growth scare, dovish",
-        "meter": "0 to +1",
-        "tickers": "TLT up, XLP up"
-      },
-      "in_line": "Prior Nov payrolls -6k (cons ~90k); Oct revised +144k; unemployment 4.0%; AHE +3.0% y/y. Dec cons +95k, unemployment 4.1% (prior 4.0%); AHE prior +0.2% m/m (TD, single source). BLS release 8:30 ET Jan 8."
-    },
-    {
-      "date": "2027-01-08",
-      "time": "08:30",
-      "event": "Canada employment change and unemployment rate, December",
-      "tier": 2,
-      "unit": "k",
-      "prev": 23.9,
-      "expected": null,
-      "actual": null,
-      "tol": 20,
-      "if_higher": {
-        "market": "Strong jobs: BoC hawkish, CAD up",
-        "meter": "0 to +1",
-        "tickers": "CAD, XIU, banks"
-      },
-      "if_lower": {
-        "market": "Weak jobs: BoC dovish, CAD down",
-        "meter": "0",
-        "tickers": "CAD, XIU, banks"
-      },
-      "in_line": "Prior +23.9k, unemployment 6.4%; no consensus yet. Same time as US payrolls."
-    }
-  ]
+ "_note": "Agenda for the risk meter page. One row per event. 'expected' = consensus; fill 'actual' when it is released and the page marks which scenario happened. tol = how far from expected still counts as 'in line'. 'tickers' = the names most affected. Page marks an event 'Released - data pending' once its time has passed with no actual, and shows a red STALE banner if this file is older than 36 hours. Refreshed by the scheduled Claude task (weekdays ~07:00, 12:00, 17:00 ET).",
+ "updated": "2026-12-30 16:45 ET",
+ "auto_checked": "2026-12-30 16:35 ET",
+ "auto_errors": [],
+ "events": [
+  {
+   "date": "2026-12-29",
+   "time": "09:00",
+   "event": "S&P CoreLogic Case-Shiller 20-city home prices, October (y/y)",
+   "tier": 3,
+   "unit": "%",
+   "prev": 2.6,
+   "expected": 2.4,
+   "actual": null,
+   "tol": 0.3,
+   "if_higher": {
+    "market": "Firmer housing: slightly hawkish for rates",
+    "meter": "0 to +1",
+    "tickers": "homebuilders, XHB"
+   },
+   "if_lower": {
+    "market": "Softer housing: mild dovish read",
+    "meter": "0 to -1",
+    "tickers": "XHB, TLT"
+   },
+   "in_line": "Oct y/y cons 2.4% (prior 2.6%); m/m cons +0.1%. Low-impact, thin holiday liquidity."
+  },
+  {
+   "date": "2026-12-29",
+   "time": "10:30",
+   "event": "Dallas Fed services index, December",
+   "tier": 3,
+   "unit": "index",
+   "prev": null,
+   "expected": null,
+   "actual": null,
+   "tol": 5,
+   "if_higher": {
+    "market": "Firmer services activity",
+    "meter": "0",
+    "tickers": "broad"
+   },
+   "if_lower": {
+    "market": "Softer services activity",
+    "meter": "0",
+    "tickers": "broad"
+   },
+   "in_line": "Low-impact regional survey; no consensus yet."
+  },
+  {
+   "date": "2026-12-29",
+   "time": "13:00",
+   "event": "US 7-year note auction",
+   "tier": 3,
+   "unit": "%",
+   "prev": null,
+   "expected": null,
+   "actual": null,
+   "tol": null,
+   "if_higher": {
+    "market": "Tail: weak demand, yields up",
+    "meter": "0 to +1",
+    "tickers": "TLT down, QQQ down"
+   },
+   "if_lower": {
+    "market": "Strong demand: yields ease",
+    "meter": "0",
+    "tickers": "TLT up"
+   },
+   "in_line": "Follows 2y/5y auctions Dec 28; FOMC minutes Dec 30 2:00 pm ET. Thin holiday liquidity."
+  },
+  {
+   "date": "2026-12-30",
+   "time": "All day",
+   "event": "German markets early close (last trading day of 2026); London/Euronext early close Dec 31",
+   "tier": 3,
+   "unit": "",
+   "prev": null,
+   "expected": null,
+   "actual": null,
+   "tol": null,
+   "if_higher": {
+    "market": "",
+    "meter": "0",
+    "tickers": ""
+   },
+   "if_lower": {
+    "market": "",
+    "meter": "0",
+    "tickers": ""
+   },
+   "in_line": "Thin year-end liquidity in Europe."
+  },
+  {
+   "date": "2026-12-30",
+   "time": "09:45",
+   "event": "US Chicago PMI, December",
+   "tier": 3,
+   "unit": "index",
+   "prev": 57.4,
+   "expected": 56.6,
+   "actual": 53.9,
+   "tol": 2,
+   "if_higher": {
+    "market": "Firmer Midwest factory activity",
+    "meter": "0",
+    "tickers": "XLI"
+   },
+   "if_lower": {
+    "market": "Softer factory activity",
+    "meter": "0",
+    "tickers": "XLI"
+   },
+   "in_line": "Dec actual 53.9 vs cons 56.6 (prior 57.4): miss, still above 50 for a 4th month; prices paid fell 11 pts to lowest since March."
+  },
+  {
+   "date": "2026-12-30",
+   "time": "10:30",
+   "event": "US EIA crude oil inventories, week ending Dec 25",
+   "tier": 3,
+   "unit": "m bbl",
+   "prev": null,
+   "expected": null,
+   "actual": null,
+   "tol": null,
+   "if_higher": {
+    "market": "Bigger build: crude softer, energy lags",
+    "meter": "0",
+    "tickers": "XLE, XOM, OXY"
+   },
+   "if_lower": {
+    "market": "Bigger draw: crude firmer",
+    "meter": "0",
+    "tickers": "XLE, XOM, OXY"
+   },
+   "in_line": "Consensus not confirmed; oil-sensitive names react to the draw/build."
+  },
+  {
+   "date": "2026-12-30",
+   "time": "14:00",
+   "event": "FOMC minutes, December 8-9 meeting (2:00 pm ET)",
+   "tier": 2,
+   "unit": "text",
+   "prev": null,
+   "expected": null,
+   "actual": "Hawkish",
+   "tol": null,
+   "if_higher": {
+    "market": "Hawkish tone: fewer cuts priced",
+    "meter": "+1",
+    "tickers": "TLT, QQQ down; UUP up"
+   },
+   "if_lower": {
+    "market": "Dovish tone: easing bias",
+    "meter": "-1",
+    "tickers": "TLT, QQQ up"
+   },
+   "in_line": "Minutes of the Dec meeting; thin holiday liquidity can amplify the reaction. Time per usual 2:00 pm ET schedule (Newsquawk lists minutes for Wed Dec 30).",
+   "result": "Hawkish: all officials backed the Dec hike; almost all see more increases needed",
+   "result_note": "Per Bloomberg: S&P 500, Nasdaq 100 and Dow each about -1.1% late afternoon (worst close since Dec 15/22); 10y ~5.06%; dollar index highest in ~21 months; gold -0.6% to ~16-month low; Nvidia -2.9%; WTI -3.3%.",
+   "actual_src": "Bloomberg via swissinfo, Dec 30"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "20:30",
+   "event": "China official manufacturing/non-manufacturing PMI, December (Dec 31 Beijing; TradingEconomics cons mfg 49.4, non-mfg 49.7)",
+   "tier": 3,
+   "unit": "index",
+   "prev": null,
+   "expected": 49.4,
+   "actual": null,
+   "tol": 0.3,
+   "if_higher": {
+    "market": "Firmer China demand: metals, copper, semis supported",
+    "meter": "0 to -1",
+    "tickers": "FCX, SCCO, copper miners"
+   },
+   "if_lower": {
+    "market": "Weaker China demand: metals and cyclicals soft",
+    "meter": "0 to +1",
+    "tickers": "FCX, SCCO, copper miners"
+   },
+   "in_line": "Consensus per TradingEconomics: mfg 49.4, non-mfg 49.7; 50 is the expansion line. Newsquawk lists NBS PMIs for Thu Dec 31 Beijing time."
+  },
+  {
+   "date": "2026-12-31",
+   "time": "All day",
+   "event": "Year-end session; US markets closed Jan 1 (New Year's Day)",
+   "tier": 3,
+   "unit": "",
+   "prev": null,
+   "expected": null,
+   "actual": null,
+   "tol": 0,
+   "if_higher": {
+    "market": "Thin liquidity, year-end rebalancing",
+    "meter": "0",
+    "tickers": "broad"
+   },
+   "if_lower": {
+    "market": "Thin liquidity, year-end rebalancing",
+    "meter": "0",
+    "tickers": "broad"
+   },
+   "in_line": "Low-volume session; gaps possible."
+  },
+  {
+   "date": "2026-12-31",
+   "time": "08:30",
+   "event": "US initial jobless claims (week ending Dec 26)",
+   "tier": 2,
+   "unit": "k",
+   "prev": 181,
+   "expected": 190,
+   "actual": null,
+   "tol": 8,
+   "if_higher": {
+    "market": "Higher claims: cooler labor",
+    "meter": "0 to -1",
+    "tickers": "TLT up"
+   },
+   "if_lower": {
+    "market": "Low claims: hawkish",
+    "meter": "0 to +1",
+    "tickers": "TLT down"
+   },
+   "in_line": "Prior 181k (week ending Dec 13); no consensus yet. Year-end thin liquidity. Newsquawk lists claims (Dec 26 week) for Thu Dec 31."
+  },
+  {
+   "date": "2026-12-31",
+   "time": "14:00",
+   "event": "US bond market early close (SIFMA); Tokyo, Frankfurt, Zurich closed",
+   "tier": 3,
+   "unit": "",
+   "prev": null,
+   "expected": null,
+   "actual": null,
+   "tol": null,
+   "if_higher": {
+    "market": "",
+    "meter": "0",
+    "tickers": ""
+   },
+   "if_lower": {
+    "market": "",
+    "meter": "0",
+    "tickers": ""
+   },
+   "in_line": "Thin year-end liquidity; window-dressing and rebalancing flows can move rates late in the session."
+  },
+  {
+   "date": "2027-01-01",
+   "time": "All day",
+   "event": "New Year's Day: global markets closed",
+   "tier": 3,
+   "unit": "",
+   "prev": null,
+   "expected": null,
+   "actual": null,
+   "tol": 0,
+   "if_higher": {
+    "market": "Thin liquidity, year-end rebalancing",
+    "meter": "0",
+    "tickers": "broad"
+   },
+   "if_lower": {
+    "market": "Thin liquidity, year-end rebalancing",
+    "meter": "0",
+    "tickers": "broad"
+   },
+   "in_line": "Low-volume session; gaps possible."
+  },
+  {
+   "date": "2027-01-03",
+   "time": "20:45",
+   "event": "China RatingDog manufacturing PMI, December (Jan 4 Beijing)",
+   "tier": 3,
+   "unit": "index",
+   "prev": 51.6,
+   "expected": 51.1,
+   "actual": null,
+   "tol": 0.5,
+   "if_higher": {
+    "market": "Firmer China factory demand: supports metals, semis",
+    "meter": "0 to -1",
+    "tickers": "FXI, copper, SOXX"
+   },
+   "if_lower": {
+    "market": "Softer China demand: metals and cyclicals lean lower",
+    "meter": "0 to +1",
+    "tickers": "FXI, copper, silver"
+   },
+   "in_line": "Cons 51.1 vs prior 51.6. Low-impact; first read of 2027 for Asia."
+  },
+  {
+   "date": "2027-01-04",
+   "time": "09:30",
+   "event": "S&P Global Canada manufacturing PMI, December",
+   "tier": 3,
+   "unit": "index",
+   "prev": null,
+   "expected": null,
+   "actual": null,
+   "tol": 1.5,
+   "if_higher": {
+    "market": "Firmer Canadian factory activity: mildly CAD supportive",
+    "meter": "0",
+    "tickers": "EWC, XIC"
+   },
+   "if_lower": {
+    "market": "Softer Canadian factory activity",
+    "meter": "0",
+    "tickers": "EWC, XIC"
+   },
+   "in_line": "Consensus not yet published; low impact, first session of 2027 (US markets open Jan 4)."
+  },
+  {
+   "date": "2027-01-04",
+   "time": "09:45",
+   "event": "S&P Global US manufacturing PMI, December (final)",
+   "tier": 3,
+   "unit": "index",
+   "prev": 52.2,
+   "expected": null,
+   "actual": null,
+   "tol": 1.0,
+   "if_higher": {
+    "market": "Firmer factory activity: mildly hawkish",
+    "meter": "0 to +1",
+    "tickers": "industrials, XLI"
+   },
+   "if_lower": {
+    "market": "Softer factory activity: mildly dovish",
+    "meter": "0 to -1",
+    "tickers": "XLI, TLT"
+   },
+   "in_line": "Final print of flash; prior 52.2. Low impact ahead of ISM Jan 5."
+  },
+  {
+   "date": "2027-01-05",
+   "time": "10:00",
+   "event": "US ISM manufacturing PMI, December",
+   "tier": 2,
+   "unit": "index",
+   "prev": 55.4,
+   "expected": 54.7,
+   "actual": null,
+   "tol": 1,
+   "if_higher": {
+    "market": "Firmer factory activity/prices: hawkish for rates",
+    "meter": "0 to +1",
+    "tickers": "TLT down, XLI up"
+   },
+   "if_lower": {
+    "market": "Cooling manufacturing: dovish read",
+    "meter": "0 to -1",
+    "tickers": "TLT up, XLI down"
+   },
+   "in_line": "Prior 55.4 (Nov, 11th straight month of expansion; cons was 55.0). No December consensus found yet. Date moved to Tue Jan 5 10:00 ET per ThriveInMarkets and FinanceCalendar listings."
+  },
+  {
+   "date": "2027-01-05",
+   "time": "10:00",
+   "event": "US JOLTS job openings, November",
+   "tier": 2,
+   "unit": "m",
+   "prev": 7.74,
+   "expected": null,
+   "actual": null,
+   "tol": 0.3,
+   "if_higher": {
+    "market": "Tight labor demand: hawkish for rates",
+    "meter": "0 to +1",
+    "tickers": "TLT down, UUP up"
+   },
+   "if_lower": {
+    "market": "Cooling labor demand: dovish read",
+    "meter": "0 to -1",
+    "tickers": "TLT up"
+   },
+   "in_line": "No consensus found yet; listed by ThriveInMarkets for Tue Jan 5 10:00 ET."
+  },
+  {
+   "date": "2027-01-06",
+   "time": "05:00",
+   "event": "Euro area flash CPI, December",
+   "tier": 3,
+   "unit": "% y/y",
+   "prev": 3.7,
+   "expected": 3.7,
+   "actual": null,
+   "tol": 0.2,
+   "if_higher": {
+    "market": "Hotter: ECB hawkish, yields up",
+    "meter": "0 to +1",
+    "tickers": "EUO, TLT down"
+   },
+   "if_lower": {
+    "market": "Cooler: dovish",
+    "meter": "0 to -1",
+    "tickers": "TLT up"
+   },
+   "in_line": "No consensus found yet."
+  },
+  {
+   "date": "2027-01-06",
+   "time": "08:15",
+   "event": "ADP private payrolls, December",
+   "tier": 2,
+   "unit": "k",
+   "prev": 76,
+   "expected": null,
+   "actual": null,
+   "tol": 40,
+   "if_higher": {
+    "market": "Strong hiring: hawkish into Friday NFP",
+    "meter": "0 to +1",
+    "tickers": "TLT down, XLF up"
+   },
+   "if_lower": {
+    "market": "Weak hiring: dovish",
+    "meter": "0 to -1",
+    "tickers": "TLT up"
+   },
+   "in_line": "No consensus found yet."
+  },
+  {
+   "date": "2027-01-06",
+   "time": "09:45",
+   "event": "S&P Global US services PMI, December (final)",
+   "tier": 3,
+   "unit": "",
+   "prev": 51.7,
+   "expected": null,
+   "actual": null,
+   "tol": 1.0,
+   "if_higher": {
+    "market": "Firmer services: mildly hawkish",
+    "meter": "0 to +1",
+    "tickers": "SPY, TLT"
+   },
+   "if_lower": {
+    "market": "Softer services: mildly dovish",
+    "meter": "0 to -1",
+    "tickers": "SPY, TLT"
+   },
+   "in_line": "Prior 51.7; composite prior 51.3. Overshadowed by ADP and ISM."
+  },
+  {
+   "date": "2027-01-07",
+   "time": "08:30",
+   "event": "US initial jobless claims (week ending Jan 2)",
+   "tier": 2,
+   "unit": "k",
+   "prev": null,
+   "expected": null,
+   "actual": null,
+   "tol": 15,
+   "if_higher": {
+    "market": "Higher claims: labor softening, dovish",
+    "meter": "0 to +1",
+    "tickers": "TLT, QQQ"
+   },
+   "if_lower": {
+    "market": "Lower claims: tight labor, hawkish",
+    "meter": "0 to +1",
+    "tickers": "TLT, QQQ"
+   },
+   "in_line": "No consensus yet; Dec 31 print (cons 190k, prior 181k) sets the base. Pre-NFP."
+  },
+  {
+   "date": "2027-01-07",
+   "time": "08:30",
+   "event": "US trade balance, November",
+   "tier": 3,
+   "unit": "$B",
+   "prev": -120.3,
+   "expected": null,
+   "actual": null,
+   "tol": 10,
+   "if_higher": {
+    "market": "Wider deficit: GDP drag",
+    "meter": "0",
+    "tickers": "broad"
+   },
+   "if_lower": {
+    "market": "Narrower deficit",
+    "meter": "0",
+    "tickers": "broad"
+   },
+   "in_line": "Prior -$120.3B; no consensus yet."
+  },
+  {
+   "date": "2027-01-07",
+   "time": "10:00",
+   "event": "US ISM services PMI, December",
+   "tier": 2,
+   "unit": "index",
+   "prev": 55.8,
+   "expected": null,
+   "actual": null,
+   "tol": 1,
+   "if_higher": {
+    "market": "Firmer services/prices: hawkish",
+    "meter": "0 to +1",
+    "tickers": "TLT down, XLF up"
+   },
+   "if_lower": {
+    "market": "Cooling services: dovish",
+    "meter": "0 to -1",
+    "tickers": "TLT up"
+   },
+   "in_line": "No consensus found yet."
+  },
+  {
+   "date": "2027-01-08",
+   "time": "08:30",
+   "event": "US nonfarm payrolls and unemployment rate, December",
+   "tier": 1,
+   "unit": "k",
+   "prev": -6,
+   "expected": 95,
+   "actual": null,
+   "tol": 50,
+   "if_higher": {
+    "market": "Strong jobs: hawkish ahead of Jan 26-27 FOMC",
+    "meter": "+1 to +2",
+    "tickers": "TLT down, QQQ down"
+   },
+   "if_lower": {
+    "market": "Weak jobs: growth scare, dovish",
+    "meter": "0 to +1",
+    "tickers": "TLT up, XLP up"
+   },
+   "in_line": "Prior Nov payrolls -6k (cons ~90k); Oct revised +144k; unemployment 4.0%; AHE +3.0% y/y. Dec cons +95k, unemployment 4.1% (prior 4.0%); AHE prior +0.2% m/m (TD, single source). BLS release 8:30 ET Jan 8."
+  },
+  {
+   "date": "2027-01-08",
+   "time": "08:30",
+   "event": "Canada employment change and unemployment rate, December",
+   "tier": 2,
+   "unit": "k",
+   "prev": 23.9,
+   "expected": null,
+   "actual": null,
+   "tol": 20,
+   "if_higher": {
+    "market": "Strong jobs: BoC hawkish, CAD up",
+    "meter": "0 to +1",
+    "tickers": "CAD, XIU, banks"
+   },
+   "if_lower": {
+    "market": "Weak jobs: BoC dovish, CAD down",
+    "meter": "0",
+    "tickers": "CAD, XIU, banks"
+   },
+   "in_line": "Prior +23.9k, unemployment 6.4%; no consensus yet. Same time as US payrolls."
+  }
+ ]
 }
