@@ -1,7 +1,7 @@
 {
  "fetch_errors": {},
- "updated": "2026-12-30 07:21 ET",
- "updated_iso": "2026-12-30T07:21:27.216527-05:00",
+ "updated": "2026-12-30 07:36 ET",
+ "updated_iso": "2026-12-30T07:36:27.051791-05:00",
  "gauge": 32,
  "zone": "Yellow",
  "contrarian": false,
@@ -22,7 +22,7 @@
    "key": "trend",
    "name": "Market trend & breadth",
    "weight": 25,
-   "score": 29.3
+   "score": 29.1
   },
   {
    "key": "sent",
@@ -34,7 +34,7 @@
  "horizon": [
   {
    "name": "Correction (-10%) within 3 months",
-   "score": 31
+   "score": 30
   },
   {
    "name": "Bear market (-20%) within 6 months",
@@ -278,11 +278,11 @@
    "id": "i20",
    "pillar": "trend",
    "name": "Copper/gold ratio, 6-month change (%)",
-   "value": 3.4,
+   "value": 3.67,
    "benign": 5,
    "danger": -15,
-   "score": 8.0,
-   "source": "Yahoo HG=F/GC=F 30 Dec 07:10 ET",
+   "score": 6.7,
+   "source": "Yahoo HG=F/GC=F 30 Dec 07:26 ET",
    "stale": false,
    "why": "Falling = growth scare"
   },
@@ -306,7 +306,7 @@
    "benign": 14,
    "danger": 35,
    "score": 7.6,
-   "source": "Yahoo ^VIX 30 Dec 07:06 ET",
+   "source": "Yahoo ^VIX 30 Dec 07:21 ET",
    "stale": false,
    "why": "Wall Street fear gauge"
   },
@@ -318,7 +318,7 @@
    "benign": 0.85,
    "danger": 1.1,
    "score": 0.0,
-   "source": "Yahoo ^VIX/^VIX3M 30 Dec 07:06 ET",
+   "source": "Yahoo ^VIX/^VIX3M 30 Dec 07:21 ET",
    "stale": false,
    "why": "Above 1 = panic right now"
   },
