@@ -1,7 +1,7 @@
 {
  "fetch_errors": {},
- "updated": "2026-12-31 16:20 ET",
- "updated_iso": "2026-12-31T16:20:58.872585-05:00",
+ "updated": "2026-12-31 16:35 ET",
+ "updated_iso": "2026-12-31T16:35:59.099917-05:00",
  "gauge": 36,
  "zone": "Yellow",
  "contrarian": false,
@@ -28,7 +28,7 @@
    "key": "sent",
    "name": "Volatility & sentiment",
    "weight": 20,
-   "score": 39.5
+   "score": 39.7
   }
  ],
  "horizon": [
@@ -222,7 +222,7 @@
    "benign": 8,
    "danger": -8,
    "score": 61.7,
-   "source": "Yahoo ^GSPC 31 Dec 16:20 ET",
+   "source": "Yahoo ^GSPC 31 Dec 16:30 ET",
    "stale": false,
    "why": "Below the 200-day = bear trend"
   },
@@ -234,7 +234,7 @@
    "benign": 0,
    "danger": -20,
    "score": 35.4,
-   "source": "Yahoo ^GSPC 31 Dec 16:20 ET",
+   "source": "Yahoo ^GSPC 31 Dec 16:30 ET",
    "stale": false,
    "why": "-10 = correction, -20 = bear market"
   },
@@ -246,7 +246,7 @@
    "benign": 0,
    "danger": -20,
    "score": 56.3,
-   "source": "Yahoo ^IXIC 31 Dec 16:20 ET",
+   "source": "Yahoo ^IXIC 31 Dec 16:35 ET",
    "stale": false,
    "why": "Health of the AI/tech leaders"
   },
@@ -254,7 +254,7 @@
    "id": "i18",
    "pillar": "trend",
    "name": "Equal-weight vs cap-weight S&P, 3m (%)",
-   "value": 7.8,
+   "value": 7.79,
    "benign": 2,
    "danger": -5,
    "score": 0.0,
@@ -302,11 +302,11 @@
    "id": "i22",
    "pillar": "sent",
    "name": "VIX",
-   "value": 17.57,
+   "value": 17.69,
    "benign": 14,
    "danger": 35,
-   "score": 17.0,
-   "source": "Yahoo ^VIX 31 Dec 16:05 ET",
+   "score": 17.6,
+   "source": "Yahoo ^VIX 31 Dec 16:15 ET",
    "stale": false,
    "why": "Wall Street fear gauge"
   },
@@ -314,11 +314,11 @@
    "id": "i23",
    "pillar": "sent",
    "name": "VIX / 3-month VIX",
-   "value": 0.891,
+   "value": 0.893,
    "benign": 0.85,
    "danger": 1.1,
-   "score": 16.4,
-   "source": "Yahoo ^VIX/^VIX3M 31 Dec 16:05 ET",
+   "score": 17.2,
+   "source": "Yahoo ^VIX/^VIX3M 31 Dec 16:15 ET",
    "stale": false,
    "why": "Above 1 = panic right now"
   },
