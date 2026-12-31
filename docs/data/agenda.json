@@ -1,75 +1,9 @@
 {
  "_note": "Agenda for the risk meter page. One row per event. 'expected' = consensus; fill 'actual' when it is released and the page marks which scenario happened. tol = how far from expected still counts as 'in line'. 'tickers' = the names most affected. Page marks an event 'Released - data pending' once its time has passed with no actual, and shows a red STALE banner if this file is older than 36 hours. Refreshed by the scheduled Claude task (weekdays ~07:00, 12:00, 17:00 ET).",
- "updated": "2026-12-30 16:45 ET",
- "auto_checked": "2026-12-31 06:36 ET",
+ "updated": "2026-12-31 06:40 ET",
+ "auto_checked": "2026-12-31 06:40 ET",
  "auto_errors": [],
  "events": [
-  {
-   "date": "2026-12-29",
-   "time": "09:00",
-   "event": "S&P CoreLogic Case-Shiller 20-city home prices, October (y/y)",
-   "tier": 3,
-   "unit": "%",
-   "prev": 2.6,
-   "expected": 2.4,
-   "actual": null,
-   "tol": 0.3,
-   "if_higher": {
-    "market": "Firmer housing: slightly hawkish for rates",
-    "meter": "0 to +1",
-    "tickers": "homebuilders, XHB"
-   },
-   "if_lower": {
-    "market": "Softer housing: mild dovish read",
-    "meter": "0 to -1",
-    "tickers": "XHB, TLT"
-   },
-   "in_line": "Oct y/y cons 2.4% (prior 2.6%); m/m cons +0.1%. Low-impact, thin holiday liquidity."
-  },
-  {
-   "date": "2026-12-29",
-   "time": "10:30",
-   "event": "Dallas Fed services index, December",
-   "tier": 3,
-   "unit": "index",
-   "prev": null,
-   "expected": null,
-   "actual": null,
-   "tol": 5,
-   "if_higher": {
-    "market": "Firmer services activity",
-    "meter": "0",
-    "tickers": "broad"
-   },
-   "if_lower": {
-    "market": "Softer services activity",
-    "meter": "0",
-    "tickers": "broad"
-   },
-   "in_line": "Low-impact regional survey; no consensus yet."
-  },
-  {
-   "date": "2026-12-29",
-   "time": "13:00",
-   "event": "US 7-year note auction",
-   "tier": 3,
-   "unit": "%",
-   "prev": null,
-   "expected": null,
-   "actual": null,
-   "tol": null,
-   "if_higher": {
-    "market": "Tail: weak demand, yields up",
-    "meter": "0 to +1",
-    "tickers": "TLT down, QQQ down"
-   },
-   "if_lower": {
-    "market": "Strong demand: yields ease",
-    "meter": "0",
-    "tickers": "TLT up"
-   },
-   "in_line": "Follows 2y/5y auctions Dec 28; FOMC minutes Dec 30 2:00 pm ET. Thin holiday liquidity."
-  },
   {
    "date": "2026-12-30",
    "time": "All day",
@@ -120,9 +54,9 @@
    "event": "US EIA crude oil inventories, week ending Dec 25",
    "tier": 3,
    "unit": "m bbl",
-   "prev": null,
+   "prev": 0.8,
    "expected": null,
-   "actual": null,
+   "actual": 5.0,
    "tol": null,
    "if_higher": {
     "market": "Bigger build: crude softer, energy lags",
@@ -134,7 +68,8 @@
     "meter": "0",
     "tickers": "XLE, XOM, OXY"
    },
-   "in_line": "Consensus not confirmed; oil-sensitive names react to the draw/build."
+   "in_line": "Week to Dec 25: crude +5.0M bbl per Earnings Whispers 'prior' on the Jan 6 release (single source); prior week +0.8M vs -0.8M cons. Consensus not found.",
+   "actual_src": "Earnings Whispers calendar (prior for Jan 1 week listed as +5.0M bbl)"
   },
   {
    "date": "2026-12-30",
@@ -167,7 +102,7 @@
    "event": "China official manufacturing/non-manufacturing PMI, December (Dec 31 Beijing; TradingEconomics cons mfg 49.4, non-mfg 49.7)",
    "tier": 3,
    "unit": "index",
-   "prev": null,
+   "prev": 49.4,
    "expected": 49.4,
    "actual": null,
    "tol": 0.3,
@@ -181,7 +116,7 @@
     "meter": "0 to +1",
     "tickers": "FCX, SCCO, copper miners"
    },
-   "in_line": "Consensus per TradingEconomics: mfg 49.4, non-mfg 49.7; 50 is the expansion line. Newsquawk lists NBS PMIs for Thu Dec 31 Beijing time."
+   "in_line": "Nov actual: mfg 49.4, non-mfg 49.7 (NBS). Dec cons mfg 49.4, non-mfg 49.7 (TradingEconomics). Dec actual not yet verified; 50 is the expansion line."
   },
   {
    "date": "2026-12-31",
@@ -338,6 +273,28 @@
    "in_line": "Final print of flash; prior 52.2. Low impact ahead of ISM Jan 5."
   },
   {
+   "date": "2027-01-04",
+   "time": "10:00",
+   "event": "US construction spending, November",
+   "tier": 3,
+   "unit": "%",
+   "prev": null,
+   "expected": null,
+   "actual": null,
+   "tol": 0.3,
+   "if_higher": {
+    "market": "Firmer building activity",
+    "meter": "0",
+    "tickers": "XHB, homebuilders"
+   },
+   "if_lower": {
+    "market": "Softer building activity",
+    "meter": "0",
+    "tickers": "XHB"
+   },
+   "in_line": "Low impact; no consensus found. Census release 10:00 ET."
+  },
+  {
    "date": "2027-01-05",
    "time": "10:00",
    "event": "US ISM manufacturing PMI, December",
@@ -448,6 +405,28 @@
    "in_line": "Prior 51.7; composite prior 51.3. Overshadowed by ADP and ISM."
   },
   {
+   "date": "2027-01-06",
+   "time": "10:30",
+   "event": "US EIA crude oil inventories, week ending Jan 1",
+   "tier": 3,
+   "unit": "m bbl",
+   "prev": 5.0,
+   "expected": null,
+   "actual": null,
+   "tol": 3,
+   "if_higher": {
+    "market": "Bigger build: crude softer, energy lags",
+    "meter": "0",
+    "tickers": "XLE, XOM, OXY"
+   },
+   "if_lower": {
+    "market": "Bigger draw: crude firmer",
+    "meter": "0",
+    "tickers": "XLE, XOM, OXY"
+   },
+   "in_line": "Prior week crude +5.0M bbl (Earnings Whispers); consensus not confirmed."
+  },
+  {
    "date": "2027-01-07",
    "time": "08:30",
    "event": "US initial jobless claims (week ending Jan 2)",
@@ -512,6 +491,28 @@
     "tickers": "TLT up"
    },
    "in_line": "No consensus found yet."
+  },
+  {
+   "date": "2027-01-07",
+   "time": "10:00",
+   "event": "US factory orders, November",
+   "tier": 3,
+   "unit": "%",
+   "prev": 1.0,
+   "expected": null,
+   "actual": null,
+   "tol": 0.5,
+   "if_higher": {
+    "market": "Firm orders: mildly hawkish",
+    "meter": "0",
+    "tickers": "XLI"
+   },
+   "if_lower": {
+    "market": "Soft orders: mild dovish read",
+    "meter": "0",
+    "tickers": "XLI"
+   },
+   "in_line": "Prior +1.0% (Earnings Whispers); no consensus found."
   },
   {
    "date": "2027-01-08",
