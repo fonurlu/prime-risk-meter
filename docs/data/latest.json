@@ -1,7 +1,7 @@
 {
  "fetch_errors": {},
- "updated": "2026-12-31 13:20 ET",
- "updated_iso": "2026-12-31T13:20:46.328948-05:00",
+ "updated": "2026-12-31 13:35 ET",
+ "updated_iso": "2026-12-31T13:35:47.020703-05:00",
  "gauge": 37,
  "zone": "Yellow",
  "contrarian": false,
@@ -16,19 +16,19 @@
    "key": "credit",
    "name": "Credit & liquidity",
    "weight": 25,
-   "score": 25.2
+   "score": 25.6
   },
   {
    "key": "trend",
    "name": "Market trend & breadth",
    "weight": 25,
-   "score": 36.5
+   "score": 35.9
   },
   {
    "key": "sent",
    "name": "Volatility & sentiment",
    "weight": 20,
-   "score": 45.4
+   "score": 45.2
   }
  ],
  "horizon": [
@@ -42,7 +42,7 @@
   },
   {
    "name": "Recession within 12 months",
-   "score": 35
+   "score": 36
   }
  ],
  "indicators": [
@@ -158,11 +158,11 @@
    "id": "i10",
    "pillar": "credit",
    "name": "Junk vs Treasuries, 3-month change (%)",
-   "value": -2.01,
+   "value": -2.0,
    "benign": 1.0,
    "danger": -5.0,
-   "score": 50.2,
-   "source": "Yahoo HYG/IEF 31 Dec 13:20 ET",
+   "score": 50.0,
+   "source": "Yahoo HYG/IEF 31 Dec 13:35 ET",
    "stale": false,
    "why": "Junk bonds lagging Treasuries = risk-off"
   },
@@ -194,11 +194,11 @@
    "id": "i13",
    "pillar": "credit",
    "name": "MOVE bond volatility",
-   "value": 97.88,
+   "value": 99.33,
    "benign": 80,
    "danger": 140,
-   "score": 29.8,
-   "source": "Yahoo ^MOVE 31 Dec 13:02 ET",
+   "score": 32.2,
+   "source": "Yahoo ^MOVE 31 Dec 13:17 ET",
    "stale": false,
    "why": "Bond-market fear"
   },
@@ -218,11 +218,11 @@
    "id": "i15",
    "pillar": "trend",
    "name": "S&P 500 vs 200-day average (%)",
-   "value": -2.37,
+   "value": -2.19,
    "benign": 8,
    "danger": -8,
-   "score": 64.8,
-   "source": "Yahoo ^GSPC 31 Dec 13:20 ET",
+   "score": 63.7,
+   "source": "Yahoo ^GSPC 31 Dec 13:35 ET",
    "stale": false,
    "why": "Below the 200-day = bear trend"
   },
@@ -230,11 +230,11 @@
    "id": "i16",
    "pillar": "trend",
    "name": "S&P 500 drawdown from 1-yr high (%)",
-   "value": -7.54,
+   "value": -7.37,
    "benign": 0,
    "danger": -20,
-   "score": 37.7,
-   "source": "Yahoo ^GSPC 31 Dec 13:20 ET",
+   "score": 36.9,
+   "source": "Yahoo ^GSPC 31 Dec 13:35 ET",
    "stale": false,
    "why": "-10 = correction, -20 = bear market"
   },
@@ -242,11 +242,11 @@
    "id": "i17",
    "pillar": "trend",
    "name": "Nasdaq drawdown from 1-yr high (%)",
-   "value": -11.86,
+   "value": -11.66,
    "benign": 0,
    "danger": -20,
-   "score": 59.3,
-   "source": "Yahoo ^IXIC 31 Dec 13:20 ET",
+   "score": 58.3,
+   "source": "Yahoo ^IXIC 31 Dec 13:35 ET",
    "stale": false,
    "why": "Health of the AI/tech leaders"
   },
@@ -254,11 +254,11 @@
    "id": "i18",
    "pillar": "trend",
    "name": "Equal-weight vs cap-weight S&P, 3m (%)",
-   "value": 7.89,
+   "value": 7.83,
    "benign": 2,
    "danger": -5,
    "score": 0.0,
-   "source": "Yahoo RSP/SPY 31 Dec 13:20 ET",
+   "source": "Yahoo RSP/SPY 31 Dec 13:35 ET",
    "stale": false,
    "why": "A narrow market is fragile"
   },
@@ -266,11 +266,11 @@
    "id": "i19",
    "pillar": "trend",
    "name": "Equal-weight S&P vs 200-day (%)",
-   "value": 0.62,
+   "value": 0.74,
    "benign": 8,
    "danger": -8,
-   "score": 46.1,
-   "source": "Yahoo RSP 31 Dec 13:20 ET",
+   "score": 45.4,
+   "source": "Yahoo RSP 31 Dec 13:35 ET",
    "stale": false,
    "why": "Breadth of the market"
   },
@@ -290,11 +290,11 @@
    "id": "i21",
    "pillar": "trend",
    "name": "TSX vs 200-day average (%)",
-   "value": 0.37,
+   "value": 0.44,
    "benign": 8,
    "danger": -8,
-   "score": 47.7,
-   "source": "Yahoo ^GSPTSE 31 Dec 13:20 ET",
+   "score": 47.2,
+   "source": "Yahoo ^GSPTSE 31 Dec 13:35 ET",
    "stale": false,
    "why": "Canadian market trend"
   },
@@ -302,11 +302,11 @@
    "id": "i22",
    "pillar": "sent",
    "name": "VIX",
-   "value": 19.15,
+   "value": 19.18,
    "benign": 14,
    "danger": 35,
-   "score": 24.5,
-   "source": "Yahoo ^VIX 31 Dec 13:05 ET",
+   "score": 24.7,
+   "source": "Yahoo ^VIX 31 Dec 13:20 ET",
    "stale": false,
    "why": "Wall Street fear gauge"
   },
@@ -314,11 +314,11 @@
    "id": "i23",
    "pillar": "sent",
    "name": "VIX / 3-month VIX",
-   "value": 0.94,
+   "value": 0.939,
    "benign": 0.85,
    "danger": 1.1,
-   "score": 36.0,
-   "source": "Yahoo ^VIX/^VIX3M 31 Dec 13:05 ET",
+   "score": 35.6,
+   "source": "Yahoo ^VIX/^VIX3M 31 Dec 13:20 ET",
    "stale": false,
    "why": "Above 1 = panic right now"
   },
@@ -338,10 +338,10 @@
    "id": "i25",
    "pillar": "sent",
    "name": "CNN Fear & Greed (0-100)",
-   "value": 39.1,
+   "value": 39.4,
    "benign": 75,
    "danger": 5,
-   "score": 51.3,
+   "score": 50.9,
    "source": "CNN 31 Dec",
    "stale": false,
    "why": "Below 25 = extreme fear"
