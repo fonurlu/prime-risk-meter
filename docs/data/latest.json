@@ -1,7 +1,7 @@
 {
  "fetch_errors": {},
- "updated": "2026-12-31 04:52 ET",
- "updated_iso": "2026-12-31T04:52:21.163812-05:00",
+ "updated": "2026-12-31 05:07 ET",
+ "updated_iso": "2026-12-31T05:07:21.109459-05:00",
  "gauge": 35,
  "zone": "Yellow",
  "contrarian": false,
@@ -28,7 +28,7 @@
    "key": "sent",
    "name": "Volatility & sentiment",
    "weight": 20,
-   "score": 41.4
+   "score": 41.0
   }
  ],
  "horizon": [
@@ -302,11 +302,11 @@
    "id": "i22",
    "pillar": "sent",
    "name": "VIX",
-   "value": 17.71,
+   "value": 17.63,
    "benign": 14,
    "danger": 35,
-   "score": 17.7,
-   "source": "Yahoo ^VIX 31 Dec 04:37 ET",
+   "score": 17.3,
+   "source": "Yahoo ^VIX 31 Dec 04:52 ET",
    "stale": false,
    "why": "Wall Street fear gauge"
   },
@@ -314,11 +314,11 @@
    "id": "i23",
    "pillar": "sent",
    "name": "VIX / 3-month VIX",
-   "value": 0.926,
+   "value": 0.922,
    "benign": 0.85,
    "danger": 1.1,
-   "score": 30.4,
-   "source": "Yahoo ^VIX/^VIX3M 31 Dec 04:37 ET",
+   "score": 28.8,
+   "source": "Yahoo ^VIX/^VIX3M 31 Dec 04:52 ET",
    "stale": false,
    "why": "Above 1 = panic right now"
   },
