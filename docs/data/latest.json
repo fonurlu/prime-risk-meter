@@ -1,7 +1,7 @@
 {
  "fetch_errors": {},
- "updated": "2026-12-31 08:50 ET",
- "updated_iso": "2026-12-31T08:50:56.329757-05:00",
+ "updated": "2026-12-31 09:06 ET",
+ "updated_iso": "2026-12-31T09:06:07.155396-05:00",
  "gauge": 35,
  "zone": "Yellow",
  "contrarian": false,
@@ -28,7 +28,7 @@
    "key": "sent",
    "name": "Volatility & sentiment",
    "weight": 20,
-   "score": 41.2
+   "score": 40.4
   }
  ],
  "horizon": [
@@ -74,11 +74,11 @@
    "id": "i03",
    "pillar": "macro",
    "name": "Initial jobless claims",
-   "value": 181000.0,
+   "value": 188000.0,
    "benign": 200000,
    "danger": 300000,
    "score": 0.0,
-   "source": "FRED ICSA 2026-12-19",
+   "source": "FRED ICSA 2026-12-26",
    "stale": false,
    "why": "Layoffs rising = economy cracking"
   },
@@ -302,11 +302,11 @@
    "id": "i22",
    "pillar": "sent",
    "name": "VIX",
-   "value": 17.84,
+   "value": 17.68,
    "benign": 14,
    "danger": 35,
-   "score": 18.3,
-   "source": "Yahoo ^VIX 31 Dec 08:35 ET",
+   "score": 17.5,
+   "source": "Yahoo ^VIX 31 Dec 08:51 ET",
    "stale": false,
    "why": "Wall Street fear gauge"
   },
@@ -314,11 +314,11 @@
    "id": "i23",
    "pillar": "sent",
    "name": "VIX / 3-month VIX",
-   "value": 0.933,
+   "value": 0.925,
    "benign": 0.85,
    "danger": 1.1,
-   "score": 33.2,
-   "source": "Yahoo ^VIX/^VIX3M 31 Dec 08:35 ET",
+   "score": 30.0,
+   "source": "Yahoo ^VIX/^VIX3M 31 Dec 08:51 ET",
    "stale": false,
    "why": "Above 1 = panic right now"
   },
@@ -338,10 +338,10 @@
    "id": "i25",
    "pillar": "sent",
    "name": "CNN Fear & Greed (0-100)",
-   "value": 47.4,
+   "value": 47.2,
    "benign": 75,
    "danger": 5,
-   "score": 39.4,
+   "score": 39.7,
    "source": "CNN 31 Dec",
    "stale": false,
    "why": "Below 25 = extreme fear"
