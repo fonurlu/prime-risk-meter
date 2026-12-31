@@ -1,7 +1,7 @@
 {
  "_note": "Agenda for the risk meter page. One row per event. 'expected' = consensus; fill 'actual' when it is released and the page marks which scenario happened. tol = how far from expected still counts as 'in line'. 'tickers' = the names most affected. Page marks an event 'Released - data pending' once its time has passed with no actual, and shows a red STALE banner if this file is older than 36 hours. Refreshed by the scheduled Claude task (weekdays ~07:00, 12:00, 17:00 ET).",
- "updated": "2026-12-31 08:50 ET",
- "auto_checked": "2026-12-31 11:21 ET",
+ "updated": "2026-12-31 11:45 ET",
+ "auto_checked": "2026-12-31 11:45 ET",
  "auto_errors": [],
  "events": [
   {
@@ -116,7 +116,7 @@
     "meter": "0 to +1",
     "tickers": "FCX, SCCO, copper miners"
    },
-   "in_line": "Nov actual: mfg 49.4, non-mfg 49.7 (NBS). Dec cons mfg 49.4, non-mfg 49.7 (TradingEconomics). Dec actual not yet verified; 50 is the expansion line."
+   "in_line": "Nov actual: mfg 49.4, non-mfg 49.7 (NBS). Dec cons mfg 49.4, non-mfg 49.7 (TradingEconomics). Dec actual not found in searches; 50 is the expansion line."
   },
   {
    "date": "2026-12-31",
@@ -433,7 +433,7 @@
    "event": "US initial jobless claims (week ending Jan 2)",
    "tier": 2,
    "unit": "k",
-   "prev": null,
+   "prev": 188,
    "expected": null,
    "actual": null,
    "tol": 15,
@@ -447,7 +447,7 @@
     "meter": "0 to +1",
     "tickers": "TLT, QQQ"
    },
-   "in_line": "No consensus yet; Dec 31 print (cons 190k, prior 181k) sets the base. Pre-NFP."
+   "in_line": "Prior 188k (week ending Dec 26 per FRED); no consensus yet. Pre-NFP."
   },
   {
    "date": "2027-01-07",
@@ -558,6 +558,28 @@
     "tickers": "CAD, XIU, banks"
    },
    "in_line": "Prior +23.9k, unemployment 6.4%; no consensus yet. Same time as US payrolls."
+  },
+  {
+   "date": "2027-01-08",
+   "time": "10:00",
+   "event": "University of Michigan consumer sentiment, January (preliminary)",
+   "tier": 3,
+   "unit": "index",
+   "prev": null,
+   "expected": null,
+   "actual": null,
+   "tol": 2,
+   "if_higher": {
+    "market": "Firmer sentiment; watch inflation expectations",
+    "meter": "0",
+    "tickers": "XLY, SPY"
+   },
+   "if_lower": {
+    "market": "Softer sentiment: mild growth worry",
+    "meter": "0",
+    "tickers": "XLY, SPY"
+   },
+   "in_line": "Listed by Earnings Whispers for Fri Jan 8 (time approximate); consensus not found. Inflation expectations are the part rates traders watch."
   }
  ]
 }
