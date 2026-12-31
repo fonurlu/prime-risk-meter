@@ -1,7 +1,7 @@
 {
  "fetch_errors": {},
- "updated": "2026-12-31 04:37 ET",
- "updated_iso": "2026-12-31T04:37:20.448652-05:00",
+ "updated": "2026-12-31 04:52 ET",
+ "updated_iso": "2026-12-31T04:52:21.163812-05:00",
  "gauge": 35,
  "zone": "Yellow",
  "contrarian": false,
@@ -28,13 +28,13 @@
    "key": "sent",
    "name": "Volatility & sentiment",
    "weight": 20,
-   "score": 41.7
+   "score": 41.4
   }
  ],
  "horizon": [
   {
    "name": "Correction (-10%) within 3 months",
-   "score": 37
+   "score": 36
   },
   {
    "name": "Bear market (-20%) within 6 months",
@@ -302,11 +302,11 @@
    "id": "i22",
    "pillar": "sent",
    "name": "VIX",
-   "value": 17.77,
+   "value": 17.71,
    "benign": 14,
    "danger": 35,
-   "score": 18.0,
-   "source": "Yahoo ^VIX 31 Dec 04:22 ET",
+   "score": 17.7,
+   "source": "Yahoo ^VIX 31 Dec 04:37 ET",
    "stale": false,
    "why": "Wall Street fear gauge"
   },
@@ -314,11 +314,11 @@
    "id": "i23",
    "pillar": "sent",
    "name": "VIX / 3-month VIX",
-   "value": 0.929,
+   "value": 0.926,
    "benign": 0.85,
    "danger": 1.1,
-   "score": 31.6,
-   "source": "Yahoo ^VIX/^VIX3M 31 Dec 04:22 ET",
+   "score": 30.4,
+   "source": "Yahoo ^VIX/^VIX3M 31 Dec 04:37 ET",
    "stale": false,
    "why": "Above 1 = panic right now"
   },
