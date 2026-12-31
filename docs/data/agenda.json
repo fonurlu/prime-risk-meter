@@ -1,7 +1,7 @@
 {
  "_note": "Agenda for the risk meter page. One row per event. 'expected' = consensus; fill 'actual' when it is released and the page marks which scenario happened. tol = how far from expected still counts as 'in line'. 'tickers' = the names most affected. Page marks an event 'Released - data pending' once its time has passed with no actual, and shows a red STALE banner if this file is older than 36 hours. Refreshed by the scheduled Claude task (weekdays ~07:00, 12:00, 17:00 ET).",
- "updated": "2026-12-31 11:45 ET",
- "auto_checked": "2026-12-31 16:20 ET",
+ "updated": "2026-12-31 16:50 ET",
+ "auto_checked": "2026-12-31 16:50 ET",
  "auto_errors": [],
  "events": [
   {
@@ -55,9 +55,9 @@
    "tier": 3,
    "unit": "m bbl",
    "prev": 0.8,
-   "expected": null,
-   "actual": 5.0,
-   "tol": null,
+   "expected": -0.45,
+   "actual": 4.96,
+   "tol": 3,
    "if_higher": {
     "market": "Bigger build: crude softer, energy lags",
     "meter": "0",
@@ -68,8 +68,8 @@
     "meter": "0",
     "tickers": "XLE, XOM, OXY"
    },
-   "in_line": "Week to Dec 25: crude +5.0M bbl per Earnings Whispers 'prior' on the Jan 6 release (single source); prior week +0.8M vs -0.8M cons. Consensus not found.",
-   "actual_src": "Earnings Whispers calendar (prior for Jan 1 week listed as +5.0M bbl)"
+   "in_line": "Week to Dec 25: crude +4.96M bbl vs cons -0.45M (prior +0.8M): large surprise build; gasoline -0.46M vs cons +3.1M.",
+   "actual_src": "TradingView economic calendar (EIA), Dec 30"
   },
   {
    "date": "2026-12-30",
@@ -146,7 +146,7 @@
    "event": "US initial jobless claims (week ending Dec 26)",
    "tier": 2,
    "unit": "k",
-   "prev": 181,
+   "prev": 182,
    "expected": 190,
    "actual": 188.0,
    "tol": 8,
@@ -160,8 +160,8 @@
     "meter": "0 to +1",
     "tickers": "TLT down"
    },
-   "in_line": "Prior 181k (week ending Dec 13); no consensus yet. Year-end thin liquidity. Newsquawk lists claims (Dec 26 week) for Thu Dec 31.",
-   "actual_src": "FRED ICSA 2026-12, auto 31 Dec 08:50 ET"
+   "in_line": "Actual 188k vs cons 190k (prior 182k): in line, labor market still tight; thin year-end liquidity.",
+   "actual_src": "TradingView calendar / FRED ICSA, Dec 31"
   },
   {
    "date": "2026-12-31",
@@ -296,13 +296,35 @@
    "in_line": "Low impact; no consensus found. Census release 10:00 ET."
   },
   {
+   "date": "2027-01-04",
+   "time": "10:30",
+   "event": "Bank of Canada Business Outlook Survey, Q4 2026",
+   "tier": 3,
+   "unit": "",
+   "prev": null,
+   "expected": null,
+   "actual": null,
+   "tol": null,
+   "if_higher": {
+    "market": "Firmer business sentiment: BoC less dovish, CAD supportive",
+    "meter": "0",
+    "tickers": "CAD, XIU, banks"
+   },
+   "if_lower": {
+    "market": "Weaker sentiment: BoC dovish, CAD softer",
+    "meter": "0",
+    "tickers": "CAD, XIU, banks"
+   },
+   "in_line": "Survey of firms' sales/hiring/pricing intentions; feeds BoC rate path. No numeric consensus."
+  },
+  {
    "date": "2027-01-05",
    "time": "10:00",
    "event": "US ISM manufacturing PMI, December",
    "tier": 2,
    "unit": "index",
    "prev": 55.4,
-   "expected": 54.7,
+   "expected": 55.0,
    "actual": null,
    "tol": 1,
    "if_higher": {
@@ -315,7 +337,7 @@
     "meter": "0 to -1",
     "tickers": "TLT up, XLI down"
    },
-   "in_line": "Prior 55.4 (Nov, 11th straight month of expansion; cons was 55.0). No December consensus found yet. Date moved to Tue Jan 5 10:00 ET per ThriveInMarkets and FinanceCalendar listings."
+   "in_line": "Cons 55.0 vs prior 55.4 (Nov, 11th straight month of expansion). Employment sub-index prior 54.2. Tue Jan 5 10:00 ET."
   },
   {
    "date": "2027-01-05",
@@ -324,7 +346,7 @@
    "tier": 2,
    "unit": "m",
    "prev": 7.74,
-   "expected": null,
+   "expected": 7.74,
    "actual": null,
    "tol": 0.3,
    "if_higher": {
@@ -337,7 +359,7 @@
     "meter": "0 to -1",
     "tickers": "TLT up"
    },
-   "in_line": "No consensus found yet; listed by ThriveInMarkets for Tue Jan 5 10:00 ET."
+   "in_line": "Cons ~7.74M vs prior 7.74M. Tue Jan 5 10:00 ET."
   },
   {
    "date": "2027-01-06",
@@ -368,7 +390,7 @@
    "tier": 2,
    "unit": "k",
    "prev": 76,
-   "expected": null,
+   "expected": 43,
    "actual": null,
    "tol": 40,
    "if_higher": {
@@ -381,7 +403,7 @@
     "meter": "0 to -1",
     "tickers": "TLT up"
    },
-   "in_line": "No consensus found yet."
+   "in_line": "Cons +43k vs prior +76k. Appetizer for Friday NFP."
   },
   {
    "date": "2027-01-06",
@@ -411,7 +433,7 @@
    "event": "US EIA crude oil inventories, week ending Jan 1",
    "tier": 3,
    "unit": "m bbl",
-   "prev": 5.0,
+   "prev": 4.96,
    "expected": null,
    "actual": null,
    "tol": 3,
@@ -425,7 +447,7 @@
     "meter": "0",
     "tickers": "XLE, XOM, OXY"
    },
-   "in_line": "Prior week crude +5.0M bbl (Earnings Whispers); consensus not confirmed."
+   "in_line": "Prior week crude +4.96M bbl; consensus not yet published."
   },
   {
    "date": "2027-01-07",
@@ -456,7 +478,7 @@
    "tier": 3,
    "unit": "$B",
    "prev": -120.3,
-   "expected": null,
+   "expected": -118.8,
    "actual": null,
    "tol": 10,
    "if_higher": {
@@ -469,7 +491,29 @@
     "meter": "0",
     "tickers": "broad"
    },
-   "in_line": "Prior -$120.3B; no consensus yet."
+   "in_line": "Cons -$118.8B vs prior -$120.3B."
+  },
+  {
+   "date": "2027-01-07",
+   "time": "10:00",
+   "event": "Canada Ivey PMI, December",
+   "tier": 3,
+   "unit": "index",
+   "prev": 55.8,
+   "expected": null,
+   "actual": null,
+   "tol": 2,
+   "if_higher": {
+    "market": "Firmer Canadian activity: mildly CAD supportive",
+    "meter": "0",
+    "tickers": "EWC, XIU"
+   },
+   "if_lower": {
+    "market": "Softer Canadian activity",
+    "meter": "0",
+    "tickers": "EWC, XIU"
+   },
+   "in_line": "Prior 55.8 (seasonally adjusted; 52.0 unadjusted). No consensus found; low impact."
   },
   {
    "date": "2027-01-07",
@@ -478,7 +522,7 @@
    "tier": 2,
    "unit": "index",
    "prev": 55.8,
-   "expected": null,
+   "expected": 55.0,
    "actual": null,
    "tol": 1,
    "if_higher": {
@@ -491,7 +535,7 @@
     "meter": "0 to -1",
     "tickers": "TLT up"
    },
-   "in_line": "No consensus found yet."
+   "in_line": "Cons 55.0 vs prior 55.8."
   },
   {
    "date": "2027-01-07",
@@ -500,7 +544,7 @@
    "tier": 3,
    "unit": "%",
    "prev": 1.0,
-   "expected": null,
+   "expected": -0.8,
    "actual": null,
    "tol": 0.5,
    "if_higher": {
@@ -513,7 +557,7 @@
     "meter": "0",
     "tickers": "XLI"
    },
-   "in_line": "Prior +1.0% (Earnings Whispers); no consensus found."
+   "in_line": "Cons -0.8% vs prior +1.0% (payback expected)."
   },
   {
    "date": "2027-01-08",
@@ -522,7 +566,7 @@
    "tier": 1,
    "unit": "k",
    "prev": -6,
-   "expected": 95,
+   "expected": 67,
    "actual": null,
    "tol": 50,
    "if_higher": {
@@ -535,7 +579,7 @@
     "meter": "0 to +1",
     "tickers": "TLT up, XLP up"
    },
-   "in_line": "Prior Nov payrolls -6k (cons ~90k); Oct revised +144k; unemployment 4.0%; AHE +3.0% y/y. Dec cons +95k, unemployment 4.1% (prior 4.0%); AHE prior +0.2% m/m (TD, single source). BLS release 8:30 ET Jan 8."
+   "in_line": "Prior Nov -6k; Dec cons +67k (TradingView; earlier TD single-source 95k), unemployment cons 4.1% (prior 4.0%), AHE cons +0.3% m/m / +3.2% y/y. BLS 8:30 ET Jan 8. Next FOMC Jan 26-27."
   },
   {
    "date": "2027-01-08",
@@ -565,8 +609,8 @@
    "event": "University of Michigan consumer sentiment, January (preliminary)",
    "tier": 3,
    "unit": "index",
-   "prev": null,
-   "expected": null,
+   "prev": 55.7,
+   "expected": 55.0,
    "actual": null,
    "tol": 2,
    "if_higher": {
@@ -579,7 +623,7 @@
     "meter": "0",
     "tickers": "XLY, SPY"
    },
-   "in_line": "Listed by Earnings Whispers for Fri Jan 8 (time approximate); consensus not found. Inflation expectations are the part rates traders watch."
+   "in_line": "Cons 55.0 vs prior 55.7 (TradingView). Inflation expectations are the part rates traders watch; 10:00 ET."
   }
  ]
 }
