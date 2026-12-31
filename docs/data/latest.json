@@ -1,7 +1,7 @@
 {
  "fetch_errors": {},
- "updated": "2026-12-30 19:51 ET",
- "updated_iso": "2026-12-30T19:51:23.198446-05:00",
+ "updated": "2026-12-30 20:06 ET",
+ "updated_iso": "2026-12-30T20:06:22.348955-05:00",
  "gauge": 34,
  "zone": "Yellow",
  "contrarian": false,
@@ -16,7 +16,7 @@
    "key": "credit",
    "name": "Credit & liquidity",
    "weight": 25,
-   "score": 24.5
+   "score": 24.7
   },
   {
    "key": "trend",
@@ -158,10 +158,10 @@
    "id": "i10",
    "pillar": "credit",
    "name": "Junk vs Treasuries, 3-month change (%)",
-   "value": -2.8,
+   "value": -2.84,
    "benign": 1.0,
    "danger": -5.0,
-   "score": 63.3,
+   "score": 64.0,
    "source": "Yahoo HYG/IEF 30 Dec 16:00 ET",
    "stale": false,
    "why": "Junk bonds lagging Treasuries = risk-off"
@@ -254,7 +254,7 @@
    "id": "i18",
    "pillar": "trend",
    "name": "Equal-weight vs cap-weight S&P, 3m (%)",
-   "value": 8.22,
+   "value": 7.68,
    "benign": 2,
    "danger": -5,
    "score": 0.0,
@@ -266,10 +266,10 @@
    "id": "i19",
    "pillar": "trend",
    "name": "Equal-weight S&P vs 200-day (%)",
-   "value": 2.03,
+   "value": 2.08,
    "benign": 8,
    "danger": -8,
-   "score": 37.3,
+   "score": 37.0,
    "source": "Yahoo RSP 30 Dec 16:00 ET",
    "stale": false,
    "why": "Breadth of the market"
