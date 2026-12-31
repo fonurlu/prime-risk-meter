@@ -1,7 +1,7 @@
 {
  "_note": "Agenda for the risk meter page. One row per event. 'expected' = consensus; fill 'actual' when it is released and the page marks which scenario happened. tol = how far from expected still counts as 'in line'. 'tickers' = the names most affected. Page marks an event 'Released - data pending' once its time has passed with no actual, and shows a red STALE banner if this file is older than 36 hours. Refreshed by the scheduled Claude task (weekdays ~07:00, 12:00, 17:00 ET).",
- "updated": "2026-12-31 06:40 ET",
- "auto_checked": "2026-12-31 08:35 ET",
+ "updated": "2026-12-31 08:50 ET",
+ "auto_checked": "2026-12-31 08:50 ET",
  "auto_errors": [],
  "events": [
   {
@@ -148,7 +148,7 @@
    "unit": "k",
    "prev": 181,
    "expected": 190,
-   "actual": null,
+   "actual": 188.0,
    "tol": 8,
    "if_higher": {
     "market": "Higher claims: cooler labor",
@@ -160,7 +160,8 @@
     "meter": "0 to +1",
     "tickers": "TLT down"
    },
-   "in_line": "Prior 181k (week ending Dec 13); no consensus yet. Year-end thin liquidity. Newsquawk lists claims (Dec 26 week) for Thu Dec 31."
+   "in_line": "Prior 181k (week ending Dec 13); no consensus yet. Year-end thin liquidity. Newsquawk lists claims (Dec 26 week) for Thu Dec 31.",
+   "actual_src": "FRED ICSA 2026-12, auto 31 Dec 08:50 ET"
   },
   {
    "date": "2026-12-31",

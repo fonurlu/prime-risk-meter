@@ -1,7 +1,7 @@
 {
  "fetch_errors": {},
- "updated": "2026-12-31 08:35 ET",
- "updated_iso": "2026-12-31T08:35:55.651620-05:00",
+ "updated": "2026-12-31 08:50 ET",
+ "updated_iso": "2026-12-31T08:50:56.329757-05:00",
  "gauge": 35,
  "zone": "Yellow",
  "contrarian": false,
@@ -28,7 +28,7 @@
    "key": "sent",
    "name": "Volatility & sentiment",
    "weight": 20,
-   "score": 41.5
+   "score": 41.2
   }
  ],
  "horizon": [
@@ -302,11 +302,11 @@
    "id": "i22",
    "pillar": "sent",
    "name": "VIX",
-   "value": 17.94,
+   "value": 17.84,
    "benign": 14,
    "danger": 35,
-   "score": 18.8,
-   "source": "Yahoo ^VIX 31 Dec 08:20 ET",
+   "score": 18.3,
+   "source": "Yahoo ^VIX 31 Dec 08:35 ET",
    "stale": false,
    "why": "Wall Street fear gauge"
   },
@@ -314,11 +314,11 @@
    "id": "i23",
    "pillar": "sent",
    "name": "VIX / 3-month VIX",
-   "value": 0.938,
+   "value": 0.933,
    "benign": 0.85,
    "danger": 1.1,
-   "score": 35.2,
-   "source": "Yahoo ^VIX/^VIX3M 31 Dec 08:20 ET",
+   "score": 33.2,
+   "source": "Yahoo ^VIX/^VIX3M 31 Dec 08:35 ET",
    "stale": false,
    "why": "Above 1 = panic right now"
   },
@@ -338,10 +338,10 @@
    "id": "i25",
    "pillar": "sent",
    "name": "CNN Fear & Greed (0-100)",
-   "value": 48.0,
+   "value": 47.4,
    "benign": 75,
    "danger": 5,
-   "score": 38.6,
+   "score": 39.4,
    "source": "CNN 31 Dec",
    "stale": false,
    "why": "Below 25 = extreme fear"
