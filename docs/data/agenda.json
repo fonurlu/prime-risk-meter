@@ -1,7 +1,7 @@
 {
  "_note": "Agenda for the risk meter page. One row per event. 'expected' = consensus; fill 'actual' when it is released and the page marks which scenario happened. tol = how far from expected still counts as 'in line'. 'tickers' = the names most affected. Page marks an event 'Released - data pending' once its time has passed with no actual, and shows a red STALE banner if this file is older than 36 hours. Refreshed by the scheduled Claude task (weekdays ~07:00, 12:00, 17:00 ET).",
- "updated": "2027-01-01 11:40 ET",
- "auto_checked": "2027-01-01 16:21 ET",
+ "updated": "2027-01-01 16:35 ET",
+ "auto_checked": "2027-01-01 16:35 ET",
  "auto_errors": [],
  "events": [
   {
@@ -381,6 +381,28 @@
   },
   {
    "date": "2027-01-07",
+   "time": "08:30",
+   "event": "Canada merchandise trade balance, November",
+   "tier": 3,
+   "unit": "$B",
+   "prev": null,
+   "expected": null,
+   "actual": null,
+   "tol": 1.0,
+   "if_higher": {
+    "market": "Wider deficit: CAD soft, trade drag",
+    "meter": "0",
+    "tickers": "CAD, TSX"
+   },
+   "if_lower": {
+    "market": "Narrower deficit",
+    "meter": "0",
+    "tickers": "CAD, TSX"
+   },
+   "in_line": "Consensus not yet published. Sourced from Scotiabank calendar; 8:30 ET Jan 7."
+  },
+  {
+   "date": "2027-01-07",
    "time": "10:00",
    "event": "Canada Ivey PMI, December",
    "tier": 3,
@@ -510,6 +532,28 @@
     "tickers": "XLY, SPY"
    },
    "in_line": "Cons 55.0 vs prior 55.7 (TradingView). Inflation expectations are the part rates traders watch; 10:00 ET."
+  },
+  {
+   "date": "2027-01-08",
+   "time": "11:00",
+   "event": "NY Fed Survey of Consumer Expectations, December (1-yr inflation expectations)",
+   "tier": 3,
+   "unit": "%",
+   "prev": null,
+   "expected": null,
+   "actual": null,
+   "tol": 0.2,
+   "if_higher": {
+    "market": "Higher inflation expectations: hawkish",
+    "meter": "0 to +1",
+    "tickers": "TLT, UUP"
+   },
+   "if_lower": {
+    "market": "Lower expectations: dovish",
+    "meter": "0 to -1",
+    "tickers": "TLT, UUP"
+   },
+   "in_line": "Consensus not published. 11:00 ET Jan 8, after the payrolls print."
   }
  ]
 }
