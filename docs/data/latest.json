@@ -1,7 +1,7 @@
 {
  "fetch_errors": {},
- "updated": "2027-01-01 00:06 ET",
- "updated_iso": "2027-01-01T00:06:02.837567-05:00",
+ "updated": "2027-01-01 00:21 ET",
+ "updated_iso": "2027-01-01T00:21:03.180662-05:00",
  "gauge": 36,
  "zone": "Yellow",
  "contrarian": false,
@@ -28,7 +28,7 @@
    "key": "sent",
    "name": "Volatility & sentiment",
    "weight": 20,
-   "score": 39.7
+   "score": 39.8
   }
  ],
  "horizon": [
@@ -338,10 +338,10 @@
    "id": "i25",
    "pillar": "sent",
    "name": "CNN Fear & Greed (0-100)",
-   "value": 40.8,
+   "value": 40.7,
    "benign": 75,
    "danger": 5,
-   "score": 48.9,
+   "score": 49.0,
    "source": "CNN 31 Dec",
    "stale": false,
    "why": "Below 25 = extreme fear"
